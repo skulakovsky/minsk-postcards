@@ -75,5 +75,5 @@ jobs:
               echo "rm -f \"$SFTP_PATH/$f\""
             done < delete.txt
           } > commands.lftp
-          lftp -u "$SFTP_USER,$SFTP_PASSWORD" -p "${SFTP_PORT:-22}" -f commands.lftp "sftp://$SFTP_HOST"
+          lftp -u "$SFTP_USER,$SFTP_PASSWORD" -p "${SFTP_PORT:-22}" -e "source commands.lftp; bye" "sftp://$SFTP_HOST"
           echo "Готово"
