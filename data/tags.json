@@ -1,0 +1,2517 @@
+{
+  "zakharievskaya": {
+    "city": "minsk",
+    "type": "street",
+    "period": "pre-revolution",
+    "ru": "ул. Захарьевская",
+    "en": "Zakharievskaya St.",
+    "same": [
+      "stalin-av",
+      "lenin-av",
+      "nezalezhnasti-av",
+      "sovetskaya-st",
+      "skoryna-av"
+    ]
+  },
+  "gubernatorskaya": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Губернаторская",
+    "en": "Gubernatorskaya St."
+  },
+  "petropavlovskaya": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Петропавловская",
+    "en": "Petropavlovskaya St."
+  },
+  "skobelevskaya": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Скобелевская",
+    "en": "Skobelevskaya St."
+  },
+  "tatarskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Татарская",
+    "en": "Tatar St."
+  },
+  "kreschenskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Крещенская",
+    "en": "Kreshchenskaya St."
+  },
+  "kalvariyskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Кальварийская",
+    "en": "Kalvariyskaya St."
+  },
+  "novoromanovskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Ново-Романовская",
+    "en": "Novo-Romanovskaya St."
+  },
+  "novomoskovskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Ново-Московская",
+    "en": "Novo-Moskovskaya St."
+  },
+  "tiuremnaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Тюремная",
+    "en": "Tyuremnaya St."
+  },
+  "rakovskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Раковская",
+    "en": "Rakovskaia St."
+  },
+  "preobrazhenskaya": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Преображенская",
+    "en": "Preobrazhenskaya St."
+  },
+  "sadovaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Садовая",
+    "en": "Sadovaya St."
+  },
+  "kolomenskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Коломенская",
+    "en": "Kolomenskaya St."
+  },
+  "podgornaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Подгорная",
+    "en": "Podgornaya St."
+  },
+  "policeyskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Полицейская",
+    "en": "Politseyskaya St."
+  },
+  "serpuhovskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Серпуховская",
+    "en": "Serpukhovskaya St."
+  },
+  "bogadelnaya": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Богадельная",
+    "en": "Bogadelnaya St."
+  },
+  "malomonastyrskaya": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Маломонастырская",
+    "en": "Malomonastyrskaya St."
+  },
+  "shkolnaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Школьная",
+    "en": "Shkolnaya St."
+  },
+  "zolotaya-gorka-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Золотая Горка",
+    "en": "Zolotaya Gorka St."
+  },
+  "yuryevskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Юрьевская",
+    "en": "Yuryevskaya St."
+  },
+  "koidanovskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Койдановская",
+    "en": "Koidanovskaya St."
+  },
+  "alexandrovskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Александровская",
+    "en": "Aleksandrovskaya St."
+  },
+  "hospital-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Госпитальная",
+    "en": "Hospitalnaya St."
+  },
+  "kozma-demyanovsky-per": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "пер. Козьмодемьяновский",
+    "en": "Kozmodemyanovsky Lane"
+  },
+  "vasilievsky-per": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "пер. Васильевский",
+    "en": "Vasilyevsky Lane"
+  },
+  "karla-marksa-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Карла Маркса",
+    "en": "Karl Marx St.",
+    "same": "podgornaya-st"
+  },
+  "komsomolskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Комсомольская",
+    "en": "Komsomolskaya St."
+  },
+  "stalin-av": {
+    "city": "minsk",
+    "type": "avenue",
+    "period": "soviet",
+    "ru": "проспект Сталина",
+    "en": "Stalin Avenue"
+  },
+  "lenin-av": {
+    "city": "minsk",
+    "type": "avenue",
+    "period": "soviet",
+    "ru": "проспект Ленина",
+    "en": "Lenin Avenue"
+  },
+  "nezalezhnasti-av": {
+    "city": "minsk",
+    "type": "avenue",
+    "period": "belarus",
+    "ru": "проспект Независимости",
+    "en": "Independence Avenue"
+  },
+  "pobediteley-av": {
+    "city": "minsk",
+    "type": "avenue",
+    "ru": "проспект Победителей",
+    "en": "Pobediteley Avenue"
+  },
+  "skoryna-av": {
+    "city": "minsk",
+    "type": "avenue",
+    "period": "belarus",
+    "ru": "проспект Франциска Скорины",
+    "en": "Francysk Skaryna Avenue"
+  },
+  "engelsa": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Энгельса",
+    "en": "Engels St."
+  },
+  "tolbukhina": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Толбухина",
+    "en": "Tolbukhina St."
+  },
+  "krasnoarmeiskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Красноармейская",
+    "en": "Krasnoarmeyskaya St."
+  },
+  "sovetskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "period": "soviet",
+    "ru": "ул. Советская",
+    "en": "Sovetskaya St."
+  },
+  "lenin-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Ленина",
+    "en": "Lenina St."
+  },
+  "kirova-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Кирова",
+    "en": "Kirova St."
+  },
+  "kupaly-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Я. Купалы",
+    "en": "Ya. Kupaly St."
+  },
+  "traktor-poselok": {
+    "city": "minsk",
+    "type": "areas",
+    "ru": "поселок Тракторного завода",
+    "en": "Tractor Plant Settlement"
+  },
+  "troitskoe-suburb": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "Троицкое предместье",
+    "en": "Trinity Suburb",
+    "coords": {
+      "lat": 53.90832,
+      "lng": 27.556567
+    }
+  },
+  "traktor-boulevard": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "бульвар Тракторостроителей",
+    "en": "Tractor builders' boulevard",
+    "coords": {
+      "lat": 53.888457,
+      "lng": 27.613475
+    }
+  },
+  "vilenski-railway-station": {
+    "city": "minsk",
+    "type": "stations",
+    "ru": "Виленский вокзал",
+    "en": "Vilensky Railway Station",
+    "panorama": "https://yandex.by/maps/-/CXsrIA9k",
+    "coords": {
+      "lat": 53.891407,
+      "lng": 27.551123
+    }
+  },
+  "zh-d-station": {
+    "city": "minsk",
+    "type": "stations",
+    "ru": "Железнодорожный вокзал",
+    "en": "Railway station",
+    "panorama": "https://yandex.by/maps/-/CXsrIA9k",
+    "coords": {
+      "lat": 53.891407,
+      "lng": 27.551123
+    }
+  },
+  "alexander-railway-station": {
+    "city": "minsk",
+    "type": "stations",
+    "ru": "Александровский вокзал",
+    "en": "Alexandrovsky Railway Station",
+    "coords": {
+      "lat": 53.884444,
+      "lng": 27.537778
+    }
+  },
+  "restaurant-akvarium": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Ресторан Аквариум",
+    "en": "Aquarium Restaurant",
+    "coords": {
+      "lat": 53.90312,
+      "lng": 27.56045
+    }
+  },
+  "redcross-office": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Общество Красного Креста",
+    "en": "Red Cross",
+    "coords": {
+      "lat": 53.89562,
+      "lng": 27.552039
+    }
+  },
+  "zemskaya-uprava": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Земская Управа",
+    "en": "Zemstvo Board",
+    "coords": {
+      "lat": 53.899313,
+      "lng": 27.555877
+    }
+  },
+  "agro-serp": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Сель-хоз общество Серп",
+    "en": "Agricultural Society Serp",
+    "coords": {
+      "lat": 53.896446,
+      "lng": 27.551506
+    }
+  },
+  "city-theater": {
+    "city": "minsk",
+    "type": "theaters",
+    "period": "pre-revolution",
+    "ru": "Городской театр",
+    "en": "City Theater",
+    "same": "theater-kupaly",
+    "panorama": "https://yandex.by/maps/-/CXsnr2PR",
+    "coords": {
+      "lat": 53.90069,
+      "lng": 27.562732
+    }
+  },
+  "railway-administration": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Управление Л.-Р. ж.д.",
+    "en": "dministration of the L.-R. Railway",
+    "panorama": "https://yandex.by/maps/-/CXskBD2o",
+    "coords": {
+      "lat": 53.894846,
+      "lng": 27.554178
+    }
+  },
+  "theater-eden": {
+    "city": "minsk",
+    "type": "theaters",
+    "period": "pre-revolution",
+    "ru": "Электро-кинотеатр Эден",
+    "en": "Eden Electro-Cinema"
+  },
+  "military-sobranie": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Военное собрание",
+    "en": "Military Casino",
+    "coords": {
+      "lat": 53.900139,
+      "lng": 27.559444
+    }
+  },
+  "theater-ballet": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "Театр оперы и балета",
+    "en": "Opera and Ballet Theatre",
+    "coords": {
+      "lat": 53.910376,
+      "lng": 27.561529
+    }
+  },
+  "theater-kupaly": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "Театр Я. Купалы",
+    "en": "Yanka Kupala Theatre",
+    "coords": {
+      "lat": 53.90069,
+      "lng": 27.562732
+    }
+  },
+  "state-circus": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Государственный цирк",
+    "en": "State Circus",
+    "coords": {
+      "lat": 53.904167,
+      "lng": 27.5675
+    }
+  },
+  "city-metro": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Метро",
+    "en": "Subway"
+  },
+  "syndicate": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Синдикат",
+    "en": "Syndicate"
+  },
+  "agriculture-comm": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Сель-хоз Общество",
+    "en": "Agricultural Society",
+    "coords": {
+      "lat": 53.897651,
+      "lng": 27.552568
+    }
+  },
+  "officer-palace": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дом офицеров",
+    "en": "Officers' Club",
+    "coords": {
+      "lat": 53.902222,
+      "lng": 27.564167
+    }
+  },
+  "palace-pioneers": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дворец пионеров",
+    "en": "Pioneers' Palace",
+    "coords": {
+      "lat": 53.898798,
+      "lng": 27.564068
+    }
+  },
+  "olympic-com": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Олимпийский комитет",
+    "en": "Olympic Committee",
+    "coords": {
+      "lat": 53.934722,
+      "lng": 27.493333
+    }
+  },
+  "gorodskoy-sad": {
+    "city": "minsk",
+    "type": "urban-env",
+    "period": "pre-revolution",
+    "ru": "Губернаторский сад",
+    "en": "Governor’s Garden",
+    "same": "gorky-park"
+  },
+  "gorky-park": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Парк имени М. Горького",
+    "en": "M. Gorky Park",
+    "coords": {
+      "lat": 53.905556,
+      "lng": 27.566389
+    }
+  },
+  "chelyuskintsev-park": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Парк Челюскинцев",
+    "en": "Chelyuskintsev Park",
+    "coords": {
+      "lat": 53.921944,
+      "lng": 27.616667
+    }
+  },
+  "bssr-30-park": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Парк имени XXX-летия БССР",
+    "en": "Park Named After the 30th Anniversary of the BSSR",
+    "coords": {
+      "lat": 53.905556,
+      "lng": 27.566389
+    }
+  },
+  "gorodskoy-sad-vhod": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "вход в Губернаторский сад",
+    "en": "Entrance to the Governor’s Garden",
+    "coords": {
+      "lat": 53.90225,
+      "lng": 27.5698
+    }
+  },
+  "alexander-skwer": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Александровский сквер",
+    "en": "Alexandrovsky Garden",
+    "panorama": "https://yandex.by/maps/-/CXsnzCLU",
+    "coords": {
+      "lat": 53.901458,
+      "lng": 27.562833
+    }
+  },
+  "library-lenin": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Библиотека имени В.И. Ленина",
+    "en": "V.I. Lenin Library",
+    "coords": {
+      "lat": 53.9007,
+      "lng": 27.5665
+    }
+  },
+  "library-national": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Национальная библиотека",
+    "en": "National Library",
+    "coords": {
+      "lat": 53.931308,
+      "lng": 27.645705
+    }
+  },
+  "city-museum": {
+    "city": "minsk",
+    "type": "museums",
+    "ru": "Земский музей",
+    "en": "Zemstvo Museum",
+    "panorama": "https://yandex.by/maps/-/CXsnvZ6F",
+    "coords": {
+      "lat": 53.901667,
+      "lng": 27.565
+    }
+  },
+  "kazennaya-palata": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Казенная Палата",
+    "en": "Exchequer Chamber"
+  },
+  "dom-ofli": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дом Офли",
+    "en": "Ofli House",
+    "panorama": "https://yandex.by/maps/-/CXsn72-b",
+    "coords": {
+      "lat": 53.900108,
+      "lng": 27.569879
+    }
+  },
+  "government-offices": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Присутственные места",
+    "en": "Government offices",
+    "panorama": "https://yandex.by/maps/-/CXszRENw",
+    "coords": {
+      "lat": 53.903497,
+      "lng": 27.557291
+    }
+  },
+  "government-house": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дом правительства",
+    "en": "Government House",
+    "coords": {
+      "lat": 53.896111,
+      "lng": 27.544722
+    }
+  },
+  "radio-house": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дом Радио",
+    "en": "House of Radio",
+    "coords": {
+      "lat": 53.910872,
+      "lng": 27.569817
+    }
+  },
+  "museum-rsdrp": {
+    "city": "minsk",
+    "type": "museums",
+    "ru": "Дом-музей I съезда РСДРП",
+    "en": "House-Museum of the First Congress of RSDLP",
+    "coords": {
+      "lat": 53.907361,
+      "lng": 27.571889
+    }
+  },
+  "museum-arts": {
+    "city": "minsk",
+    "type": "museums",
+    "ru": "Художественный музей",
+    "en": "Art Museum",
+    "coords": {
+      "lat": 53.898475,
+      "lng": 27.56078
+    }
+  },
+  "museum-vov": {
+    "city": "minsk",
+    "type": "museums",
+    "ru": "Музей истории ВОВ",
+    "en": "Museum of the History of the Great Patriotic War",
+    "coords": {
+      "lat": 53.916389,
+      "lng": 27.537778
+    }
+  },
+  "sobornaya-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "Соборная площадь",
+    "en": "Sobornaya Square",
+    "coords": {
+      "lat": 53.903705,
+      "lng": 27.555714
+    }
+  },
+  "lenin-square": {
+    "city": "minsk",
+    "type": "square",
+    "period": "soviet",
+    "ru": "площадь Ленина",
+    "en": "Lenin Square",
+    "same": "nezalezhnasti-square",
+    "coords": {
+      "lat": 53.89556,
+      "lng": 27.54778
+    }
+  },
+  "victory-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "площадь Победы",
+    "en": "Victory Square",
+    "coords": {
+      "lat": 53.908522,
+      "lng": 27.574821
+    }
+  },
+  "kruglaya-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "Круглая площадь",
+    "en": "Kruglaya Square",
+    "same": "victory-square",
+    "coords": {
+      "lat": 53.908522,
+      "lng": 27.574821
+    }
+  },
+  "vokzal-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "Привокзальная площадь",
+    "en": "Vokzalnaya Square",
+    "coords": {
+      "lat": 53.891487,
+      "lng": 27.550764
+    }
+  },
+  "central-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "Центральная площадь",
+    "en": "Central Square",
+    "coords": {
+      "lat": 53.90225,
+      "lng": 27.56185
+    }
+  },
+  "sverdlov-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "площадь Свердлова",
+    "en": "Sverdlov Square",
+    "coords": {
+      "lat": 53.890278,
+      "lng": 27.557778
+    }
+  },
+  "kalinin-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "площадь Калинина",
+    "en": "Kalinin Square",
+    "coords": {
+      "lat": 53.924167,
+      "lng": 27.608889
+    }
+  },
+  "nezalezhnasti-square": {
+    "city": "minsk",
+    "type": "square",
+    "period": "belarus",
+    "ru": "площадь Независимости",
+    "en": "Independence Square",
+    "same": "lenin-square",
+    "coords": {
+      "lat": 53.895556,
+      "lng": 27.547778
+    }
+  },
+  "piotr-pavel-cathedral": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Петропавловский собор",
+    "en": "Peter and Paul Cathedral",
+    "panorama": "https://yandex.by/maps/-/CXscYDIG",
+    "coords": {
+      "lat": 53.903839,
+      "lng": 27.556279
+    }
+  },
+  "military-church": {
+    "city": "minsk",
+    "type": "religious-object",
+    "period": "pre-revolution",
+    "ru": "Военная церковь",
+    "en": "Military Church",
+    "panorama": "https://yandex.by/maps/-/CXsrM089",
+    "coords": {
+      "lat": 53.908611,
+      "lng": 27.587222
+    },
+    "same": "church-nevsky"
+  },
+  "mariinsky-church": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Кафедральный костел",
+    "en": "Cathedral",
+    "panorama": "https://yandex.by/maps/-/CXs8aAir",
+    "coords": {
+      "lat": 53.903147,
+      "lng": 27.554403
+    }
+  },
+  "kalvariyski-church": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Кальварийский костел",
+    "en": "Calvary Church",
+    "panorama": "https://yandex.by/maps/-/CXsgVIJE",
+    "coords": {
+      "lat": 53.908911,
+      "lng": 27.504962
+    }
+  },
+  "tatar-mosque": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Татарская мечеть",
+    "en": "Tatar Mosque",
+    "coords": {
+      "lat": 53.91025,
+      "lng": 27.545333
+    }
+  },
+  "holy-spirit-church": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Церковь Святого Духа",
+    "en": "Church of the Holy Spirit",
+    "coords": {
+      "lat": 53.903861,
+      "lng": 27.555333
+    }
+  },
+  "zlatogorsky-church": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Златогорский костел",
+    "en": "Zlatogorsky Church",
+    "panorama": "https://yandex.by/maps/-/CXsgY8Lq",
+    "coords": {
+      "lat": 53.911111,
+      "lng": 27.58
+    }
+  },
+  "railway-church": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Железнодорожная церковь",
+    "en": "Railway Church",
+    "panorama": "https://yandex.by/maps/-/CXsrUYMV",
+    "coords": {
+      "lat": 53.89428,
+      "lng": 27.54215
+    }
+  },
+  "foma-akvinsky-monastery": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Доминиканский монастырь",
+    "en": "Dominican Monastery",
+    "coords": {
+      "lat": 53.903445,
+      "lng": 27.55921
+    }
+  },
+  "choral-synagogue": {
+    "city": "minsk",
+    "type": "religious-object",
+    "period": "pre-revolution",
+    "ru": "Хоральная синагога",
+    "en": "Сhoral synagogue",
+    "panorama": "https://yandex.by/maps/-/CXsn66ml",
+    "coords": {
+      "lat": 53.898406,
+      "lng": 27.551132
+    }
+  },
+  "cold-synagogue": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Холодная синагога",
+    "en": "Cold Synagogue",
+    "coords": {
+      "lat": 53.904486,
+      "lng": 27.553103
+    }
+  },
+  "krasny-kostel": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Костел Святых Симеона и Елены",
+    "en": "New Catholic Church",
+    "panorama": "https://yandex.by/maps/-/CXskmT6G",
+    "coords": {
+      "lat": 53.896471,
+      "lng": 27.547629
+    }
+  },
+  "arhiereisky-dom": {
+    "city": "minsk",
+    "type": "religious-object",
+    "period": "pre-revolution",
+    "ru": "Архиерейский дом",
+    "en": "Bishop’s Residence",
+    "panorama": "https://yandex.by/maps/-/CXscIXLM",
+    "coords": {
+      "lat": 53.902278,
+      "lng": 27.564652
+    }
+  },
+  "alexander-chapel": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Александровская часовня",
+    "en": "Alexandrovskaya Chapel",
+    "coords": {
+      "lat": 53.90151,
+      "lng": 27.56142
+    }
+  },
+  "german-church": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Лютеранская церковь",
+    "en": "German Church",
+    "coords": {
+      "lat": 53.90049,
+      "lng": 27.56008
+    }
+  },
+  "church-all-saints": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Храм в честь всех Святых",
+    "en": "Church in Honor of All Saints",
+    "coords": {
+      "lat": 53.941944,
+      "lng": 27.653611
+    }
+  },
+  "church-nevsky": {
+    "city": "minsk",
+    "type": "religious-object",
+    "period": "belarus",
+    "ru": "Церковь Александра Невского",
+    "en": "Church of Saint Alexander Nevsky",
+    "coords": {
+      "lat": 53.908611,
+      "lng": 27.587222
+    }
+  },
+  "hotel-europa": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Европа",
+    "en": "Hotel Europe",
+    "panorama": "https://yandex.by/maps/-/CXsrYYp2",
+    "coords": {
+      "lat": 53.902625,
+      "lng": 27.557039
+    }
+  },
+  "hotel-paris": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Париж",
+    "en": "Hotel Paris",
+    "panorama": "https://yandex.by/maps/-/CXskyM~n",
+    "coords": {
+      "lat": 53.90122,
+      "lng": 27.56095
+    }
+  },
+  "hotel-nord": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Северная",
+    "en": "Hotel de Nord",
+    "panorama": "https://yandex.by/maps/-/CXsPZFN0",
+    "coords": {
+      "lat": 53.90105,
+      "lng": 27.55885
+    }
+  },
+  "hotel-novo-moskovskaya": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Ново-Московская",
+    "en": "Novo-Moskovskaya Hotel",
+    "panorama": "https://yandex.by/maps/-/CXsk5Yjw",
+    "coords": {
+      "lat": 53.900139,
+      "lng": 27.559444
+    }
+  },
+  "hotel-odessa": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Одесса",
+    "en": "Odessa Hotel",
+    "panorama": "https://yandex.by/maps/-/CXsk5W82",
+    "coords": {
+      "lat": 53.899313,
+      "lng": 27.555877
+    }
+  },
+  "hotel-jubilee": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Юбилейная",
+    "en": "Yubileynaya Hotel",
+    "coords": {
+      "lat": 53.91111,
+      "lng": 27.54608
+    }
+  },
+  "hotel-minsk": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Минск",
+    "en": "Minsk Hotel"
+  },
+  "hotel_belarus": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Беларусь",
+    "en": "Belarus Hotel"
+  },
+  "hotel_belarus-nemiga": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Белорусь",
+    "en": "Belorus Hotel",
+    "coords": {
+      "lat": 53.89527,
+      "lng": 27.55502
+    }
+  },
+  "hotel-varshava": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Варшава",
+    "en": "Hotel Varshava"
+  },
+  "hotel-livadia": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Ливадия",
+    "en": "Hotel Livadia"
+  },
+  "hotel-spb": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Петербургская",
+    "en": "Hotel Peterburgskaya"
+  },
+  "hotel-machis": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Мачиз",
+    "en": "Machiz Hotel",
+    "coords": {
+      "lat": 53.9016,
+      "lng": 27.553567
+    }
+  },
+  "hotel-berlin": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Берлин",
+    "en": "Hotel Berlin"
+  },
+  "hotel-viktoria": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Виктория",
+    "en": "Hotel Viktorya"
+  },
+  "hotel-libau": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Либава",
+    "en": "Hotel Libau"
+  },
+  "hotel-garni": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Гарни",
+    "en": "Hotel Garni",
+    "panorama": "https://yandex.by/maps/-/CXssYS9h",
+    "coords": {
+      "lat": 53.90018,
+      "lng": 27.55715
+    }
+  },
+  "realnoe-uchilische": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Реальное училище",
+    "en": "Realschule",
+    "coords": {
+      "lat": 53.90385,
+      "lng": 27.56535
+    }
+  },
+  "dental-school": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Зубоврачебная школа",
+    "en": "Dental school"
+  },
+  "falkovich-gimnasium": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Гимназия Фальковича",
+    "en": "Falkovich Gymnasium",
+    "coords": {
+      "lat": 53.899787,
+      "lng": 27.566575
+    }
+  },
+  "reiman-gimnasium": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Гимназия Рейман",
+    "en": "Reiman Gymnasium",
+    "panorama": "https://yandex.by/maps/-/CXskFHkF",
+    "coords": {
+      "lat": 53.8938,
+      "lng": 27.5519
+    }
+  },
+  "duhovnoe-uchilische": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Мужское Духовное училище",
+    "en": "Men’s Theological School",
+    "panorama": "https://yandex.by/maps/-/CXsceI4b",
+    "coords": {
+      "lat": 53.90382,
+      "lng": 27.554044
+    }
+  },
+  "duhovnaya-seminaria": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Духовная семинария",
+    "en": "Theological Seminary",
+    "panorama": "https://yandex.by/maps/-/CXsgIBnF",
+    "coords": {
+      "lat": 53.911347,
+      "lng": 27.558904
+    }
+  },
+  "ministry-gimnasium": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Министерская гимназия",
+    "en": "Ministry Gymnasium",
+    "coords": {
+      "lat": 53.899493,
+      "lng": 27.550557
+    }
+  },
+  "commerce-uchilische": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Коммерческое училище",
+    "en": "Commercial School",
+    "coords": {
+      "lat": 53.893889,
+      "lng": 27.545833
+    }
+  },
+  "gorodskoe-uchilische": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Городское училище",
+    "en": "City School",
+    "coords": {
+      "lat": 53.89948,
+      "lng": 27.56258
+    }
+  },
+  "muzhskaya-gimnasia": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Мужская гимназия",
+    "en": "Boys' Gymnasium",
+    "coords": {
+      "lat": 53.90018,
+      "lng": 27.55995
+    }
+  },
+  "zhenskaya-gimnasia": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Мариинская женская гимназия",
+    "en": "College 'St. Mary' for young ladies",
+    "coords": {
+      "lat": 53.89882,
+      "lng": 27.55814
+    }
+  },
+  "reiman-kazen-gimnasia": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Женская гимназия Е.Д. Рейман",
+    "en": "E. D. Reiman’s Girls’ Gymnasium with the Status of a State Institution",
+    "coords": {
+      "lat": 53.901222,
+      "lng": 27.549944
+    }
+  },
+  "levitskaya-kazen-gimnasia": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Женская гимназия В.И. Левитской",
+    "en": "V. I. Levitskaya’s Girls’ Gymnasium",
+    "coords": {
+      "lat": 53.895381,
+      "lng": 27.553727
+    }
+  },
+  "school-4": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Школа №4",
+    "en": "School No. 4",
+    "coords": {
+      "lat": 53.90053,
+      "lng": 27.568306
+    }
+  },
+  "ped-institute-gorky": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Пед. институт им. М. Горького",
+    "en": "M. Gorky Pedagogical Institute",
+    "coords": {
+      "lat": 53.89449,
+      "lng": 27.54517
+    }
+  },
+  "politeh-institut": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Политехнический институт",
+    "en": "Polytechnic Institute",
+    "coords": {
+      "lat": 53.92094,
+      "lng": 27.59311
+    }
+  },
+  "ped-univercity": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Педагогический университет",
+    "en": "Pedagogical University"
+  },
+  "market": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Рынок",
+    "en": "Market"
+  },
+  "fire-station": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Пожарное депо",
+    "en": "Fire station",
+    "panorama": "https://yandex.by/maps/-/CXsrEIyL",
+    "coords": {
+      "lat": 53.901111,
+      "lng": 27.550556
+    }
+  },
+  "wallpaper-factory": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Обойная фабрика",
+    "en": "Wallpaper factory"
+  },
+  "city-gateway": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Ворота города",
+    "en": "The gateway to the city",
+    "coords": {
+      "lat": 53.892036,
+      "lng": 27.550998
+    }
+  },
+  "glav-pochtampt": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Главпочтамт",
+    "en": "Main post office",
+    "coords": {
+      "lat": 53.896446,
+      "lng": 27.551506
+    }
+  },
+  "military-cemetary": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Военное кладбище",
+    "en": "Military Cemetery",
+    "panorama": "https://yandex.by/maps/-/CXsrM089",
+    "coords": {
+      "lat": 53.908611,
+      "lng": 27.587222
+    }
+  },
+  "military-hospital": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Военный госпиталь",
+    "en": "Military Hospital",
+    "panorama": "https://yandex.by/maps/-/CXsri0N6",
+    "coords": {
+      "lat": 53.90325,
+      "lng": 27.57829
+    }
+  },
+  "neurology-hospital": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Клиника нервных заболеванийь",
+    "en": "Neurology Clinic"
+  },
+  "sisters-mercy-building": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Община сестер милосердия",
+    "en": "Community of Sisters of Mercy",
+    "coords": {
+      "lat": 53.89562,
+      "lng": 27.552039
+    }
+  },
+  "palace-profsoyuz": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дворец профсоюзов",
+    "en": "Trade Union Palace",
+    "coords": {
+      "lat": 53.903333,
+      "lng": 27.563333
+    }
+  },
+  "cathedral-garden": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Соборный сквер",
+    "en": "Cathedral public garden",
+    "coords": {
+      "lat": 53.9035,
+      "lng": 27.556
+    }
+  },
+  "dom-kino": {
+    "city": "minsk",
+    "type": "object",
+    "period": "soviet",
+    "ru": "Дом кино",
+    "en": "Cinema Club",
+    "same": "krasny-kostel",
+    "coords": {
+      "lat": 53.896471,
+      "lng": 27.547629
+    }
+  },
+  "alexander-ii-monument": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Памятник Александру II",
+    "en": "Emperor Alexander II monument",
+    "coords": {
+      "lat": 53.903056,
+      "lng": 27.556111
+    }
+  },
+  "victory-monument": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Монумент Победы",
+    "en": "Victory Monument",
+    "coords": {
+      "lat": 53.908522,
+      "lng": 27.574821
+    }
+  },
+  "tank-monument": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Памятник танку Т-34",
+    "en": "T-34 Tank Monument",
+    "coords": {
+      "lat": 53.901667,
+      "lng": 27.565
+    }
+  },
+  "lenin-monument": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Памятник В.И. Ленину",
+    "en": "Monument to V. I. Lenin",
+    "coords": {
+      "lat": 53.89598,
+      "lng": 27.54534
+    }
+  },
+  "sculpture-runners": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Скульптура 'Бегущие'",
+    "en": "'The Runners' sculpture",
+    "coords": {
+      "lat": 53.894179,
+      "lng": 27.558918
+    }
+  },
+  "monument-minsk-hero": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Стела 'Минск — город-герой'",
+    "en": "Stele 'Minsk - hero city'",
+    "coords": {
+      "lat": 53.915905,
+      "lng": 27.538046
+    }
+  },
+  "stores-vengrzhezky": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Кондитерская Венгржецкого",
+    "en": "Vengrzhetsky’s Confectionery",
+    "coords": {
+      "lat": 53.90165,
+      "lng": 27.56005
+    }
+  },
+  "stores-const-conf": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Константинопольская кондитерская",
+    "en": "Constantinople confectionery",
+    "coords": {
+      "lat": 53.900139,
+      "lng": 27.559444
+    }
+  },
+  "apteka-sliozberga": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Аптека Слиозберга",
+    "en": "Sliozberg’s Pharmacy"
+  },
+  "store-cum": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Центральный Универмаг",
+    "en": "Central Department Store",
+    "coords": {
+      "lat": 53.90018,
+      "lng": 27.55873
+    }
+  },
+  "store-centr-book": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Центральный книжный",
+    "en": "Central Bookstore",
+    "coords": {
+      "lat": 53.899313,
+      "lng": 27.555877
+    }
+  },
+  "gorodskaya-duma": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Городская Дума",
+    "en": "City Duma",
+    "coords": {
+      "lat": 53.90328,
+      "lng": 27.55622
+    }
+  },
+  "dom-ck": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дом ЦК КПБ",
+    "en": "CPB Central Committee Building",
+    "coords": {
+      "lat": 53.900411,
+      "lng": 27.564391
+    }
+  },
+  "palace-of-sports": {
+    "city": "minsk",
+    "type": "sport-object",
+    "ru": "Дворец спорта",
+    "en": "Palace of Sports",
+    "coords": {
+      "lat": 53.91069,
+      "lng": 27.549707
+    }
+  },
+  "stadium-dynamo": {
+    "city": "minsk",
+    "type": "sport-object",
+    "ru": "Стадион Динамо",
+    "en": "Dynamo Stadium",
+    "coords": {
+      "lat": 53.895,
+      "lng": 27.56
+    }
+  },
+  "sport-cente-freestyle": {
+    "city": "minsk",
+    "type": "sport-object",
+    "ru": "Центр подготовки по фристайлу",
+    "en": "Training Center for Freestyle Skiing",
+    "coords": {
+      "lat": 53.918561,
+      "lng": 27.605974
+    }
+  },
+  "children-railway": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "Детская железная дорога",
+    "en": "Children Railway",
+    "coords": {
+      "lat": 53.926013,
+      "lng": 27.621936
+    }
+  },
+  "botanic-garden": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Ботанический сад",
+    "en": "Botanical Garden",
+    "coords": {
+      "lat": 53.914722,
+      "lng": 27.611944
+    }
+  },
+  "science-academy": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "Академия наук",
+    "en": "Academy of Sciences",
+    "coords": {
+      "lat": 53.920519,
+      "lng": 27.598482
+    }
+  },
+  "public-sobranie": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Общественное собрание",
+    "en": "Public Assmembly",
+    "coords": {
+      "lat": 53.89982,
+      "lng": 27.56372
+    }
+  },
+  "prison": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Тюремный замок",
+    "en": "Prison Castle",
+    "panorama": "https://yandex.by/maps/-/CXsrB2LB",
+    "coords": {
+      "lat": 53.898889,
+      "lng": 27.548056
+    }
+  },
+  "dvorianskoe-sobranie": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дворянское Собрание",
+    "en": "Nobility Club",
+    "coords": {
+      "lat": 53.89885,
+      "lng": 27.56085
+    }
+  },
+  "post-office": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Почта",
+    "en": "Post office",
+    "coords": {
+      "lat": 53.899598,
+      "lng": 27.56022
+    }
+  },
+  "kupechesky-club": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Купеческий Клуб",
+    "en": "Merchants’ Club",
+    "panorama": "https://yandex.by/maps/-/CXssI8Y2",
+    "coords": {
+      "lat": 53.90355,
+      "lng": 27.55565
+    }
+  },
+  "bicycle-track": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Велотрек",
+    "en": "Cycledrom",
+    "coords": {
+      "lat": 53.903056,
+      "lng": 27.575
+    }
+  },
+  "postal-admin": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Упр. почтово-телеграфного округа",
+    "en": "Postal and Telegraph District Administration",
+    "coords": {
+      "lat": 53.897651,
+      "lng": 27.552568
+    }
+  },
+  "russian-assembly": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Русское Собрание",
+    "en": "Russian Assembly"
+  },
+  "cinema-moscow": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "Кинотеатр Москва",
+    "en": "Moskva Cinema",
+    "coords": {
+      "lat": 53.908222,
+      "lng": 27.548833
+    }
+  },
+  "cinema-mir": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "Кинотеатр Мир",
+    "en": "Mir Cinema",
+    "coords": {
+      "lat": 53.908525,
+      "lng": 27.580876
+    }
+  },
+  "general-view": {
+    "city": "minsk",
+    "type": "generic",
+    "ru": "Общий вид",
+    "en": "General view"
+  },
+  "konka": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Конка",
+    "en": "horse-drawn tram"
+  },
+  "alexander-fountain": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Фонтан в Александровском сквере",
+    "en": "Fountain",
+    "coords": {
+      "lat": 53.901493,
+      "lng": 27.562791
+    }
+  },
+  "river-svisloch": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Река Свислочь",
+    "en": "Svislach River"
+  },
+  "bank-severny": {
+    "city": "minsk",
+    "type": "banks",
+    "ru": "Северный Банк",
+    "en": "Northern Bank",
+    "panorama": "https://yandex.by/maps/-/CXsnnSkS",
+    "coords": {
+      "lat": 53.902924,
+      "lng": 27.556918
+    }
+  },
+  "bank-asia-don": {
+    "city": "minsk",
+    "type": "banks",
+    "ru": "Азовско-Донской банк",
+    "en": "Asian-Don Commercial Bank",
+    "panorama": "https://yandex.by/maps/-/CXssI8Y2",
+    "coords": {
+      "lat": 53.90426,
+      "lng": 27.554672
+    }
+  },
+  "russian-asia-bank": {
+    "city": "minsk",
+    "type": "banks",
+    "ru": "Русско-Азиатский Банк",
+    "en": "Russian-Asian Bank",
+    "panorama": "https://yandex.by/maps/-/CXsnnSkS",
+    "coords": {
+      "lat": 53.902924,
+      "lng": 27.556918
+    }
+  },
+  "bank-gos": {
+    "city": "minsk",
+    "type": "banks",
+    "ru": "Государственный банк",
+    "en": "State Bank",
+    "panorama": "https://yandex.by/maps/-/CXsnyK5n",
+    "coords": {
+      "lat": 53.89683,
+      "lng": 27.55565
+    }
+  },
+  "romanovskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Романовская",
+    "en": "Romanovskaya St."
+  },
+  "governor-s-house": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дом Губернатора",
+    "en": "Governor's House"
+  },
+  "monument-to-yanka-kupala-the-first-one": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Памятник Янке Купале (первый)",
+    "en": "Monument to Yanka Kupala (the first one)",
+    "coords": {
+      "lat": 53.90165,
+      "lng": 27.5621
+    }
+  },
+  "sverdlova-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Свердлова",
+    "en": "Sverdlova St."
+  },
+  "russian-drama-theatre": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "Русский драматический театр",
+    "en": "Russian Drama Theatre",
+    "coords": {
+      "lat": 53.898406,
+      "lng": 27.551132
+    }
+  },
+  "oleg-koshevoy-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Олега Кошевого",
+    "en": "Oleg Koshevoy St."
+  },
+  "avtozavod-workers-settlement": {
+    "city": "minsk",
+    "type": "areas",
+    "ru": "поселок Автозавода",
+    "en": "Avtozavod Workers' Settlement"
+  },
+  "ministry-of-agriculture": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Министерство сельского хозяйства",
+    "en": "Ministry of Agriculture",
+    "coords": {
+      "lat": 53.89611,
+      "lng": 27.55611
+    }
+  },
+  "university-campus": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Университетский городок",
+    "en": "University campus",
+    "coords": {
+      "lat": 53.89315,
+      "lng": 27.54715
+    }
+  },
+  "botanical-garden": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Ботанический сад",
+    "en": "Botanical Garden",
+    "coords": {
+      "lat": 53.91669,
+      "lng": 27.61257
+    }
+  },
+  "central-public-garden": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Центральный сквер",
+    "en": "Central Public Garden",
+    "coords": {
+      "lat": 53.901458,
+      "lng": 27.562833
+    },
+    "same": "alexander-skwer"
+  },
+  "city-hall": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Ратуша",
+    "en": "City Hall",
+    "coords": {
+      "lat": 53.903541,
+      "lng": 27.556037
+    }
+  },
+  "freedom-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "площадь Свободы",
+    "en": "Freedom Square",
+    "coords": {
+      "lat": 53.903553,
+      "lng": 27.555296
+    },
+    "same": "sobornaya-square"
+  },
+  "nemiga-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Немига",
+    "en": "Nemiga St."
+  },
+  "microdistrict-vostok": {
+    "city": "minsk",
+    "type": "areas",
+    "ru": "мк-н Восток",
+    "en": "microdistrict Vostok"
+  },
+  "loshitsky-park": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Лошицкий парк",
+    "en": "Loshitsky Park",
+    "coords": {
+      "lat": 53.85485,
+      "lng": 27.5812
+    }
+  },
+  "lyubansky-manor-house": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "усадебный дом Любанских",
+    "en": "Lyubansky manor house",
+    "coords": {
+      "lat": 53.85086,
+      "lng": 27.57864
+    }
+  },
+  "loshitsa-microdistrict": {
+    "city": "minsk",
+    "type": "areas",
+    "ru": "мк-н Лошица",
+    "en": "Loshitsa microdistrict"
+  },
+  "upper-town": {
+    "city": "minsk",
+    "type": "areas",
+    "ru": "Верхний Город",
+    "en": "Upper Town"
+  },
+  "komarovka-neighborhood": {
+    "city": "minsk",
+    "type": "areas",
+    "ru": "мк-н Комаровка",
+    "en": "Komarovka neighborhood"
+  },
+  "exhibition-complex": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Выставочный комплекс",
+    "en": "Exhibition complex",
+    "coords": {
+      "lat": 53.927999,
+      "lng": 27.520607
+    }
+  },
+  "moskovsky-bus-station": {
+    "city": "minsk",
+    "type": "stations",
+    "ru": "Автовокзал Московский",
+    "en": "Moskovsky Bus Station",
+    "coords": {
+      "lat": 53.92861,
+      "lng": 27.63694
+    }
+  },
+  "saints-peter-and-paul-church": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Свято-Петро-Павловская Церковь",
+    "en": "Saints Peter and Paul Church",
+    "coords": {
+      "lat": 53.90469,
+      "lng": 27.55172
+    }
+  },
+  "church-of-the-icon-of-the-mother-of-god": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Храм иконы Божьей Матери",
+    "en": "Church of the Icon of the Mother of God",
+    "coords": {
+      "lat": 53.90645,
+      "lng": 27.47127
+    }
+  },
+  "bel-railway-adm": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Управление Бел. ЖД",
+    "en": "Railway Administration",
+    "coords": {
+      "lat": 53.89837,
+      "lng": 27.56208
+    }
+  },
+  "muzykalny-lane": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "пер. Музыкальный",
+    "en": "Muzykalny Lane"
+  },
+  "monument-to-gritsevets": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "памятник Грицевцу",
+    "en": "Monument to Gritsevets",
+    "coords": {
+      "lat": 53.900497,
+      "lng": 27.559354
+    }
+  },
+  "cathedral-of-saints-peter-and-paul": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Собор Святых Петра и Павла",
+    "en": "Cathedral of Saints Peter and Paul",
+    "coords": {
+      "lat": 53.904697,
+      "lng": 27.551689
+    }
+  },
+  "church-of-saint-mary-magdalene": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Церковь Святой Марии Магдалины",
+    "en": "Church of Saint Mary Magdalene",
+    "coords": {
+      "lat": 53.91605,
+      "lng": 27.55375
+    }
+  },
+  "akademiya-iskusst": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Академия Искусст",
+    "en": "Академия Искусст",
+    "coords": {
+      "lat": 53.92284,
+      "lng": 27.60146
+    }
+  },
+  "partizanski-avenue": {
+    "city": "minsk",
+    "type": "avenue",
+    "ru": "Партизанский проспект",
+    "en": "Partizanski Avenue"
+  },
+  "tourist-hotel": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "гостиница Турист",
+    "en": "Tourist Hotel"
+  },
+  "monument-to-yakub-kolas": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "памятник Якубу Колосу",
+    "en": "Monument to Yakub Kolas",
+    "coords": {
+      "lat": 53.91568,
+      "lng": 27.58325
+    }
+  },
+  "vdnkh": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "ВДНХ",
+    "en": "VDNKh",
+    "coords": {
+      "lat": 53.908295,
+      "lng": 27.559482
+    }
+  },
+  "lunacharsky-boulevard": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "бульвар Луначарского",
+    "en": "Lunacharsky Boulevard"
+  },
+  "city-executive-committee": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Горисполком",
+    "en": "City Executive Committee",
+    "coords": {
+      "lat": 53.895196,
+      "lng": 27.54965
+    }
+  },
+  "zhuravynka-restaurant": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "ресторан Журавинка",
+    "en": "Zhuravynka Restaurant",
+    "coords": {
+      "lat": 53.905509,
+      "lng": 27.561651
+    }
+  },
+  "partizan-cinema": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "кинотеатр Партизан",
+    "en": "Partizan Cinema",
+    "coords": {
+      "lat": 53.93045,
+      "lng": 27.61059
+    }
+  },
+  "vaneeva-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Ванеева",
+    "en": "Vaneeva St."
+  },
+  "wreath-fountain": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "фонтан Венок",
+    "en": "Wreath fountain",
+    "coords": {
+      "lat": 53.90615,
+      "lng": 27.56465
+    }
+  },
+  "minsk-television-center": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Минский телецентр",
+    "en": "Minsk Television Center",
+    "coords": {
+      "lat": 53.90837,
+      "lng": 27.56817
+    }
+  },
+  "minsk-tv-tower": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "Минская телевышка",
+    "en": "Minsk TV Tower",
+    "coords": {
+      "lat": 53.90866,
+      "lng": 27.56862
+    }
+  },
+  "monument-to-yanka-kupala": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "памятник Янке Купале",
+    "en": "Monument to Yanka Kupala",
+    "coords": {
+      "lat": 53.90583,
+      "lng": 27.566575
+    }
+  },
+  "parkway": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "Парковая магистраль",
+    "en": "Parkway"
+  },
+  "yanka-kupala-park": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "парк Янки Купалы",
+    "en": "Yanka Kupala Park"
+  },
+  "yanka-kupala-museum": {
+    "city": "minsk",
+    "type": "museums",
+    "ru": "музей Янки Купалы",
+    "en": "Yanka Kupala Museum",
+    "coords": {
+      "lat": 53.906156,
+      "lng": 27.565191
+    }
+  },
+  "yakub-kolas-square": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "площадь Якуба Коласа",
+    "en": "Yakub Kolas Square",
+    "coords": {
+      "lat": 53.91585,
+      "lng": 27.58315
+    }
+  },
+  "entrance-to-the-botanical-garden": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "вход в Ботанический сад",
+    "en": "Entrance to the Botanical Garden",
+    "coords": {
+      "lat": 53.91985,
+      "lng": 27.61115
+    }
+  },
+  "museum-of-the-history-of-the-great-patriotic-war-the-first-one": {
+    "city": "minsk",
+    "type": "museums",
+    "ru": "Музей истории ВОВ (первый)",
+    "en": "Museum of the History of the Great Patriotic War (the first one)",
+    "coords": {
+      "lat": 53.90295,
+      "lng": 27.56125
+    }
+  },
+  "yunost-hotel": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "гостиница Юность",
+    "en": "Yunost Hotel",
+    "coords": {
+      "lat": 53.975883,
+      "lng": 27.340333
+    }
+  },
+  "vaneev-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "площадь Ванеева",
+    "en": "Vaneev Square",
+    "coords": {
+      "lat": 53.878723,
+      "lng": 27.609559
+    }
+  },
+  "house-of-the-arts": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дом искуств",
+    "en": "House of the Arts",
+    "coords": {
+      "lat": 53.9029,
+      "lng": 27.5648
+    }
+  },
+  "pushkin-avenue": {
+    "city": "minsk",
+    "type": "avenue",
+    "ru": "проспект Пушкина",
+    "en": "Pushkin Avenue"
+  },
+  "refrigerator-factory": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "Завод холодильников",
+    "en": "Refrigerator factory",
+    "coords": {
+      "lat": 53.92336,
+      "lng": 27.524039
+    }
+  },
+  "zeleny-lug-microdistrict": {
+    "city": "minsk",
+    "type": "areas",
+    "ru": "мк-н Зеленый Луг",
+    "en": "Zeleny Lug microdistrict"
+  },
+  "vilnius-cinema": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "кинотеатр Вильнюс",
+    "en": "Vilnius Cinema",
+    "coords": {
+      "lat": 53.94788,
+      "lng": 27.62958
+    }
+  },
+  "kalinovsky-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Калиновского",
+    "en": "Kalinovsky St."
+  },
+  "krasnaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Красная",
+    "en": "Krasnaya St"
+  },
+  "philharmonic": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "Филармония",
+    "en": "Philharmonic",
+    "coords": {
+      "lat": 53.9146,
+      "lng": 27.58458
+    }
+  },
+  "the-building-with-a-spire": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дом под шпилем",
+    "en": "The Building with a Spire",
+    "coords": {
+      "lat": 53.91003,
+      "lng": 27.57188
+    }
+  },
+  "opansky-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Опанского",
+    "en": "Opansky St."
+  },
+  "myasnikov-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "площадь Мясникова",
+    "en": "Myasnikov Square",
+    "coords": {
+      "lat": 53.893853,
+      "lng": 27.541745
+    }
+  },
+  "serebryanka-district": {
+    "city": "minsk",
+    "type": "areas",
+    "ru": "мк-н Серебрянка",
+    "en": "Serebryanka district"
+  },
+  "serebryanka-supermarket": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "универсам Серебрянка",
+    "en": "Serebryanka supermarket",
+    "coords": {
+      "lat": 53.861278,
+      "lng": 27.603755
+    }
+  },
+  "plekhanova-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Плеханова",
+    "en": "Plekhanova St."
+  },
+  "youth-fountain": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "фонтан Юность",
+    "en": "Youth Fountain",
+    "coords": {
+      "lat": 53.89678,
+      "lng": 27.54942
+    }
+  },
+  "bersona-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Берсона",
+    "en": "Bersona St."
+  },
+  "karbysheva-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Карбышева",
+    "en": "Karbysheva St."
+  },
+  "komsomolskoye-lake": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Комсомольское озеро",
+    "en": "Komsomolskoye Lake"
+  },
+  "oktyabr-cinema": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "кинотеатр Октябрь",
+    "en": "Oktyabr Cinema",
+    "coords": {
+      "lat": 53.922257,
+      "lng": 27.596632
+    }
+  },
+  "palace-of-art": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дворец Искусства",
+    "en": "Palace of Art",
+    "coords": {
+      "lat": 53.910278,
+      "lng": 27.579708
+    }
+  },
+  "rokossovsky-av": {
+    "city": "minsk",
+    "type": "avenue",
+    "ru": "проспект Рокоссовского",
+    "en": "Rokossovsky Av"
+  },
+  "belarus-dep-store": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "универмаг Беларусь",
+    "en": "Belarus Dep. Store",
+    "coords": {
+      "lat": 53.876467,
+      "lng": 27.630274
+    }
+  },
+  "kharkovskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Харьковская",
+    "en": "Kharkovskaya St."
+  },
+  "magazinnaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Магазинная",
+    "en": "Magazinnaya St."
+  },
+  "mikhailovskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Михайловская",
+    "en": "Mikhailovskaya St."
+  },
+  "police-department": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Полицейское управление",
+    "en": "Police Department",
+    "panorama": "https://yandex.by/maps/-/CXDuv4My",
+    "coords": {
+      "lat": 53.896,
+      "lng": 27.5529
+    }
+  },
+  "descent-toward-the-realschule": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "спуск к Реальному училищу",
+    "en": "descent toward the Realschule"
+  },
+  "city-garden-walkway": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Аллея Губернаторского сада",
+    "en": "City Garden walkway"
+  },
+  "naberezhnaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Набережная",
+    "en": "Naberezhnaya St."
+  },
+  "garden-bridge": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Садовый (Веселый) мост",
+    "en": "Garden Bridge",
+    "coords": {
+      "lat": 53.89944,
+      "lng": 27.57278
+    }
+  },
+  "zakharyevsky-bridge": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Захарьевский мост",
+    "en": "Zakharyevsky Bridge",
+    "coords": {
+      "lat": 53.9065,
+      "lng": 27.57165
+    }
+  },
+  "podgonny-bridge": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Подгорный мост",
+    "en": "Podgorny Bridge",
+    "coords": {
+      "lat": 53.9036,
+      "lng": 27.5691
+    }
+  },
+  "entrance-to-alexander-garden": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "вход в Александровский сквер",
+    "en": "Entrance to Alexander Garden"
+  },
+  "dolgobrodskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Долгобродская",
+    "en": "Dolgobrodskaya St."
+  },
+  "salyut-cinema": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "кинотеатр Салют",
+    "en": "Salyut Cinema",
+    "coords": {
+      "lat": 53.855293,
+      "lng": 27.610008
+    }
+  },
+  "vostochny-bus-station": {
+    "city": "minsk",
+    "type": "stations",
+    "ru": "автовокзал Восточный",
+    "en": "Vostochny bus station",
+    "coords": {
+      "lat": 53.87738,
+      "lng": 27.599363
+    }
+  },
+  "spaso-preobrazhensky-monastery": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Спасо-Преображенский монастырь",
+    "en": "Spaso-Preobrazhensky Monastery",
+    "coords": {
+      "lat": 53.901389,
+      "lng": 27.554722
+    }
+  },
+  "storonevich-s-pharmacy": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Аптека Стороневича",
+    "en": "Storonevich’s Pharmacy"
+  },
+  "zalman-s-steam-powered-chemical-dye-works": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Паровая красильня Зальмана",
+    "en": "Zalman’s steam-powered chemical dye-works"
+  },
+  "consumers-society-for-employees-of-the-l-r-railway": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Общество потребителей служащих Л.-Р ж.д.",
+    "en": "Consumers' Society for Employees of the L.-R. Railway",
+    "coords": {
+      "lat": 53.90328,
+      "lng": 27.56565
+    }
+  },
+  "shop-of-hats-and-caps-of-v-myshalov": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Магазин шляп и фуражек В. Мышалова",
+    "en": "Shop of hats and caps of V. Myshalov"
+  },
+  "a-ruderman-s-tobacco-shop": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Табачный магазин А. Рудермана",
+    "en": "A. Ruderman’s tobacco shop"
+  },
+  "nappelbaum-photo-studio": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Фотоателье Наппельбаума",
+    "en": "Nappelbaum Photo Studio"
+  },
+  "fraget-store": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Магазин Фраже",
+    "en": "Fraget store",
+    "coords": {
+      "lat": 53.90065,
+      "lng": 27.55995
+    }
+  },
+  "k-lvov-s-bookbinding-establishment": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Переплётное заведение К. Львова",
+    "en": "K. Lvov’s Bookbinding Establishment",
+    "coords": {
+      "lat": 53.90065,
+      "lng": 27.55995
+    }
+  },
+  "gostiny-dvor": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Гостиный двор",
+    "en": "Gostiny Dvor",
+    "coords": {
+      "lat": 53.90355,
+      "lng": 27.55565
+    }
+  }
+}

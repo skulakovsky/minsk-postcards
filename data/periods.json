@@ -1,0 +1,17 @@
+{
+  "pre-revolution": {
+    "title": { "ru": "Российская Империя", "en": "Russian Empire" },
+    "from": null,
+    "to": 1919
+  },
+  "soviet": {
+    "title": { "ru": "БССР, советский период", "en": "BSSR, Soviet period" },
+    "from": 1919,
+    "to": 1990
+  },
+  "belarus": {
+    "title": { "ru": "Республика Беларусь", "en": "Republic of Belarus" },
+    "from": 1991,
+    "to": null
+  }
+}

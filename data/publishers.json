@@ -1,0 +1,214 @@
+{
+  "kaplan": {
+    "ru": "Каплан Элиас",
+    "en": "Elias Kaplan"
+  },
+  "tovarishchestvo-kp": {
+    "ru": "Товарищество КП",
+    "en": "Tovarishchestvo KP"
+  },
+  "bodeker-berlin": {
+    "ru": "Бодекер, Берлин",
+    "en": "Bödeker, Berlin"
+  },
+  "fialko": {
+    "ru": "Фиалко А.",
+    "en": "A. Fialko"
+  },
+  "soyuzfoto-kozlovsky": {
+    "ru": "Союзфото (Козловский)",
+    "en": "Soyuzfoto (Kozlovsky)"
+  },
+  "neiman": {
+    "ru": "Нейман",
+    "en": "Neiman"
+  },
+  "10th-army": {
+    "ru": "Германия. 10-я армия",
+    "en": "Germany. 10th Army"
+  },
+  "izogiz": {
+    "ru": "Изогиз",
+    "en": "Izogiz"
+  },
+  "efimov": {
+    "ru": "Ефимов Д. П.",
+    "en": "D. P. Efimov"
+  },
+  "hakenkreuz-verlag": {
+    "ru": "Hakenkreuz, Дрезден",
+    "en": "Hakenkreuz, Dresden"
+  },
+  "noblesse": {
+    "ru": "Ноблесс",
+    "en": "Noblesse"
+  },
+  "belarusian-red-cross": {
+    "ru": "Белорусский Красный крест",
+    "en": "Belarusian Red Cross"
+  },
+  "lik": {
+    "ru": "Лик",
+    "en": "Lik"
+  },
+  "minsvyazi-sssr": {
+    "ru": "Министерство связи СССР",
+    "en": "USSR Ministry of Communications"
+  },
+  "suvorin": {
+    "ru": "Суворин А.С.",
+    "en": "Suvorin"
+  },
+  "izdatelstvo-belarus": {
+    "ru": "Издательство «Беларусь»",
+    "en": "Belarus Publishing House"
+  },
+  "st-eugenia": {
+    "ru": "В пользу общины Святой Евгении",
+    "en": "In aid of the Community of St. Eugenia"
+  },
+  "george-stilke": {
+    "ru": "Георг Штильке",
+    "en": "George Stilke"
+  },
+  "saxony-ministry": {
+    "ru": "Министерство Саксонии (Vom Kgl. Sachs.)",
+    "en": "Saxon Ministry (Vom Kgl. Sachs.)"
+  },
+  "photographs": {
+    "ru": "Фотографии",
+    "en": "Photographs"
+  },
+  "photo-postcards": {
+    "ru": "Фотооткрытки",
+    "en": "Photo postcards"
+  },
+  "herman-poy": {
+    "ru": "Герман Пой",
+    "en": "Herman Poy"
+  },
+  "franz-karpovich": {
+    "ru": "Карпович Ф.",
+    "en": "Franz Karpovich"
+  },
+  "planeta-moscow": {
+    "ru": "Планета, Москва",
+    "en": "Planeta, Moscow"
+  },
+  "plakat-moscow": {
+    "ru": "Плакат, Москва",
+    "en": "Plakat, Moscow"
+  },
+  "minsvyazi-rb": {
+    "ru": "Министерство связи РБ",
+    "en": "Ministry of Communications of Belarus"
+  },
+  "makowski": {
+    "ru": "Маковский В.",
+    "en": "V. Makowski"
+  },
+  "ruderman": {
+    "ru": "Рудерман М.А.",
+    "en": "M.A. Ruderman"
+  },
+  "ruderman-ay": {
+    "ru": "Рудерман А.Я.",
+    "en": "A.Ya. Ruderman"
+  },
+  "shapiro": {
+    "ru": "Шапиро И. Х.",
+    "en": "I. Kh. Shapiro"
+  },
+  "rozovsky": {
+    "ru": "Розовский Л.",
+    "en": "L. Rozovsky"
+  },
+  "epstein": {
+    "ru": "Эпштейн М.",
+    "en": "M. Epstein"
+  },
+  "rubinstein": {
+    "ru": "Рубинштейн С.",
+    "en": "S. Rubinstein"
+  },
+  "belar": {
+    "ru": "Белар",
+    "en": "Belar"
+  },
+  "hudfond-bssr": {
+    "ru": "Белорусское отделение худ. фонда СССР",
+    "en": "Belarusian branch of the USSR Art Fund"
+  },
+  "voenizdat": {
+    "ru": "Воениздат министерства ВС СССР",
+    "en": "USSR Ministry of Armed Forces"
+  },
+  "stalin-printing-house": {
+    "ru": "Типография имени Сталина",
+    "en": "Stalin Printing House"
+  },
+  "artia": {
+    "ru": "Артиа Групп",
+    "en": "Artia"
+  },
+  "sovetsky-khudozhnik": {
+    "ru": "Советский художник, Москва",
+    "en": "Sovetsky Khudozhnik, Moscow"
+  },
+  "poligrafkombinat-kolasa": {
+    "ru": "Полиграфкомбинат Я. Коласа",
+    "en": "Yakub Kolas Printing Combine"
+  },
+  "planeta-soyuzpechat": {
+    "ru": "Планета – Союзпечать",
+    "en": "Planeta – Soyuzpechat"
+  },
+  "zmena": {
+    "ru": "Змена",
+    "en": "Zmena"
+  },
+  "kavaler": {
+    "ru": "Kavaler",
+    "en": "Kavaler"
+  },
+  "getman": {
+    "ru": "Getman",
+    "en": "Getman"
+  },
+  "ikc-rai": {
+    "ru": "ИКЦ Рай",
+    "en": "ICC Rai"
+  },
+  "monolog": {
+    "ru": "Монолог",
+    "en": "Monolog"
+  },
+  "belpochta": {
+    "ru": "Белпочта",
+    "en": "Belpochta"
+  },
+  "unipack": {
+    "ru": "Юнипак",
+    "en": "Unipack"
+  },
+  "riftur": {
+    "ru": "Рифтур",
+    "en": "Riftur"
+  },
+  "turist-moscow": {
+    "ru": "Турист, Москва",
+    "en": "Turist, Moscow"
+  },
+  "bufa": {
+    "ru": "Build- und Film-Amt (BUFA)",
+    "en": "Build- und Film-Amt (BUFA)"
+  },
+  "kontora-rossia": {
+    "ru": "Главная контора издания Россия",
+    "en": "Head Office of the Rossiya Edition"
+  },
+  "zviazda": {
+    "ru": "Звезда",
+    "en": "Zviazda"
+  }
+}

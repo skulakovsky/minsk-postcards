@@ -1,0 +1,78 @@
+{
+  "street": {
+    "title": { "ru": "Улицы", "en": "Streets" },
+    "name": { "ru": "Улица", "en": "Street" }
+  },
+  "avenue": {
+    "title": { "ru": "Проспекты", "en": "Avenues" },
+    "name": { "ru": "Проспекты", "en": "Avenues" }
+  },
+  "square": {
+    "title": { "ru": "Площади", "en": "Squares" },
+    "name": { "ru": "Площадь", "en": "Square" }
+  },
+  "areas": {
+    "title": { "ru": "Районы", "en": "Districts" },
+    "name": { "ru": "Районы", "en": "Districts" }
+  },
+  "stores": {
+    "title": { "ru": "Магазины", "en": "Shops" },
+    "name": { "ru": "Магазины", "en": "Shops" }
+  },
+  "building": {
+    "title": { "ru": "Здания", "en": "Buildings" },
+    "name": { "ru": "Здания", "en": "Building" }
+  },
+  "stations": {
+    "title": { "ru": "Вокзалы", "en": "Stations" },
+    "name": { "ru": "Вокзалы", "en": "Stations" }
+  },
+  "hotels": {
+    "title": { "ru": "Гостиницы", "en": "Hotels" },
+    "name": { "ru": "Гостиницы", "en": "Hotels" }
+  },
+  "theaters": {
+    "title": { "ru": "Театры и кинотеатры", "en": "Theaters and Cinemas" },
+    "name": { "ru": "Театры и кинотеатры", "en": "Theaters and Cinemas" }
+  },
+  "urban-env": {
+    "title": { "ru": "Городска среда", "en": "Urban environment" },
+    "name": { "ru": "Городска среда", "en": "Urban environment" }
+  },
+  "banks": {
+    "title": { "ru": "Банки", "en": "Banks" },
+    "name": { "ru": "Банки", "en": "Banks" }
+  },
+  "museums": {
+    "title": { "ru": "Музеи", "en": "Museums" },
+    "name": { "ru": "Музеи", "en": "Museums" }
+  },
+  "monuments": {
+    "title": { "ru": "Памятники", "en": "Monuments" },
+    "name": { "ru": "Памятники", "en": "Monuments" }
+  },
+  "education": {
+    "title": { "ru": "Учебные заведения", "en": "Educational institutions" },
+    "name": { "ru": "Учебные заведения", "en": "Educational institutions" }
+  },
+  "religious-object": {
+    "title": { "ru": "Религиозные объекты", "en": "Religious sites" },
+    "name": { "ru": "Религиозный объект", "en": "Religious site" }
+  },
+  "object": {
+    "title": { "ru": "Объекты", "en": "Objects" },
+    "name": { "ru": "Объект", "en": "Object" }
+  },
+  "sport-object": {
+    "title": { "ru": "Спортивные объекты", "en": "Sports facilities" },
+    "name": { "ru": "Спортивные объекты", "en": "Sports facilities" }
+  },
+  "special-object": {
+    "title": { "ru": "Особые объекты", "en": "Special objects" },
+    "name": { "ru": "Особый объект", "en": "Special object" }
+  },
+  "generic": {
+    "title": { "ru": "Общие виды", "en": "General views" },
+    "name": { "ru": "Общий вид", "en": "General view" }
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "fialko-2": {
+    "back": "7-2.00-back.jpg"
+  },
+  "fialko-3": {
+    "back": "7-3.00-back.jpg"
+  },
+  "noblesse-1": {
+    "back": "8-1.00-back.jpg"
+  },
+  "noblesse-2": {
+    "back": "8-2.00-back.jpg"
+  },
+  "noblesse-3": {
+    "back": "8-3.00-back.jpg"
+  },
+  "belarusian-red-cross-1920": {
+    "back": "1920_red_cross_00-back.jpg"
+  },
+  "lik-1965": {
+    "back": "1965_lik_00-back.jpg"
+  },
+  "minsvyazi-sssr-1965": {
+    "back": "1965_minsviaz_sssr_00-back.jpg"
+  },
+  "minsvyazi-sssr-1968": {
+    "back": "1968_minsvyazi_sssr_00-back.jpg"
+  },
+  "suvorin-1": {
+    "back": "16-1.00-back.jpg"
+  },
+  "suvorin-2": {
+    "back": "16-2.00-back.jpg"
+  },
+  "suvorin-3": {
+    "back": "16-3.00-back.jpg"
+  },
+  "suvorin-4": {
+    "back": "16-4.00-back.jpg"
+  },
+  "kaplan-17": {
+    "back": "1-17.00-back.jpg"
+  },
+  "fialko-4": {
+    "back": "7-4.00-back.jpg"
+  },
+  "minsvyazi-sssr-1964": {
+    "back": "1964_minsvyazi_sssr_00-back.jpg"
+  },
+  "st-eugenia-1": {
+    "back": "13-1.00-back.jpg"
+  },
+  "st-eugenia-2": {
+    "back": "13-2.00-back.jpg"
+  },
+  "herman-poy-1": {
+    "back": "11-1.00-back.jpg"
+  },
+  "franz-karpovich-4": {
+    "back": "17-4.00-back.jpg"
+  },
+  "planeta-moscow-1970": {
+    "back": "1970_planeta_00-back.jpg"
+  },
+  "minsvyazi-sssr-1972": {
+    "back": "1972_minsvyazi_ssr_00-back.jpg"
+  },
+  "minsvyazi-rb-1992": {
+    "back": "1992-minsv-rb.00-back.jpg"
+  },
+  "makowski-1": {
+    "back": "12-1.00-back.jpg"
+  },
+  "makowski-2": {
+    "back": "12-2.00-back.jpg"
+  },
+  "kaplan-4": {
+    "back": "1-4.00-back.jpg"
+  },
+  "ruderman-1": {
+    "back": "10-1.00-back.jpg"
+  },
+  "ruderman-ay-1": {
+    "back": "9-1.00-back.jpg"
+  },
+  "ruderman-ay-2": {
+    "back": "9-2.00-back.jpg"
+  },
+  "shapiro-1": {
+    "back": "6-1.00-back.jpg"
+  },
+  "shapiro-2": {
+    "back": "6-2.00-back.jpg"
+  },
+  "shapiro-3": {
+    "back": "6-3.00-back.jpg"
+  },
+  "rozovsky-2": {
+    "back": "4-2.00-back.jpg"
+  },
+  "epstein-3": {
+    "back": "3-3.00-back.jpg"
+  },
+  "rubinstein-1": {
+    "back": "2-1.00-back.jpg"
+  },
+  "rubinstein-2": {
+    "back": "2-2.00-back.jpg"
+  },
+  "rubinstein-3": {
+    "back": "2-3.00-back.jpg"
+  },
+  "rubinstein-4": {
+    "back": "2-4.00-back.jpg"
+  },
+  "kaplan-16": {
+    "back": "1-16.00-back.jpg"
+  },
+  "kaplan-5": {
+    "back": "1-5.00-back.jpg"
+  },
+  "kaplan-7": {
+    "back": "1-7.00-back.jpg"
+  },
+  "kaplan-9": {
+    "back": "1-9.00-back.jpg"
+  },
+  "kaplan-10": {
+    "back": "1-10.00-back.jpg"
+  },
+  "kaplan-12": {
+    "back": "1-12.00-back.jpg"
+  },
+  "kaplan-13": {
+    "back": "1-13.00-back.jpg"
+  },
+  "kaplan-15": {
+    "back": "1-15.00-back.jpg"
+  },
+  "belar-1939": {
+    "back": "1939_belar_00-back.jpg"
+  },
+  "hudfond-bssr-1940": {
+    "back": "1940th-hudfondsssr-00-back.jpg"
+  },
+  "voenizdat-1947": {
+    "back": "1947_voenizdat_00-back.jpg"
+  },
+  "stalin-printing-house-1956": {
+    "back": "1956_stalin_00-back.jpg"
+  },
+  "izogiz-1958": {
+    "back": "1958_izogiz_00-back.jpg"
+  },
+  "izogiz-1959": {
+    "back": "1959_izogiz_00-back.jpg"
+  },
+  "izogiz-1953-1": {
+    "back": "1953-izogiz-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1965-1": {
+    "back": "1965-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1965-2": {
+    "back": "1965-belarus-2.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1966-1": {
+    "back": "1966-belarus-1.00-back.jpg"
+  },
+  "poligrafkombinat-kolasa-1965-1": {
+    "back": "1965-poligraf-kolas-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1966-1": {
+    "back": "1966_minsviaz_sssr_1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1966-2": {
+    "back": "1966_minsviaz_sssr_2.00-back.jpg"
+  },
+  "artia-2008-1": {
+    "back": "2008-artia-1.00-back.jpg"
+  },
+  "artia-2008-2": {
+    "back": "2008-artia-2.00-back.jpg"
+  },
+  "belpochta-2002-1": {
+    "back": "2002-belpost-1.00-back.jpg"
+  },
+  "belpochta-2004-1": {
+    "back": "2004-belpost-1.00-back.jpg"
+  },
+  "belpochta-2005-1": {
+    "back": "2005-belpost-1.00-back.jpg"
+  },
+  "belpochta-2011-1": {
+    "back": "2011-belpost-1.00-back.jpg"
+  },
+  "belpochta-2012-1": {
+    "back": "2012-belpost-1.00-back.jpg"
+  },
+  "belpochta-2014-1": {
+    "back": "2014-belpost-1.00-back.jpg"
+  },
+  "belpochta-2019-1": {
+    "back": "2019-belpost-1.00-back.jpg"
+  },
+  "belpochta-2021-1": {
+    "back": "2021-belpost-1.00-back.jpg"
+  },
+  "belpochta-2022-1": {
+    "back": "2022-belpost-1.00-back.jpg"
+  },
+  "belpochta-2024-1": {
+    "back": "2024-belpost-1.00-back.jpg"
+  },
+  "belpochta-2025-1": {
+    "back": "2025-belpost-1.00-back.jpg"
+  },
+  "getman-1996-1": {
+    "back": "1996-getman-1.00-back.jpg"
+  },
+  "ikc-rai-1997-1": {
+    "back": "1997-rai-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1974-1": {
+    "back": "1974-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1975-1": {
+    "back": "1975-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1977-1": {
+    "back": "1977-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1978-1": {
+    "back": "1978-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1979-1": {
+    "back": "1979-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1984-1": {
+    "back": "1984-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1987-1": {
+    "back": "1987-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1987-2": {
+    "back": "1987-belarus-2.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1993-1": {
+    "back": "1993-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1994-1": {
+    "back": "1994-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-2004-1": {
+    "back": "2004-belarus-1.00-back.jpg"
+  },
+  "kavaler-1993-1": {
+    "back": "1993-kavaler-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1974-1": {
+    "back": "1974-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1977-1": {
+    "back": "1977-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1978-1": {
+    "back": "1978-minsvyazi-ssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1980-1": {
+    "back": "1980-minsvyazi-ssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1984-1": {
+    "back": "1984-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1986-1": {
+    "back": "1986-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1987-1": {
+    "back": "1987-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1989-1": {
+    "back": "1989-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1990-1": {
+    "back": "1990-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1991-1": {
+    "back": "1991-minsv-sssr-1.00-back.jpg"
+  },
+  "monolog-1998-1": {
+    "back": "1998-monolog-1.00-back.jpg"
+  },
+  "plakat-moscow-1978-1": {
+    "back": "1978-plakat-1.00-back.jpg"
+  },
+  "plakat-moscow-1990-1": {
+    "back": "1990-plaka-1.00-back.jpg"
+  },
+  "plakat-moscow-1990-2": {
+    "back": "1990-plakat-2.00-back.jpg"
+  },
+  "planeta-moscow-1974-1": {
+    "back": "1974-planeta-1.00-back.jpg"
+  },
+  "planeta-moscow-1978-1": {
+    "back": "1978-planeta-1.00-back.jpg"
+  },
+  "planeta-moscow-1978-2": {
+    "back": "1978-planeta-2.00-back.jpg"
+  },
+  "planeta-moscow-1979-1": {
+    "back": "1979-planeta-1.00-back.jpg"
+  },
+  "planeta-moscow-1980-1": {
+    "back": "1980-planeta-1.00-back.jpg"
+  },
+  "planeta-moscow-1985-1": {
+    "back": "1985-planeta-1.00-back.jpg"
+  },
+  "planeta-moscow-1989-1": {
+    "back": "1989-planeta-1.00-back.jpg"
+  },
+  "planeta-soyuzpechat-1980-1": {
+    "back": "1980-aeroflot-1.00-back.jpg"
+  },
+  "riftur-2008-1": {
+    "back": "2008-riftur-1.00-back.jpg"
+  },
+  "riftur-2012-1": {
+    "back": "2012-riftur-1.00-back.jpg"
+  },
+  "riftur-2013-1": {
+    "back": "2013-riftur-1.00-back.jpg"
+  },
+  "unipack-2002-1": {
+    "back": "2002-unipack-1.00-back.jpg"
+  },
+  "zmena-1991-1": {
+    "back": "1991-zmena-1.00-back.jpg"
+  },
+  "fialko-10": {
+    "back": "7-10.00-back.jpg"
+  },
+  "fialko-11": {
+    "back": "7-11.00-back.jpg"
+  },
+  "fialko-6": {
+    "back": "7-6.00-back.jpg"
+  },
+  "fialko-7": {
+    "back": "7-7.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1982-1": {
+    "back": "1982-belarus-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1981-1": {
+    "back": "1981-belarus-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1982-1": {
+    "back": "1982-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1983-1": {
+    "back": "1983-minsv-sssr-1.00-back.jpg"
+  },
+  "planeta-moscow-1982-1": {
+    "back": "1982-planeta-1.00-back.jpg"
+  },
+  "planeta-moscow-1983-1": {
+    "back": "1983-planeta-1.00-back.jpg"
+  },
+  "turist-moscow-1980-1": {
+    "back": "1980-turist-1.00-back.jpg"
+  },
+  "izogiz-1953-2": {
+    "back": "1953-izogiz-2.00-back.jpg"
+  },
+  "izogiz-1953-3": {
+    "back": "1953-izogiz-3.00-back.jpg"
+  },
+  "kontora-rossia-1910-1": {
+    "back": "kontora-rossia-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1964-1": {
+    "back": "1964-belarus-1.00-back.jpg"
+  },
+  "izdatelstvo-belarus-1965-3": {
+    "back": "1965-belarus-3.00-back.jpg"
+  },
+  "izogiz-1954-1": {
+    "back": "1954-izogiz-1.00-back.jpg"
+  },
+  "izogiz-1956-1": {
+    "back": "1956-izogiz-1.00-back.jpg"
+  },
+  "izogiz-1957-1": {
+    "back": "1957-izogiz-1.00-back.jpg"
+  },
+  "izogiz-1957-2": {
+    "back": "1957-izogiz-2.00-back.jpg"
+  },
+  "minsvyazi-sssr-1954-1": {
+    "back": "1954-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1967-1": {
+    "back": "1967-minsv-sssr-1.00-back.jpg"
+  },
+  "minsvyazi-sssr-1969-1": {
+    "back": "1969-minsv-sssr-1.00-back.jpg"
+  },
+  "poligrafkombinat-kolasa-1962-1": {
+    "back": "1962-kolasa-1.00-back.jpg"
+  },
+  "poligrafkombinat-kolasa-1967-1": {
+    "back": "1967-kolas-1.00-back.jpg"
+  },
+  "poligrafkombinat-kolasa-1967-2": {
+    "back": "1967-kolas-2.00-back.jpg"
+  },
+  "poligrafkombinat-kolasa-1969-1": {
+    "back": "1969-kolasa-1.00-back.jpg"
+  },
+  "sovetsky-khudozhnik-1967-1": {
+    "back": "1967-sovhud-1.00-back.jpg"
+  },
+  "sovetsky-khudozhnik-1967-2": {
+    "back": "1967-sovhud-2.00-back.jpg"
+  },
+  "sovetsky-khudozhnik-1969-1": {
+    "back": "1969-sovhud-1.00-back.jpg"
+  },
+  "stalin-printing-house-1957-1": {
+    "back": "1957-stalin-1.00-back.jpg"
+  },
+  "stalin-printing-house-1957-2": {
+    "back": "1957-stalin-2.00-back.jpg"
+  },
+  "zviazda-1967-1": {
+    "back": "1967-zviazda-1.00-back.jpg"
+  },
+  "zviazda-1967-2": {
+    "back": "1967-zviazda-2.00-back.jpg"
+  },
+  "zviazda-1969-1": {
+    "back": "1969-zviazda-1.00-back.jpg"
+  }
+}

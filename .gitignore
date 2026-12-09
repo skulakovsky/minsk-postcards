@@ -1,0 +1,17 @@
+# Исходные сканы и приватное
+scans/
+do-not-upload/
+
+# Генерируется из scans/ командой python tools/make_images.py
+images/full/
+images/thumbs/
+images/backs/
+
+# Служебное
+tools/__pycache__/
+tools/backups/
+*.bak
+_t.html
+*.pyc
+Thumbs.db
+desktop.ini

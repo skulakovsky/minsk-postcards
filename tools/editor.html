@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Редактор данных</title>
+  <style>
+    :root { --paper: #f4efe6; --card: #fffdf8; --ink: #2b2420; --muted: #7d7167; --accent: #7a2e1f; --line: #ddd3c3; --ok: #2f6b3a; --bad: #a3271b; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; height: 100vh; display: flex; flex-direction: column; }
+    header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 8px 16px; background: var(--card); border-bottom: 1px solid var(--line); }
+    header h1 { font: 20px Georgia, serif; margin: 0 8px 0 0; }
+    .tabs button { border: 1px solid var(--line); background: none; padding: 4px 14px; cursor: pointer; font: inherit; }
+    .tabs button[aria-pressed="true"] { background: var(--ink); color: var(--card); border-color: var(--ink); }
+    .progress { color: var(--muted); font-size: 13px; margin-left: auto; }
+    .bar { width: 160px; height: 6px; background: var(--line); display: inline-block; vertical-align: middle; margin-left: 6px; }
+    .bar i { display: block; height: 100%; background: var(--ok); }
+    main { flex: 1; display: flex; min-height: 0; }
+    aside { width: 340px; display: flex; flex-direction: column; border-right: 1px solid var(--line); background: var(--card); min-height: 0; }
+    .filters { padding: 10px; display: grid; gap: 6px; border-bottom: 1px solid var(--line); }
+    input, select, textarea, button { font: inherit; }
+    input[type=text], input[type=search], select { width: 100%; padding: 5px 8px; border: 1px solid var(--line); background: #fff; }
+    .list { overflow-y: auto; flex: 1; }
+    .row { display: flex; gap: 8px; align-items: center; padding: 5px 10px; border-bottom: 1px solid var(--line); cursor: pointer; }
+    .row:hover { background: #f3ece0; }
+    .row.cur { background: #ead9c4; }
+    .row img { width: 44px; height: 44px; object-fit: contain; background: #fff; border: 1px solid var(--line); flex: none; }
+    .row .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .row .s { font-size: 12px; color: var(--muted); }
+    .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; background: var(--line); }
+    .dot.no { background: var(--bad); } .dot.yes { background: var(--ok); }
+    .pane { flex: 1; overflow-y: auto; padding: 16px 20px; min-width: 0; }
+    .edit { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(320px, 440px); gap: 20px; align-items: start; }
+    @media (max-width: 1000px) { .edit { grid-template-columns: 1fr; } aside { width: 240px; } }
+    .pic { background: #222; text-align: center; position: sticky; top: 0; }
+    .pic img { max-width: 100%; max-height: calc(100vh - 150px); display: block; margin: 0 auto; }
+    label { display: block; font-size: 13px; color: var(--muted); margin: 10px 0 2px; }
+    .facts { color: var(--muted); font-size: 13px; margin: 0 0 6px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; min-height: 28px; }
+    .chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 4px 2px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .chip button { border: 0; background: none; cursor: pointer; color: var(--muted); font-size: 16px; line-height: 1; padding: 0 6px; }
+    .chip button:hover { color: var(--bad); }
+    .sugg { border: 1px solid var(--line); background: #fff; max-height: 220px; overflow-y: auto; }
+    .sugg div { padding: 4px 8px; cursor: pointer; display: flex; justify-content: space-between; gap: 10px; }
+    .sugg div.act, .sugg div:hover { background: #ead9c4; }
+    .sugg small { color: var(--muted); }
+    .btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; align-items: center; }
+    button.main { background: var(--accent); color: #fff; border: 0; padding: 7px 18px; cursor: pointer; }
+    button.sec { background: #fff; border: 1px solid var(--line); padding: 6px 14px; cursor: pointer; }
+    button:disabled { opacity: .5; cursor: default; }
+    .msg { font-size: 14px; } .msg.ok { color: var(--ok); } .msg.bad { color: var(--bad); }
+    .hint { color: var(--muted); font-size: 12px; }
+    details { margin-top: 14px; border: 1px solid var(--line); background: var(--card); padding: 6px 10px; }
+    summary { cursor: pointer; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 10px; }
+    table { border-collapse: collapse; width: 100%; background: var(--card); }
+    td, th { border-bottom: 1px solid var(--line); padding: 5px 8px; text-align: left; vertical-align: middle; }
+    th { font-size: 12px; color: var(--muted); font-weight: 600; position: sticky; top: 0; background: var(--card); }
+    td input { min-width: 120px; }
+    .empty { color: var(--muted); padding: 40px 0; text-align: center; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Редактор данных</h1>
+    <span class="tabs">
+      <button type="button" id="tab-cards" aria-pressed="true">Открытки</button>
+      <button type="button" id="tab-places" aria-pressed="false">Места</button>
+    </span>
+    <span class="progress" id="progress"></span>
+    <button type="button" class="sec" id="build" title="Пересобрать pages/ и sitemap.xml (tools/make_pages.py)">Обновить страницы для поиска</button>
+  </header>
+  <main>
+    <aside id="side">
+      <div class="filters" id="filters"></div>
+      <div class="list" id="list"></div>
+    </aside>
+    <div class="pane" id="pane"><p class="empty">Загрузка…</p></div>
+  </main>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  function el(tag, attrs) {
+    var n = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === 'text') n.textContent = attrs[k];
+      else if (k === 'class') n.className = attrs[k];
+      else if (k === 'on') Object.keys(attrs.on).forEach(function (e) { n.addEventListener(e, attrs.on[e]); });
+      else n.setAttribute(k, attrs[k]);
+    });
+    for (var i = 2; i < arguments.length; i++) {
+      var ch = arguments[i];
+      if (ch != null) n.appendChild(typeof ch === 'string' ? document.createTextNode(ch) : ch);
+    }
+    return n;
+  }
+  function loc(o) { return o ? (typeof o === 'string' ? o : o.ru || o.en || '') : ''; }
+
+  var cards = [], tags = {}, pubs = {}, types = {}, cities = {}, periods = {};
+  var tab = 'cards';
+  var f = { q: '', show: 'todo', pub: '' };
+  var cur = null;      // the card being edited
+  var draft = null;    // { ru, en, tags: [] }
+  var dirty = false;
+  var visible = [];
+
+  function api(path, body) {
+    return fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Editor': '1' }, body: JSON.stringify(body || {}) })
+      .then(function (r) { return r.json().catch(function () { return { ok: false, error: 'HTTP ' + r.status }; }); })
+      .catch(function () { return { ok: false, error: 'Нет связи с редактором. Он запущен? (python tools/editor.py)' }; });
+  }
+  function getJSON(u) { return fetch(u + '?t=' + Date.now()).then(function (r) { if (!r.ok) throw new Error(u); return r.json(); }); }
+
+  function untitled(c) { var t = loc(c.title).trim().toLowerCase(); return !t || t === 'без названия'; }
+  function missing(c) { return untitled(c) || !(c.tags && c.tags.length); }
+  function yl(c) { return c.year != null ? (c.circa ? 'ок. ' : '') + c.year : c.yearFrom + '–' + c.yearTo; }
+  function pubName(id) { return loc(pubs[id]) || id || ''; }
+  function cat(c) { return [c.series != null ? 'серия ' + c.series : '', c.number != null ? '№ ' + c.number : ''].filter(Boolean).join(', '); }
+
+  // ---- header -----------------------------------------------------------
+  function progress() {
+    var n = cards.length, noT = cards.filter(untitled).length, noG = cards.filter(function (c) { return !(c.tags && c.tags.length); }).length;
+    var done = cards.filter(function (c) { return !missing(c); }).length;
+    var geoTags = Object.keys(tags).filter(function (k) { return tags[k].coords; }).length;
+    var p = $('progress');
+    p.textContent = 'Готово ' + done + ' из ' + n + ' · без названия: ' + noT + ' · без тегов: ' + noG + ' · места с координатами: ' + geoTags + ' из ' + Object.keys(tags).length;
+    p.appendChild(el('span', { class: 'bar' }, el('i', { style: 'width:' + Math.round(done * 100 / Math.max(1, n)) + '%' })));
+  }
+  function setTab(t) {
+    if (dirty && !confirm('Есть несохранённые правки. Перейти без сохранения?')) return;
+    dirty = false; tab = t;
+    $('tab-cards').setAttribute('aria-pressed', t === 'cards'); $('tab-places').setAttribute('aria-pressed', t === 'places');
+    $('side').style.display = t === 'cards' ? '' : 'none';
+    if (t === 'cards') { drawFilters(); drawList(); drawCard(); } else drawPlaces();
+  }
+
+  // ---- cards: list and filters -----------------------------------------
+  function drawFilters() {
+    var box = $('filters'); box.replaceChildren();
+    var q = el('input', { type: 'search', placeholder: 'Поиск: название, издатель, номер…', value: f.q, 'aria-label': 'Поиск' });
+    q.addEventListener('input', function () { f.q = q.value; drawList(); });
+    var show = el('select', { 'aria-label': 'Показать' });
+    [['todo', 'Нужно заполнить'], ['notitle', 'Без названия'], ['notags', 'Без тегов'], ['all', 'Все открытки']].forEach(function (o) {
+      var op = el('option', { value: o[0], text: o[1] }); if (o[0] === f.show) op.selected = true; show.appendChild(op);
+    });
+    show.addEventListener('change', function () { f.show = show.value; drawList(); });
+    var pub = el('select', { 'aria-label': 'Издатель' });
+    pub.appendChild(el('option', { value: '', text: 'Все издатели' }));
+    var seen = {}; cards.forEach(function (c) { if (c.publisher) seen[c.publisher] = 1; });
+    Object.keys(seen).sort(function (a, b) { return pubName(a).localeCompare(pubName(b), 'ru'); }).forEach(function (id) {
+      var op = el('option', { value: id, text: pubName(id) }); if (id === f.pub) op.selected = true; pub.appendChild(op);
+    });
+    pub.addEventListener('change', function () { f.pub = pub.value; drawList(); });
+    box.appendChild(q); box.appendChild(show); box.appendChild(pub);
+  }
+  function drawList() {
+    var q = f.q.trim().toLowerCase();
+    visible = cards.filter(function (c) {
+      if (f.pub && c.publisher !== f.pub) return false;
+      if (f.show === 'todo' && !missing(c)) return false;
+      if (f.show === 'notitle' && !untitled(c)) return false;
+      if (f.show === 'notags' && (c.tags && c.tags.length)) return false;
+      if (q) {
+        var hay = [c.id, loc(c.title), c.title && c.title.en, pubName(c.publisher), c.series, c.number, yl(c)].join(' ').toLowerCase();
+        return hay.indexOf(q) >= 0;
+      }
+      return true;
+    });
+    var list = $('list'); list.replaceChildren();
+    if (!visible.length) list.appendChild(el('p', { class: 'empty', text: 'Ничего нет' }));
+    visible.slice(0, 400).forEach(function (c) {
+      var row = el('div', { class: 'row' + (cur === c ? ' cur' : ''), tabindex: '0', 'data-id': c.id },
+        el('img', { src: '../images/thumbs/' + encodeURIComponent(c.file), loading: 'lazy', alt: '' }),
+        el('div', null,
+          el('div', { class: 't' }, el('span', { class: 'dot ' + (untitled(c) ? 'no' : 'yes'), title: 'название' }), el('span', { class: 'dot ' + ((c.tags && c.tags.length) ? 'yes' : 'no'), title: 'теги' }), loc(c.title) || c.id),
+          el('div', { class: 's', text: [pubName(c.publisher), yl(c), cat(c)].filter(Boolean).join(' · ') })));
+      var go = function () { select(c); };
+      row.addEventListener('click', go);
+      row.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
+      list.appendChild(row);
+    });
+    if (visible.length > 400) list.appendChild(el('p', { class: 'hint', text: 'Показаны первые 400 из ' + visible.length + '. Сузьте фильтр.' }));
+    progress();
+  }
+
+  function select(c) {
+    if (dirty && !confirm('Есть несохранённые правки. Перейти без сохранения?')) return;
+    cur = c; dirty = false;
+    var t = c.title || {};
+    draft = { ru: untitled(c) ? '' : (t.ru || ''), en: untitled(c) ? '' : (t.en || ''), tags: (c.tags || []).slice() };
+    drawList(); drawCard();
+  }
+
+  // ---- cards: the form --------------------------------------------------
+  function drawCard() {
+    var pane = $('pane'); pane.replaceChildren();
+    if (!cur) { pane.appendChild(el('p', { class: 'empty', text: 'Выберите открытку слева' })); return; }
+    var c = cur;
+    var msg = el('span', { class: 'msg' });
+    var inRu = el('input', { type: 'text', value: draft.ru, id: 'f-ru', placeholder: 'Например: Захарьевская улица' });
+    var inEn = el('input', { type: 'text', value: draft.en, id: 'f-en', placeholder: 'Zakharievskaya Street' });
+    inRu.addEventListener('input', function () { draft.ru = inRu.value; dirty = true; });
+    inEn.addEventListener('input', function () { draft.en = inEn.value; dirty = true; });
+    var chips = el('div', { class: 'chips' });
+    var tagIn = el('input', { type: 'text', placeholder: 'Добавить место: начните вводить…', 'aria-label': 'Добавить тег', autocomplete: 'off' });
+    var sugg = el('div', { class: 'sugg', hidden: '' });
+    var actIdx = -1, matches = [];
+
+    function drawChips() {
+      chips.replaceChildren();
+      if (!draft.tags.length) chips.appendChild(el('span', { class: 'hint', text: 'Тегов нет' }));
+      draft.tags.forEach(function (id) {
+        chips.appendChild(el('span', { class: 'chip' }, loc(tags[id]) || id,
+          el('button', { type: 'button', 'aria-label': 'Убрать ' + id, text: '×', on: { click: function () { draft.tags = draft.tags.filter(function (x) { return x !== id; }); dirty = true; drawChips(); } } })));
+      });
+    }
+    function addTag(id) { if (draft.tags.indexOf(id) < 0) draft.tags.push(id); dirty = true; tagIn.value = ''; closeSugg(); drawChips(); }
+    function closeSugg() { sugg.hidden = true; sugg.replaceChildren(); actIdx = -1; }
+    function openSugg() {
+      var q = tagIn.value.trim().toLowerCase(); sugg.replaceChildren();
+      if (!q) { sugg.hidden = true; return; }
+      matches = Object.keys(tags).filter(function (id) {
+        return draft.tags.indexOf(id) < 0 && ((tags[id].ru || '') + ' ' + (tags[id].en || '') + ' ' + id).toLowerCase().indexOf(q) >= 0;
+      }).sort(function (a, b) { return loc(tags[a]).localeCompare(loc(tags[b]), 'ru'); }).slice(0, 30);
+      matches.forEach(function (id, i) {
+        sugg.appendChild(el('div', { class: i === actIdx ? 'act' : '', on: { mousedown: function (e) { e.preventDefault(); addTag(id); } } },
+          el('span', { text: loc(tags[id]) }), el('small', { text: (loc(types[tags[id].type] && types[tags[id].type].name) || tags[id].type) + ' · ' + (tagCount[id] || 0) })));
+      });
+      sugg.appendChild(el('div', { class: 'newplace', on: { mousedown: function (e) { e.preventDefault(); newPlace.open = true; newRu.value = tagIn.value.trim(); suggestId(); newRu.focus(); closeSugg(); } } },
+        el('span', { text: '+ Создать новое место «' + tagIn.value.trim() + '»' }), el('small', { text: '' })));
+      sugg.hidden = false;
+    }
+    tagIn.addEventListener('input', function () { actIdx = -1; openSugg(); });
+    tagIn.addEventListener('blur', function () { setTimeout(closeSugg, 100); });
+    tagIn.addEventListener('keydown', function (e) {
+      var n = sugg.children.length;
+      if (e.key === 'ArrowDown' && n) { e.preventDefault(); actIdx = Math.min(n - 1, actIdx + 1); openSuggKeep(); }
+      else if (e.key === 'ArrowUp' && n) { e.preventDefault(); actIdx = Math.max(0, actIdx - 1); openSuggKeep(); }
+      else if (e.key === 'Enter') {
+        e.preventDefault();
+        var i = actIdx >= 0 ? actIdx : (matches.length === 1 ? 0 : -1);
+        if (i >= 0 && matches[i]) addTag(matches[i]);
+      } else if (e.key === 'Escape') closeSugg();
+    });
+    function openSuggKeep() { var k = actIdx; openSugg(); actIdx = k; Array.prototype.forEach.call(sugg.children, function (d, i) { d.classList.toggle('act', i === k); }); }
+
+    // new place form
+    var newPlace = el('details');
+    var newRu = el('input', { type: 'text', placeholder: 'Название (рус)' });
+    var newEn = el('input', { type: 'text', placeholder: 'Name (English)' });
+    var newId = el('input', { type: 'text', placeholder: 'id латиницей, например nemiga-st' });
+    var newType = el('select');
+    Object.keys(types).forEach(function (k) { newType.appendChild(el('option', { value: k, text: loc(types[k].title) })); });
+    var newGeo = el('input', { type: 'text', placeholder: 'Ссылка на панораму (необязательно)' });
+    var newCo = el('input', { type: 'text', placeholder: 'Координаты: 53.9006, 27.5590 (необязательно)' });
+    var newMsg = el('span', { class: 'msg' });
+    function translit(s) {
+      var m = { а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'e', ж: 'zh', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ф: 'f', х: 'kh', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'shch', ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya' };
+      return s.toLowerCase().split('').map(function (ch) { return m[ch] != null ? m[ch] : ch; }).join('').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    }
+    function suggestId() { if (!newId.value || newId.dataset.auto === '1') { newId.value = translit(newEn.value || newRu.value); newId.dataset.auto = '1'; } }
+    newRu.addEventListener('input', suggestId); newEn.addEventListener('input', suggestId);
+    newId.addEventListener('input', function () { newId.dataset.auto = '0'; });
+    var newSave = el('button', { type: 'button', class: 'sec', text: 'Создать место и добавить к открытке', on: { click: function () {
+      newSave.disabled = true; newMsg.className = 'msg'; newMsg.textContent = 'Сохраняю…';
+      api('/api/tag', { create: true, id: newId.value.trim(), city: c.city, type: newType.value, ru: newRu.value, en: newEn.value, panorama: newGeo.value, coords: newCo.value }).then(function (r) {
+        newSave.disabled = false;
+        if (!r.ok) { newMsg.className = 'msg bad'; newMsg.textContent = r.error; return; }
+        tags[r.id] = r.tag; addTag(r.id); newPlace.open = false; newRu.value = newEn.value = newId.value = newGeo.value = newCo.value = ''; newMsg.textContent = '';
+      });
+    } } });
+    newPlace.appendChild(el('summary', { text: 'Нового места нет в списке? Создать' }));
+    newPlace.appendChild(el('div', { class: 'grid2' }, el('div', null, el('label', { text: 'Название (рус)' }), newRu), el('div', null, el('label', { text: 'Name (English)' }), newEn)));
+    newPlace.appendChild(el('div', { class: 'grid2' }, el('div', null, el('label', { text: 'id' }), newId), el('div', null, el('label', { text: 'Тип' }), newType)));
+    newPlace.appendChild(el('label', { text: 'Координаты' })); newPlace.appendChild(newCo);
+    newPlace.appendChild(el('label', { text: 'Панорама' })); newPlace.appendChild(newGeo);
+    newPlace.appendChild(el('div', { class: 'btns' }, newSave, newMsg));
+
+    function save(goNext) {
+      saveBtn.disabled = saveNext.disabled = true; msg.className = 'msg'; msg.textContent = 'Сохраняю…';
+      api('/api/card', { id: c.id, title: { ru: draft.ru, en: draft.en }, tags: draft.tags }).then(function (r) {
+        saveBtn.disabled = saveNext.disabled = false;
+        if (!r.ok) { msg.className = 'msg bad'; msg.textContent = r.error; return; }
+        c.title = r.title; c.tags = r.tags; dirty = false; countTags();
+        msg.className = 'msg ok'; msg.textContent = 'Сохранено';
+        var i = visible.indexOf(c);
+        drawList();
+        if (goNext) {
+          // after saving, the card may drop out of the filtered list; the next one is at the same position
+          var nxt = visible.indexOf(c) >= 0 ? visible[visible.indexOf(c) + 1] : visible[i];
+          if (nxt) select(nxt); else { cur = null; drawCard(); }
+        }
+      });
+    }
+    var saveBtn = el('button', { type: 'button', class: 'sec', text: 'Сохранить', on: { click: function () { save(false); } } });
+    var saveNext = el('button', { type: 'button', class: 'main', text: 'Сохранить и дальше (Ctrl+Enter)', on: { click: function () { save(true); } } });
+    var skip = el('button', { type: 'button', class: 'sec', text: 'Пропустить', on: { click: function () { var i = visible.indexOf(c); var n = visible[i + 1]; if (n) select(n); } } });
+
+    var pic = el('div', { class: 'pic' }, el('img', { src: '../images/full/' + encodeURIComponent(c.file), alt: loc(c.title) }));
+    var form = el('div', null,
+      el('p', { class: 'facts', text: [c.id, pubName(c.publisher), yl(c), cat(c)].filter(Boolean).join(' · ') }),
+      el('label', { for: 'f-ru', text: 'Название (рус)' }), inRu,
+      el('label', { for: 'f-en', text: 'Title (English)' }), inEn,
+      el('p', { class: 'hint', text: 'Пустое название сохранится как «Без названия». Если заполнен только один язык, второй возьмёт его же.' }),
+      el('label', { text: 'Места и теги' }), chips, tagIn, sugg, newPlace,
+      el('div', { class: 'btns' }, saveNext, saveBtn, skip, msg));
+    pane.appendChild(el('div', { class: 'edit' }, pic, form));
+    drawChips();
+    inRu.focus();
+  }
+
+  var tagCount = {};
+  function countTags() { tagCount = {}; cards.forEach(function (c) { (c.tags || []).forEach(function (t) { tagCount[t] = (tagCount[t] || 0) + 1; }); }); }
+
+  // ---- places -----------------------------------------------------------
+  function drawPlaces() {
+    var pane = $('pane'); pane.replaceChildren();
+    var only = el('select', { 'aria-label': 'Показать' });
+    [['nocoords', 'Без координат'], ['nogeo', 'Без ссылки на панораму'], ['all', 'Все места']].forEach(function (o) { only.appendChild(el('option', { value: o[0], text: o[1] })); });
+    var q = el('input', { type: 'search', placeholder: 'Поиск по месту…', 'aria-label': 'Поиск' });
+    var holder = el('div');
+    pane.appendChild(el('div', { class: 'filters', style: 'grid-template-columns:200px 1fr;border:0;padding:0 0 10px' }, only, q));
+    pane.appendChild(el('p', { class: 'hint', text: 'Координаты: широта и долгота через запятую, например 53.9006, 27.5590 (в Яндекс или Google Картах: правая кнопка по точке, потом нажать на цифры, чтобы скопировать). Они нужны для страницы «Карта». Ссылка на панораму (например https://yandex.by/maps/-/CXsrIA9k) нужна только для значка панорамы у открыток, на координаты она не влияет.' }));
+    pane.appendChild(holder);
+    function draw() {
+      var s = q.value.trim().toLowerCase();
+      var ids = Object.keys(tags).filter(function (id) {
+        if (only.value === 'nogeo' && tags[id].panorama) return false;
+        if (only.value === 'nocoords' && tags[id].coords) return false;
+        return !s || (tags[id].ru + ' ' + tags[id].en + ' ' + id).toLowerCase().indexOf(s) >= 0;
+      }).sort(function (a, b) { return (tagCount[b] || 0) - (tagCount[a] || 0) || loc(tags[a]).localeCompare(loc(tags[b]), 'ru'); });
+      holder.replaceChildren();
+      if (!ids.length) { holder.appendChild(el('p', { class: 'empty', text: 'Ничего нет' })); return; }
+      var tb = el('table');
+      tb.appendChild(el('tr', null, el('th', { text: 'Место' }), el('th', { text: 'Name' }), el('th', { text: 'Тип' }), el('th', { text: 'Откр.' }), el('th', { text: 'Эпоха' }), el('th', { text: 'То же место (id через запятую)' }), el('th', { text: 'Координаты (широта, долгота)' }), el('th', { text: 'Ссылка на панораму' }), el('th')));
+      ids.slice(0, 300).forEach(function (id) {
+        var t = tags[id];
+        var ru = el('input', { type: 'text', value: t.ru || '' }), en = el('input', { type: 'text', value: t.en || '' });
+        var geo = el('input', { type: 'text', value: t.panorama || '', placeholder: 'https://…' });
+        var co = el('input', { type: 'text', value: t.coords ? t.coords.lat + ', ' + t.coords.lng : '', placeholder: '53.9006, 27.5590' });
+        var ty = el('select'); Object.keys(types).forEach(function (k) { var o = el('option', { value: k, text: loc(types[k].title) }); if (k === t.type) o.selected = true; ty.appendChild(o); });
+        var pe = el('select'); pe.appendChild(el('option', { value: '', text: 'любая' }));
+        Object.keys(periods).forEach(function (k) { var o = el('option', { value: k, text: loc(periods[k].title) }); if (k === t.period) o.selected = true; pe.appendChild(o); });
+        var sm = el('input', { type: 'text', value: [].concat(t.same || []).join(', '), placeholder: 'theater-kupaly' });
+        var st = el('span', { class: 'msg' });
+        var b = el('button', { type: 'button', class: 'sec', text: 'Сохранить', on: { click: function () {
+          b.disabled = true; st.className = 'msg'; st.textContent = '…';
+          api('/api/tag', { id: id, ru: ru.value, en: en.value, type: ty.value, panorama: geo.value, coords: co.value, period: pe.value, same: sm.value }).then(function (r) {
+            b.disabled = false;
+            if (!r.ok) { st.className = 'msg bad'; st.textContent = r.error; return; }
+            tags[id] = r.tag; co.value = r.tag.coords ? r.tag.coords.lat + ', ' + r.tag.coords.lng : ''; st.className = 'msg ok'; st.textContent = 'ок'; progress();
+          });
+        } } });
+        tb.appendChild(el('tr', null, el('td', null, ru), el('td', null, en), el('td', null, ty), el('td', { text: String(tagCount[id] || 0) }), el('td', null, pe), el('td', null, sm), el('td', null, co), el('td', null, geo), el('td', null, b, st)));
+      });
+      holder.appendChild(tb);
+      if (ids.length > 300) holder.appendChild(el('p', { class: 'hint', text: 'Показаны первые 300 из ' + ids.length + '.' }));
+    }
+    only.addEventListener('change', draw); q.addEventListener('input', draw);
+    draw();
+  }
+
+  // ---- start ------------------------------------------------------------
+  $('tab-cards').addEventListener('click', function () { setTab('cards'); });
+  $('tab-places').addEventListener('click', function () { setTab('places'); });
+  $('build').addEventListener('click', function () {
+    var b = $('build'); b.disabled = true; var old = b.textContent; b.textContent = 'Собираю…';
+    api('/api/build').then(function (r) { b.disabled = false; b.textContent = old; alert(r.ok ? r.log : 'Ошибка: ' + r.error); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && tab === 'cards' && cur) { e.preventDefault(); var b = document.querySelector('button.main'); if (b && !b.disabled) b.click(); }
+  });
+  window.addEventListener('beforeunload', function (e) { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+
+  Promise.all([getJSON('../data/postcards.json'), getJSON('../data/tags.json'), getJSON('../data/publishers.json'), getJSON('../data/tag-types.json'), getJSON('../data/cities.json'), getJSON('../data/periods.json')])
+    .then(function (r) {
+      cards = r[0]; tags = r[1]; pubs = r[2]; types = r[3]; cities = r[4]; periods = r[5];
+      countTags(); drawFilters(); drawList(); drawCard();
+    })
+    .catch(function (e) { $('pane').replaceChildren(el('p', { class: 'empty', text: 'Не удалось загрузить данные (' + e.message + '). Откройте страницу через python tools/editor.py, а не двойным щелчком.' })); });
+})();
+</script>
+</body>
+</html>
