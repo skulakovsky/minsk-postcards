@@ -187,7 +187,7 @@ class Site:
         return f"pages/publisher/{slug(pid)}.html"
 
     def card_name(self, c):
-        """(name, generic): the title, or 'Открытка, <издатель>' for postcards without a title."""
+        """(name, generic): the title, or 'Открытка, <publisher>' (ru) for postcards without a title."""
         title = loc(c.get("title"))
         if not title or title.lower() == "без названия":
             return f'Открытка, {self.pub_name(c.get("publisher", ""))}', True

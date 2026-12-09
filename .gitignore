@@ -1,13 +1,18 @@
-# Исходные сканы и приватное
+# Source scans and private files
 scans/
 do-not-upload/
 
-# Генерируется из scans/ командой python tools/make_images.py
+# Generated from scans/ by: python tools/make_images.py
 images/full/
 images/thumbs/
 images/backs/
 
-# Служебное
+# Private working notes (kept locally only)
+AGENTS.md
+CONTEXT.md
+docs/
+
+# Misc
 tools/__pycache__/
 tools/backups/
 *.bak

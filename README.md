@@ -1,89 +1,92 @@
-# Музей открыток Минска (Minsk Postcard Museum)
+# Minsk Postcard Museum (Музей открыток Минска)
 
-Статический сайт-музей открыток Минска (слоган «Больше чем просто открытки»; позже сюда можно добавить и другие города). Сейчас сайт про Минск, но данные и код рассчитаны на несколько городов. Без базы данных и без сборки: HTML, CSS, JS и JSON-файлы с данными.
+A static museum website of Minsk postcards (tagline: "More than just postcards"). Today it covers Minsk only, but the data and the code are built to support several cities. No database and no build step: HTML, CSS, JS and JSON data files.
 
-## Как запустить
+Live site: https://www.postcard-museum.by/
 
-В папке проекта выполните:
+## Quick start
+
+Run this in the project folder:
 
 ```
 python -m http.server
 ```
 
-Откройте `http://localhost:8000`.
+Then open `http://localhost:8000`.
 
-Двойной щелчок по `index.html` не сработает: браузер блокирует загрузку JSON-файлов с диска. Если открыть так, сайт покажет подсказку об этом.
+Opening `index.html` by double click does not work: the browser blocks loading JSON files from disk. The site shows a hint about this if you try.
 
-## Что умеет сайт
+## Languages
 
-- **Главная (`#/`):** вход на сайт: строка со счётчиками (открыток, серий, издателей, мест), четыре плитки разделов (вся галерея, места, издатели, случайная открытка; обложки выбираются случайно при каждом заходе) и сетка «Недавно добавлено». «Недавно добавлено» это компактная лента мелких плиток (на компьютере 6 в ряд, 12 серий; на планшете 4 в ряд; на телефоне 2 в ряд и только первые 6), она берёт серии, чьи открытки стоят в `postcards.json` **последними**, поэтому новые открытки дописывайте в конец файла. Галерея теперь на `#/gallery`.
-- **Поиск** в шапке: ищет по месту, издателю, серии, названию, году и номеру на обоих языках; подсказки появляются при вводе (стрелки и Enter работают), полный результат на `#/search?q=...`. Отдельной настройки не требует, строится из тех же JSON.
-- **Случайная открытка:** плитка на главной (в шапке и подвале кнопки нет) открывает просмотр на случайной открытке; листать можно по всей коллекции, кнопка «Другая случайная» берёт следующую.
-- **Издатели (`#/publishers`):** карточка на каждого издателя с годами, числом серий и открыток, ссылки на серии.
-- **В просмотре:** под подписью ряды «Ещё из этой серии» и «Ещё: <первое место открытки>» (разные годы). Клик по миниатюре продолжает листание в этом списке.
-- **Описание издателя:** необязательное поле `info` в `data/publishers.json`, на двух языках, как у серий в `series.json`: `"kaplan": { "ru": "Элиас Каплан", "en": "Elias Kaplan", "info": { "ru": "Пара фраз об издателе.", "en": "A few words about the publisher." } }`. Текст показывается в карточке на странице «Издатели» и участвует в поиске. Нет поля — нет текста, ничего больше делать не нужно.
-- **Фильтр и сортировка на странице «Издатели»:** чипы периодов (из `data/periods.json`, с числом издателей) и сортировка «По году» (по умолчанию), «По алфавиту», «По числу открыток». При выбранном периоде в карточке считаются только открытки этого периода. Всё хранится в адресе: `#/publishers?period=soviet&sort=count`. Длинный список серий в карточке свёрнут: видны первые 4 и кнопка «ещё N» (число меняется константой `PUB_CHIPS` в `app.js`); если серий всего 5, кнопки нет.
-- **Галерея:** сетка миниатюр с фильтрами по издателю и десятилетию. Пока город один, вместо выпадающего списка «Город» показано его название; список появится сам, когда в данных будет больше одного города. Фильтры сохраняются в адресе страницы (`#/gallery?city=minsk&pub=kaplan&decade=1900`), так что ссылками можно делиться. Список издателей и десятилетий зависит от выбранного города.
-- **Разделение по издателям и сериям:** в галерее открытки идут блоками «издатель + серия», между блоками проведена линия: толстая двойная между издателями, пунктирная между сериями одного издателя. Блоки упорядочены по самой ранней открытке издателя, внутри издателя по номеру серии, внутри серии по году и номеру. Открытки без серии идут последним блоком издателя.
-- **Вертикальные и горизонтальные открытки:** миниатюры лежат в квадратных ячейках без обрезки, в просмотре открытка вписывается в экран по любой стороне.
-- **Подвал:** слева название сайта и слоган, справа ссылки «Галерея», «Места», «Карта», «Издатели», «О проекте» и контакт (`contact@postcard-museum.by`), снизу строка «© год». Адрес почты прописан в `index.html`, тексты подвала в `STRINGS` в `js/app.js`.
-- **Подпись под миниатюрой:** название открытки и строка «год · серия, номер».
-- **Просмотр:** клик по миниатюре открывает открытку крупно. Листать можно стрелками на экране, клавишами влево и вправо и свайпом. Закрывается по Esc, по клику на фон и по крестику.
-- **Теги:** под открыткой показаны теги (улица, здание, объект). Клик по тегу открывает страницу `#/tag/<id>`, где открытки сгруппированы по годам, а внутри года по блокам «издатель + серия» с линиями между ними. Листание в просмотре идёт в том же порядке.
-- **Страница серии:** название серии в заголовке блока («Серия 4») это ссылка на `#/series/<seriesId>`. Страница состоит из двух разделов. «Информация о серии»: карточка в две колонки, слева пример оборотной стороны (по клику увеличивается, текст остаётся рядом), справа описание серии. «Открытки серии (N)»: все открытки серии. На телефоне колонки идут друг под другом.
-- **Атрибуты открытки:** оригинальное имя скана (`catalog`) и локация. Значки на карточке в галерее, в полноэкранном просмотре и на странице «Места»: значок-картинка ведёт на панораму (`panorama`, внешняя ссылка), значок-метка открывает нашу страницу «Карта» на этом месте (нужны `coords`). На телефонах панорамы не работают, поэтому там остаётся только метка. У мест без локации на странице «Места» бледный значок.
-- **Индикатор загрузки:** на каждой миниатюре, на большом изображении и на примере оборотной стороны крутится маленький спиннер, пока картинка не загрузилась.
-- **Ленивая загрузка:** галерея и страницы тегов рисуются порциями (около 60 открыток), следующая порция подгружается при прокрутке; если автоподгрузка не сработала, внизу есть кнопка «Показать ещё». Сами картинки тоже грузятся лениво.
-- **О проекте:** страница `#/about`: описание проекта, планы развития и сотрудничество с филокартистами, заявление о некоммерческом характере, раздел «Благодарности» (пока с приглашением «Здесь может быть Ваше имя или ссылка на Ваш ресурс») и контакт. Тексты лежат в `STRINGS` в `js/app.js` (ключи `aboutP`, `aboutThanks`, `aboutContact…`) на русском и английском. Чтобы добавить благодарность, замените текст `aboutThanks` в обеих языковых ветках.
-- **Страница «Карта»:** `#/map`, метки мест с координатами (`coords`) на карте OpenStreetMap, фильтр по периодам. Клик по метке показывает название, число открыток и миниатюры со ссылкой на место. Карте нужен интернет (плитки грузятся с openstreetmap.org); сама библиотека Leaflet лежит в `js/vendor/leaflet/` и загружается только на этой странице. Эту папку при загрузке на хостинг нужно загружать.
-- **Страница «Места»:** список всех тегов с числом открыток, сгруппированный по типам. Если городов больше одного, места разбиты по городам. Места разбиты на разделы по периодам (см. `data/periods.json`). Сверху вкладки с названием периода и числом мест; по умолчанию открыт первый период, вкладка «Все периоды» показывает всё сразу. Поле «Найти место…» ищет по названию сразу во всех периодах, пока вы печатаете. Период хранится в адресе (`#/places?period=soviet`, `#/places?period=all`); ссылка на тег из раздела ведёт на страницу тега уже с фильтром по этому периоду.
-- **Два режима просмотра тега:** на странице тега переключатель «Вид». По умолчанию открывается «Одним списком»: все открытки одной сеткой, как будто они из одной серии; в просмотре листание идёт по всему списку. «По издателям и сериям» группирует открытки по годам, издателям и сериям. Режим хранится в адресе (`#/tag/<id>?view=grouped` для группировки, без параметра это общий список) и сочетается с фильтром по периоду (`?period=soviet&view=grouped`).
-- **Два языка:** RU и EN. Выбор запоминается в браузере.
-- **Приблизительные годы:** «ок. 1898» и диапазоны вроде «1900–1905».
-- **Оборотная сторона** открыток не показывается.
+The site UI and the data are bilingual (Russian and English). The code, the tools, the documentation and the commit messages are English only. Data titles are stored as `{ "ru": "...", "en": "..." }`.
 
-## Структура папки
+## Features
+
+- **Home (`#/`):** a counters row (postcards, series, publishers, places), four section tiles (gallery, places, publishers, random postcard; covers are picked randomly on every visit) and a "Recently added" strip. "Recently added" takes the series whose postcards are **last** in `postcards.json`, so always append new postcards at the end of the file. The gallery lives at `#/gallery`.
+- **Search** in the header: matches place, publisher, series, title, year and number in both languages. Suggestions appear while typing (arrows and Enter work), the full result is at `#/search?q=...`. It needs no setup and is built from the same JSON files.
+- **Random postcard:** a tile on the home page opens the viewer on a random postcard. You can browse the whole collection from there, and "Another random one" jumps to the next.
+- **Publishers (`#/publishers`):** a card per publisher with years, number of series and postcards, and links to the series. Filter by period chips (from `data/periods.json`) and sort by year (default), alphabet or postcard count. The state is kept in the URL: `#/publishers?period=soviet&sort=count`. A long series list is collapsed (first 4 plus a "N more" button; change `PUB_CHIPS` in `app.js`).
+- **Publisher description:** the optional `info` field in `data/publishers.json`, in two languages, like `info` in `series.json`. It is shown on the publisher card and used by search.
+- **Gallery:** a thumbnail grid with filters by publisher and decade. While there is one city, its name is shown instead of a "City" dropdown; the dropdown appears automatically once the data has more than one city. Filters live in the URL (`#/gallery?city=minsk&pub=kaplan&decade=1900`), so links can be shared.
+- **Publisher and series grouping:** the gallery shows blocks "publisher + series" separated by lines (a thick double line between publishers, a dashed line between series of one publisher). Blocks are ordered by the earliest postcard of the publisher, then by series number, then by year and number. Postcards without a series go last in the publisher block.
+- **Portrait and landscape postcards:** thumbnails sit in square cells without cropping; the viewer fits the postcard to the screen on either side.
+- **Viewer:** a click on a thumbnail opens the postcard large. Navigate with on-screen arrows, left and right keys, or swipe. Close with Esc, a click on the background, or the cross. Below the caption there are rows "More from this series" and "More: <first place of the postcard>".
+- **Tags (places):** tags (street, building, object) are shown under a postcard. A click opens `#/tag/<id>`, where postcards are grouped by year and then by "publisher + series" blocks. A "View" switch offers "One list" (default, all postcards in one grid) or "By publishers and series" (`?view=grouped`). It combines with the period filter (`?period=soviet&view=grouped`).
+- **Series page:** the series title (for example "Series 4") links to `#/series/<seriesId>`. It has a series information card (a back-side sample on the left, a description on the right) and all postcards of the series.
+- **Postcard attributes:** the original scan name (`catalog`) and the location. Icons on the card: a picture icon links to a panorama (`panorama`, external link), a pin icon opens our "Map" page at this place (needs `coords`). Panoramas do not work on phones, so only the pin is kept there.
+- **Places page (`#/places`):** all tags with postcard counts, grouped by type, split by city when there is more than one city, and split into period sections (`data/periods.json`) with tabs. A "Find a place" field searches all periods while you type. The period lives in the URL (`#/places?period=soviet`, `#/places?period=all`).
+- **Map page (`#/map`):** places with coordinates (`coords`) on an OpenStreetMap map with a period filter. A click on a pin shows the name, the postcard count and thumbnails. The map needs internet for tiles; the Leaflet library itself is in `js/vendor/leaflet/` and loads only on this page. Upload this folder to the hosting.
+- **About (`#/about`):** project description, plans, a non-commercial statement, acknowledgements and contacts. Texts are in `STRINGS` in `js/app.js` (keys `aboutP`, `aboutThanks`, `aboutContact...`), in Russian and English. To add an acknowledgement, change `aboutThanks` in both language branches.
+- **Footer:** site name and tagline on the left, links on the right, a contact address and a "© year" line. The address is in `index.html`, the footer texts are in `STRINGS`.
+- **Loading:** a small spinner on every thumbnail, large image and back-side sample until the picture loads. The gallery and tag pages render in batches of about 60 postcards and load the next batch on scroll (with a "Show more" button as a fallback). Images are lazy-loaded.
+- **Two languages:** RU and EN. The choice is remembered in the browser.
+- **Approximate years:** "ca. 1898" and ranges such as "1900-1905".
+- **Back sides** of postcards are not shown, except one sample per series.
+
+## Folder structure
 
 ```
-index.html            страница, шапка и окно просмотра
-css/style.css         оформление
-js/app.js             вся логика сайта
-data/postcards.json   список открыток
-data/cities.json      справочник городов
-data/series.json      данные серий: пример оборотной стороны и описание
-data/tags.json        справочник тегов (улицы, здания, объекты), у каждого указан город
-data/tag-types.json  типы тегов (улица, площадь, религиозный объект...): заголовки групп на странице «Места»
-data/periods.json    периоды для страницы «Места»: заголовок и границы лет
-data/publishers.json  справочник издателей (общий для всех городов)
-scans/                сюда кладутся оригинальные сканы (не публикуются)
-images/full/          крупные версии для просмотра
-images/thumbs/        миниатюры для галереи
-images/backs/         примеры оборотной стороны серий
-tools/make_images.py  скрипт, который делает images/ из scans/
-tools/make_pages.py   статические страницы pages/ и sitemap.xml
-tools/check_data.py   проверка данных перед загрузкой
-AGENTS.md, CONTEXT.md контекст проекта для ассистента (не загружать на хостинг)
-docs/DATA_LOG.md      история внесения открыток (не загружать на хостинг)
+index.html             page, header and viewer window
+css/style.css          styles
+js/app.js              all site logic (one IIFE)
+js/vendor/leaflet/     map library (local copy)
+data/postcards.json    postcard list
+data/cities.json       cities
+data/series.json       series data: back-side sample and description
+data/tags.json         tags (streets, buildings, objects); each has a city
+data/tag-types.json    tag types: group titles on the Places page
+data/periods.json      periods for the Places page: titles and year ranges
+data/publishers.json   publishers (shared by all cities)
+pages/                 generated static HTML pages for search engines
+scans/                 original scans (not in git, not published)
+images/full/           large versions for the viewer (generated, not in git)
+images/thumbs/         gallery thumbnails (generated, not in git)
+images/backs/          series back-side samples (generated, not in git)
+images/og.jpg          link preview image
+tools/make_images.py   builds images/ from scans/
+tools/make_pages.py    builds pages/ and sitemap.xml
+tools/check_data.py    data validation before upload
+tools/editor.py        local data editor (writes postcards.json and tags.json)
 ```
 
-## Как добавить открытки
+## Adding postcards
 
-### 1. Сканы
+### 1. Scans
 
-1. Положите оригиналы в `scans/`. Подпапки разрешены и удобны, например `scans/1900. Eljas Kaplan/1-4.5.jpg`.
-2. Имя файла без расширения должно совпадать с полем `file` в `postcards.json` (`1-4.5.jpg` соответствует `1-4.5.tif`). Расширение у скана может быть любым: jpg, png, tif, bmp, webp. Если в имени скана есть кириллица (например `1953_изогиз_01.jpg`), скрипт сохранит картинки латиницей (`1953_izogiz_01.jpg`), и в `file` в `postcards.json` нужно писать именно это имя. Имена должны быть уникальны во всех подпапках: если одно имя встретится дважды, скрипт пропустит второй файл и предупредит.
-3. Один раз установите Pillow: `pip install pillow`.
-4. Запустите `python tools/make_images.py`.
+1. Put the originals into `scans/`. Subfolders are allowed and handy, for example `scans/1900. Eljas Kaplan/1-4.5.jpg`.
+2. The file name without extension must match the `file` field in `postcards.json` (`1-4.5.jpg` matches `1-4.5.tif`). The scan may have any extension: jpg, png, tif, bmp, webp. If the scan name contains Cyrillic (for example `1953_изогиз_01.jpg`), the script saves the images with a Latin name (`1953_izogiz_01.jpg`), and `file` in `postcards.json` must use that name. Names must be unique across all subfolders: if a name appears twice, the script skips the second file and warns.
+3. Install Pillow once: `pip install pillow`.
+4. Run `python tools/make_images.py`.
 
-Скрипт делает две версии каждого скана: крупную (длинная сторона 1600 px) в `images/full/` и миниатюру (400 px) в `images/thumbs/`. Уже обработанные сканы пропускаются, чтобы переделать всё заново, добавьте `--force`. В конце скрипт перечисляет сканы, которых нет в `postcards.json`, и записи в `postcards.json`, для которых нет скана.
+The script makes two versions of every scan: a large one (long side 1600 px) in `images/full/` and a thumbnail (400 px) in `images/thumbs/`. Already processed scans are skipped; add `--force` to redo everything. At the end the script lists scans that are missing from `postcards.json` and entries in `postcards.json` that have no scan.
 
-Заглушек нет: если картинки у открытки нет, её миниатюра в галерее скрывается. Вносите в `postcards.json` только те открытки, сканы которых уже есть.
+There are no placeholders: a postcard without a picture is hidden in the gallery. Add to `postcards.json` only postcards whose scans exist.
 
-**Пример оборотной стороны.** В папку серии кладите один скан, в имени которого есть `00-back` (например `1957_izogiz_00-back.jpg`). Скрипт сохранит его в `images/backs/` (до 1200 px) и не будет считать открыткой. Обратные стороны остальных открыток на сайте не показываются. Чтобы пример появился на странице серии, укажите его в `data/series.json` (см. ниже).
+**Back-side sample.** Put one scan with `00-back` in its name into the series folder (for example `1957_izogiz_00-back.jpg`). The script saves it to `images/backs/` (up to 1200 px) and does not treat it as a postcard. Back sides of other postcards are not shown on the site. To show the sample on the series page, list it in `data/series.json` (see below).
 
-### 2. Запись в `data/postcards.json`
+### 2. Entry in `data/postcards.json`
 
-Точный год:
+Exact year:
 
 ```json
 { "id": "0001", "file": "0001.jpg", "city": "minsk", "year": 1910, "publisher": "kaplan",
@@ -91,47 +94,49 @@ docs/DATA_LOG.md      история внесения открыток (не з�
   "tags": ["zakharievskaya"] }
 ```
 
-Приблизительный год (показывается как «ок. 1898»):
+Approximate year (shown as "ca. 1898"):
 
 ```json
 { "id": "0002", "file": "0002.jpg", "city": "minsk", "year": 1898, "circa": true, "publisher": "kaplan",
   "title": { "ru": "...", "en": "..." }, "tags": [] }
 ```
 
-Диапазон лет (показывается как «1900–1905»):
+Year range (shown as "1900-1905"):
 
 ```json
 { "id": "0003", "file": "0003.jpg", "city": "minsk", "yearFrom": 1900, "yearTo": 1905, "publisher": "kaplan",
   "title": { "ru": "...", "en": "..." }, "tags": [] }
 ```
 
-Атрибуты каждой открытки:
+Attributes of each postcard:
 
-- `seriesId` определяет, к какой серии относится открытка и на какую страницу ведёт ссылка. Вид `издатель-серия`, например `kaplan-4`; если у издателя серий нет, `издатель-год`, например `izogiz-1957`. Все открытки одной серии должны иметь одинаковый `seriesId`.
-- `catalog` это имя скана без расширения так, как вы назвали файл по своему каталогу (например `1-4.5` или `1953_изогиз_01`). Сайт его не показывает, оно только хранится в данных. Поле `file` при этом всегда латиницей.
-- `panorama` (необязательно): ссылка на панораму места (Яндекс или Google), например `"panorama": "https://yandex.by/maps/-/CXsnyK5n"`. Раньше поле называлось `geo`. Если поля нет, значка панорамы нет.
-- `coords` (необязательно): точка места для страницы «Карта», `{ "lat": 53.9006, "lng": 27.5590 }`. Вводится вручную во вкладке «Места» редактора, в поле «Координаты» (широта и долгота через запятую; точку можно скопировать из Яндекс или Google Карт). Не зависит от ссылки на панораму. Место без `coords` на карте не появится.
-- **`panorama` у тега.** Для одного и того же места (здания, улицы) панораму лучше указать один раз в `data/tags.json`, например `"bank-gos": { ..., "panorama": "https://yandex.by/maps/-/CXsnyK5n" }`: она подставится всем открыткам с этим тегом. Если у самой открытки есть свой `panorama`, он важнее; если у открытки несколько тегов с `panorama`, берётся первый из списка `tags`. Значок карты у открытки ведёт на первый тег с `coords`.
+- `seriesId` defines the series of the postcard and the page the link leads to. Format `publisher-series`, for example `kaplan-4`; if the publisher has no series, `publisher-year`, for example `izogiz-1957`. All postcards of one series must share the same `seriesId`.
+- `catalog` is the scan name without extension, as you named the file in your own catalog (for example `1-4.5` or `1953_изогиз_01`). The site does not show it, it is only stored in the data. `file` is always Latin.
+- `panorama` (optional): a link to a panorama of the place (Yandex or Google), for example `"panorama": "https://yandex.by/maps/-/CXsnyK5n"`. If absent, there is no panorama icon.
+- `coords` (optional): a point for the "Map" page, `{ "lat": 53.9006, "lng": 27.5590 }`. Enter it by hand in the editor, on the "Places" tab, in the "Coordinates" field (latitude and longitude separated by a comma; copy the point from Yandex or Google Maps). It does not depend on the panorama link. A place without `coords` does not appear on the map.
+- **`panorama` on a tag.** For one and the same place (building, street) it is better to set the panorama once in `data/tags.json`, for example `"bank-gos": { ..., "panorama": "https://yandex.by/maps/-/CXsnyK5n" }`: it applies to all postcards with this tag. A `panorama` on the postcard itself wins; if a postcard has several tags with `panorama`, the first one in `tags` is used. The map icon of a postcard leads to the first tag with `coords`.
 
-Каталожный номер (необязательно). В имени файла `1-4.5` первая цифра означает издателя, вторая серию, третья номер открытки в каталоге. На сайте показываются серия и номер, а открытки внутри года сортируются по ним:
+Catalog number (optional). In the file name `1-4.5` the first digit is the publisher, the second the series, the third the postcard number in the catalog. The site shows the series and the number, and postcards within a year are sorted by them:
 
 ```json
 { "id": "1-4.5", "file": "1-4.5.jpg", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 4, "number": 5,
   "title": { "ru": "...", "en": "..." }, "tags": [] }
 ```
 
-Правила:
+Rules:
 
-- `id` уникален. Он нужен для сортировки.
-- `file` всегда с расширением `.jpg`, потому что скрипт сохраняет результат в jpg.
-- `city`, `publisher` и значения в `tags` ссылаются на ключи из `cities.json`, `publishers.json` и `tags.json`. Поле `city` обязательно.
-- Тег принадлежит одному городу, а у открытки теги должны быть из её города (иначе консоль выдаст предупреждение).
-- Названия хранятся на двух языках. Если нужного языка нет, сайт берёт русский, потом английский.
-- Диапазон лет попадает в каждое десятилетие, которого касается, и фильтр по десятилетию его найдёт.
+- `id` is unique. It is used for sorting.
+- `file` always has the `.jpg` extension, because the script saves the result as jpg.
+- `city`, `publisher` and the values in `tags` refer to keys in `cities.json`, `publishers.json` and `tags.json`. `city` is required.
+- A tag belongs to one city, and a postcard's tags must come from its city (otherwise the console shows a warning).
+- Titles are stored in two languages. If the needed language is missing, the site falls back to Russian, then English.
+- A year range falls into every decade it touches, and the decade filter will find it.
+- `number` may be a string: `73a`, `25-77-2`. Sorting compares the leading number first, then the rest.
+- **Append new postcards to the end of `postcards.json`** as plain text. The file order drives "Recently added". New postcards get the title "Untitled" ("Без названия") and empty tags until they are filled in. Do not rewrite the whole file with a script: the editor reformats old lines.
 
-### 2a. Серия: оборотная сторона и описание
+### 2a. Series: back-side sample and description
 
-В `data/series.json` ключ это `seriesId`:
+In `data/series.json` the key is the `seriesId`:
 
 ```json
 "izogiz-1957": {
@@ -140,13 +145,11 @@ docs/DATA_LOG.md      история внесения открыток (не з�
 }
 ```
 
-`back` это имя картинки в `images/backs/`, `info` необязательный текст. Пока `info` нет, в колонке «Описание» показано «Дополнительная информация о серии появится позже». Абзацы в `info` разделяются пустой строкой (`
+`back` is the picture name in `images/backs/`, `info` is optional text. Without `info` the description column shows "More information about the series will appear later". Paragraphs in `info` are separated by an empty line (`\n\n`). `make_images.py` reminds you of back-side samples that are missing from `series.json`.
 
-`). Скрипт `make_images.py` напомнит, если есть пример оборотной стороны, которого нет в `series.json`.
+### 3. New tag
 
-### 3. Новый тег
-
-В `data/tags.json`:
+In `data/tags.json`:
 
 ```json
 "gubernatorsky-sad": {
@@ -158,18 +161,18 @@ docs/DATA_LOG.md      история внесения открыток (не з�
 }
 ```
 
-Ключ (`gubernatorsky-sad`) пишется латиницей без пробелов и используется в адресе страницы. Допустимые `type` перечислены в `data/tag-types.json` (улица, площадь, здание, религиозный объект, объект, особый объект, общий вид). Тег с неизвестным типом попадёт в группу «Прочее», а в консоли браузера появится предупреждение.
+The key (`gubernatorsky-sad`) is Latin without spaces and is used in the page URL. Valid `type` values are listed in `data/tag-types.json`. A tag with an unknown type goes to the "Other" group and the browser console shows a warning.
 
-**Одно место под разными названиями** (например, «Городской театр» до 1919 года и «Театр Я. Купалы» позже). Два необязательных поля тега:
+**One place under different names** (for example "City Theatre" before 1919 and "Kupala Theatre" later). Two optional tag fields:
 
-- `"period": "pre-revolution"`: привязать тег к эпохе (id из `data/periods.json`). Тогда на странице «Места» он виден только в разделе своей эпохи, даже если вы поставили его на открытку другой эпохи. Без `period` тег показывается в любой эпохе, где есть открытки.
-- `"same": "theater-kupaly"`: связать с другим названием того же места (один id или список). Достаточно написать с одной стороны. На странице тега появится строка «Также известно как: …».
+- `"period": "pre-revolution"`: bind the tag to an era (an id from `data/periods.json`). On the Places page it is then visible only in the section of its era, even if you put it on a postcard of another era. Without `period` the tag appears in every era that has postcards.
+- `"same": "theater-kupaly"`: link to another name of the same place (one id or a list). It is enough to write it on one side. The tag page shows a line "Also known as: ...".
 
-На странице такого места появляется переключатель «Показать открытки других эпох (+N)»: по умолчанию выключен, при включении добавляет открытки связанных названий с подписью «Театр Я. Купалы · 1958». Ссылка на включённый вид: `#/tag/city-theater?same=1`.
+Such a place gets a switch "Show postcards of other eras (+N)": off by default, when on it adds postcards of the linked names with a caption like "Kupala Theatre · 1958". Link to the enabled view: `#/tag/city-theater?same=1`.
 
-Если тег с `period` стоит на открытке другой эпохи, `check_data.py` напишет об этом в разделе «PLACE FROM ANOTHER PERIOD»: скорее всего, тег или год поставлены не те. Оба поля можно править в редакторе, вкладка «Места».
+If a tag with `period` is on a postcard of another era, `check_data.py` reports it in the "PLACE FROM ANOTHER PERIOD" section: most likely the tag or the year is wrong. Both fields can be edited in the editor, on the "Places" tab.
 
-**Новый тип тега.** Добавьте в `data/tag-types.json`:
+**New tag type.** Add to `data/tag-types.json`:
 
 ```json
 "museum": {
@@ -178,55 +181,72 @@ docs/DATA_LOG.md      история внесения открыток (не з�
 }
 ```
 
-`title` это заголовок группы на странице «Места», `name` это пометка над названием на странице самого тега. Порядок записей в файле определяет порядок групп. Затем укажите `"type": "museum"` у нужных тегов. Менять код не нужно. Теги, на которые нет ни одной открытки, на странице «Места» не показываются.
+`title` is the group heading on the Places page, `name` is the label above the title on the tag page itself. The order of entries in the file defines the order of groups. Then set `"type": "museum"` on the tags you need. No code changes are needed. Tags that no postcard uses are not shown on the Places page.
 
-### 3a. Периоды
+### 3a. Periods
 
-В `data/periods.json` каждый период это `title` (на двух языках) и границы `from` и `to` (годы, `null` значит без границы):
+In `data/periods.json` each period is a `title` (in two languages) and the year bounds `from` and `to` (`null` means no bound):
 
 ```json
 "soviet": { "title": { "ru": "Советский период", "en": "Soviet period" }, "from": 1918, "to": 1991 }
 ```
 
-Открытка попадает в период, если её годы пересекаются с границами; открытка с диапазоном лет, охватывающим границу, попадёт в оба раздела. Порядок записей в файле задаёт порядок разделов. Если файла нет, «Места» показываются одним списком.
+A postcard falls into a period if its years intersect the bounds; a postcard with a range spanning a bound appears in both sections. The order of entries defines the order of sections. If the file is missing, Places shows a single list.
 
-### 4. Новый издатель
+### 4. New publisher
 
-В `data/publishers.json`:
+In `data/publishers.json`:
 
 ```json
 "pub-d": { "ru": "Название издателя", "en": "Publisher name" }
 ```
 
-Издатели общие для всех городов: один и тот же издатель может выпускать открытки разных городов.
+Publishers are shared by all cities: one publisher can issue postcards of different cities.
 
-### 5. Новый город
+### 5. New city
 
-1. Добавьте город в `data/cities.json`:
+1. Add the city to `data/cities.json`:
 
 ```json
 "vitebsk": { "ru": "Витебск", "en": "Vitebsk" }
 ```
 
-2. Добавляйте теги этого города в `data/tags.json` с `"city": "vitebsk"`, а открытки в `data/postcards.json` с `"city": "vitebsk"`.
-3. Селектор «Город» в галерее появится сам, когда в данных будут открытки нескольких городов. Сканы можно складывать в папки по городам, например `scans/Vitebsk/1905. Publisher/`. Имена файлов должны оставаться уникальными.
+2. Add the tags of this city to `data/tags.json` with `"city": "vitebsk"`, and the postcards to `data/postcards.json` with `"city": "vitebsk"`.
+3. The "City" selector in the gallery appears by itself once the data has postcards of several cities. Scans can be organized in city folders, for example `scans/Vitebsk/1905. Publisher/`. File names must stay unique.
 
-### 6. Проверка данных
+### 6. Data check
 
-Главная команда: `python tools/check_data.py`. Она показывает ошибки (несуществующий тег или издатель, нет картинки, повторный `id`, битый JSON, синтаксис `app.js`; при ошибках код возврата 1) и список того, что ещё не заполнено: открытки без названия и тегов, серии без примера оборотной стороны, места без `panorama` и без `coords`, сканы, которых нет в `postcards.json`, и серии с наибольшим числом пробелов (`--series` покажет все, `--quiet` только ошибки и итоги). Запускайте перед загрузкой на хостинг.
+The main command is `python tools/check_data.py`. It shows errors (unknown tag or publisher, missing image, duplicate `id`, broken JSON, `app.js` syntax; exit code 1 on errors) and a list of what is not filled in yet: postcards without a title or tags, series without a back-side sample, places without `panorama` or `coords`, scans missing from `postcards.json`, and the series with the most gaps (`--series` shows all, `--quiet` only errors and totals). Run it before every upload.
 
-Дополнительно: Откройте сайт и консоль браузера (F12). Консоль покажет предупреждение с номером открытки, если указан неизвестный город, тег или издатель, у открытки нет города или года, либо тег из другого города.
+Also open the site and the browser console (F12). The console shows a warning with the postcard number if the city, tag or publisher is unknown, the postcard has no city or year, or a tag belongs to another city.
 
-## Публикация
+## Publishing
 
-**SEO.** В `index.html` есть описание страницы, канонический адрес `https://www.postcard-museum.by/`, теги для превью ссылок (Open Graph, `images/og.jpg` 1200×630) и разметка JSON-LD. В корне лежат `robots.txt` и `sitemap.xml`. После загрузки подайте `https://www.postcard-museum.by/sitemap.xml` в Яндекс Вебмастер и Google Search Console. Поисковики не индексируют адреса с `#`, поэтому для серий, издателей, мест и каждой открытки есть обычные HTML-страницы в `pages/`. Их создаёт команда `python tools/make_pages.py` (она же обновляет `sitemap.xml`): запускайте её после каждого изменения данных и загружайте `pages/` и `sitemap.xml`. Кнопка «Копировать ссылку» в просмотре открытки даёт адрес такой страницы (`pages/card/<id>.html`), и в мессенджерах по ней показывается картинка и название. Заголовок и описание страницы меняются при переходах (`setPageMeta` в `app.js`), это помогает вкладкам и ссылкам в соцсетях.
+**SEO.** `index.html` has the page description, the canonical address `https://www.postcard-museum.by/`, link preview tags (Open Graph, `images/og.jpg` 1200x630) and JSON-LD markup. `robots.txt` and `sitemap.xml` are in the root. Search engines do not index `#` addresses, so series, publishers, places and every postcard have regular HTML pages in `pages/`. They are built by `python tools/make_pages.py` (it also updates `sitemap.xml`): run it after every change to the data, texts or tagline. The "Copy link" button in the viewer gives the address of such a page (`pages/card/<id>.html`), and messengers show the picture and the title for it. The page title and description change on navigation (`setPageMeta` in `app.js`).
 
-Сайт полностью статический, его можно выложить на GitHub Pages, Netlify или любой обычный хостинг: достаточно загрузить папку проекта. Папку `scans/` с оригиналами загружать не нужно.
+**Cache.** After editing CSS or JS, bump `?v=` in `index.html` and keep `CSS_VERSION` in `tools/make_pages.py` equal to it.
 
-## Что пока не сделано
+**Before each push:** run `python tools/make_pages.py` and `python tools/check_data.py`.
 
-- Публичный адрес сайта: https://www.postcard-museum.by/ . Обновление выполняется загрузкой папки проекта на хостинг по SFTP вручную (без `scans/`, `tools/`, `do-not-upload/`, `docs/`, `_t.html`, `CONTEXT.md`, `AGENTS.md`).
-- Git и автоматическая публикация: настроить репозиторий (`.gitignore` для `scans/`, `do-not-upload/`, `tools/backups/`, `_t.html`), решить, как хранить `images/` (214 МБ), и заменить ручной SFTP загрузкой только изменённых файлов или автодеплоем.
+**Automatic deploy.** A push to `main` triggers GitHub Actions (`.github/workflows/deploy.yml`), which uploads the changed site files (code, data, `pages/`) to the hosting over SFTP and deletes the removed ones. The hosting credentials are stored only in GitHub repository secrets: `SFTP_HOST`, `SFTP_PORT`, `SFTP_USER`, `SFTP_PASSWORD`, `SFTP_PATH`. The workflow can also be started by hand (Actions, Run workflow) to upload all site files from git.
 
-- Нет защиты сканов от копирования. Перед монетизацией нужно решить, будут ли водяные знаки и в каком разрешении показывать картинки. Это удобно добавить в `tools/make_images.py`.
-- В коллекции пока 532 открыток 38 издателей и один город (Минск). У серий «Товарищество КП» и «Бодекер, Берлин» названия «Без названия», у первой годы 1910–1919, их нужно заполнить в `postcards.json`. У серий издателя «А. Фиалко» (1, 8, 9) год 1910 и названия «Без названия». Номера бывают с буквой (`73a`) или составные (`25-77-2`), в JSON они записаны строкой; сортировка сравняет сначала число в начале, потом остаток. У двух открыток «Союзфото (Козловский)» нет серии и каталожного номера, год 1938. У открыток «Изогиз» нет серии и номера, год 1953. Название «Hakenkreuz-Verlag, Дрезден» взято из названия папки (в папке опечатка «Hakenreuz»). Названия издателей «Artia», «Белар», «Белорусское отделение Художественного фонда СССР», «Воениздат», «Типография имени Сталина», «С. Рубинштейн», «М. Эпштейн», «Л. Розовский», «И. Х. Шапиро», «А. Я. Рудерман», «М. А. Рудерман», «V. Makowski», «Плакат, Москва», «Министерство связи РБ», «Планета, Москва», «Herman Poy», «Франц Карпович», «George Stilke», «Министерство Саксонии», «Фотографии», «Фотооткрытки», «В пользу общины Святой Евгении», «Издательство «Беларусь»», «Суворин», «Ноблесс», «Белорусский Красный крест», «Лик», «Министерство связи СССР» (одно написание для 1965 и 1968), «Д. П. Ефимов», «Изогиз», «10-я армия», «Нейман», «Бодекер, Берлин», «А. Фиалко» и «Союзфото (Козловский)» взяты из названия папки, проверьте написание. Остальное предстоит отсканировать и внести.
+**What is not in git and not deployed automatically:**
+
+- `scans/` and `do-not-upload/`: private, never published.
+- `images/full`, `images/thumbs`, `images/backs`: generated from `scans/` by `python tools/make_images.py` and uploaded to the hosting by hand. On a new computer, restore `scans/` from your backup and regenerate them.
+
+**What is in git but not uploaded to the hosting:** `tools/`, `.github/`, `README.md`.
+
+## Contributing
+
+- Commit messages, branch names and PR titles: English, short, imperative mood (for example, `Add 12 postcards from series X`).
+- All files (code, comments, documentation) are kept in English. Only site content (UI strings and data titles) is bilingual.
+- Do not rewrite the history of `main` and do not force push.
+- Never put passwords or keys into files or commits; use GitHub Secrets.
+- `tools/editor.py` writes to `postcards.json` and `tags.json`: close it while editing these files by hand.
+
+## Known gaps
+
+- The scans are not protected from copying. Before any monetization, decide whether to add watermarks and in which resolution to show pictures; `tools/make_images.py` is the natural place for it. The project is non-commercial.
+- Many postcards still have no title or places (tags), and most series have no description or back-side sample. Run `python tools/check_data.py` for the current numbers.
+- Some publisher names were taken from scan folder names and should be double-checked.

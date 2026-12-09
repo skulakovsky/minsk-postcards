@@ -1,8 +1,8 @@
 name: Deploy to hosting (SFTP)
 
-# Заливает на хостинг только изменённые файлы сайта (код, данные, pages/).
-# images/ и scans/ в git нет, их загружают вручную.
-# Ручной запуск (Actions -> Run workflow) заливает ВСЕ файлы сайта из git.
+# Uploads only the changed site files (code, data, pages/) to the hosting.
+# images/ and scans/ are not in git; they are uploaded by hand.
+# A manual run (Actions -> Run workflow) uploads ALL site files from git.
 
 on:
   push:
@@ -31,22 +31,22 @@ jobs:
           SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
-          # Что на хостинг не попадает
+          # Paths that never go to the hosting
           EXCLUDE='^(tools/|docs/|do-not-upload/|scans/|\.github/|\.git|CONTEXT\.md$|AGENTS\.md$|README\.md$|_t\.html$)'
 
           if [ "$EVENT" = "push" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
-            echo "Режим: изменения $BEFORE..$SHA"
+            echo "Mode: changes $BEFORE..$SHA"
             git -c core.quotepath=off diff --name-only --diff-filter=AMT "$BEFORE" "$SHA" > up_all.txt
             git -c core.quotepath=off diff --name-only --diff-filter=D   "$BEFORE" "$SHA" > del_all.txt
           else
-            echo "Режим: все файлы"
+            echo "Mode: all files"
             git -c core.quotepath=off ls-files > up_all.txt
             : > del_all.txt
           fi
 
           grep -Ev "$EXCLUDE" up_all.txt  > upload.txt || true
           grep -Ev "$EXCLUDE" del_all.txt > delete.txt || true
-          echo "Загрузить: $(wc -l < upload.txt), удалить: $(wc -l < delete.txt)"
+          echo "To upload: $(wc -l < upload.txt), to delete: $(wc -l < delete.txt)"
 
       - name: Upload via SFTP
         env:
@@ -58,10 +58,10 @@ jobs:
         run: |
           set -euo pipefail
           if [ ! -s upload.txt ] && [ ! -s delete.txt ]; then
-            echo "Нечего загружать"
+            echo "Nothing to upload"
             exit 0
           fi
-          # Папка с файлами для загрузки с сохранением структуры
+          # Copy files to a staging folder, keeping the directory structure
           rm -rf staging && mkdir staging
           if [ -s upload.txt ]; then
             while IFS= read -r f; do
@@ -72,7 +72,7 @@ jobs:
 
           LFTP_OPTS=(-u "$SFTP_USER,$SFTP_PASSWORD" -p "${SFTP_PORT:-22}")
 
-          # Диагностика: что видно на сервере (ошибки не фатальны)
+          # Diagnostics: show what the server sees (errors are not fatal)
           {
             echo "set sftp:auto-confirm yes"
             echo "set cmd:fail-exit no"
@@ -82,9 +82,9 @@ jobs:
             echo "pwd"
             echo "ls"
           } > diag.lftp
-          echo "=== Диагностика сервера ==="
+          echo "=== Server diagnostics ==="
           lftp "${LFTP_OPTS[@]}" -e "source diag.lftp; bye" "sftp://$SFTP_HOST" || true
-          echo "=== Конец диагностики ==="
+          echo "=== End of diagnostics ==="
 
           {
             echo "set sftp:auto-confirm yes"
@@ -99,4 +99,4 @@ jobs:
             done < delete.txt
           } > commands.lftp
           lftp "${LFTP_OPTS[@]}" -e "source commands.lftp; bye" "sftp://$SFTP_HOST"
-          echo "Готово"
+          echo "Done"
