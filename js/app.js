@@ -105,7 +105,7 @@
       decade: function (d) { return d + '-е'; },
       loadError: 'Не удалось загрузить данные. Если вы открыли index.html двойным щелчком, запустите локальный сервер (например, python -m http.server) и откройте http://localhost:8000.',
       close: 'Закрыть', prev: 'Предыдущая', next: 'Следующая', viewerLabel: 'Просмотр открытки',
-      vMore: 'Подробнее', vLess: 'Свернуть', zoomOpen: 'Увеличить открытку', zoomLabel: 'Увеличение открытки'
+      vMore: 'Подробнее', vLess: 'Свернуть', zoomOpen: 'Увеличить открытку', zoomLabel: 'Увеличение открытки', toTop: 'Наверх'
     },
     en: {
       title: 'Minsk Postcard Museum',
@@ -210,7 +210,7 @@
       decade: function (d) { return d + 's'; },
       loadError: 'Could not load the data. If you opened index.html by double-clicking it, start a local server (for example python -m http.server) and open http://localhost:8000.',
       close: 'Close', prev: 'Previous', next: 'Next', viewerLabel: 'Postcard viewer',
-      vMore: 'Details', vLess: 'Collapse', zoomOpen: 'Zoom in', zoomLabel: 'Postcard zoom'
+      vMore: 'Details', vLess: 'Collapse', zoomOpen: 'Zoom in', zoomLabel: 'Postcard zoom', toTop: 'Back to top'
     }
   };
 
@@ -405,6 +405,9 @@
   // ---- viewer ----------------------------------------------------------
 
   function cardUrl(c) { return location.pathname + location.search + '#/card/' + encodeURIComponent(c.id); }
+
+  // Ctrl/Cmd/Shift/Alt click or a non-main button: the user wants the browser's own behaviour (a new tab), not our viewer.
+  function modifiedClick(e) { return !!(e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button); }
 
   // The address to share: the static page of the postcard (pages/card/<id>.html, made by tools/make_pages.py).
   // Unlike #/card/<id> it shows a picture, title and description when the link is pasted into a messenger or a social network.
@@ -990,8 +993,9 @@
     list.forEach(function (c, i) {
       var img = el('img', { loading: 'lazy', decoding: 'async', alt: loc(c.title) });
       setImage(img, c, 'thumbs');
-      var a = el('a', { class: 'thumb', href: '#', title: loc(c.title) }, withLoader(img, 'fill'));
+      var a = el('a', { class: 'thumb', href: cardUrl(c), title: loc(c.title) }, withLoader(img, 'fill'));
       a.addEventListener('click', function (e) {
+        if (modifiedClick(e)) return; // Ctrl/Cmd/middle click: the browser opens the real link in a new tab
         e.preventDefault();
         openViewer(viewerList || list, (offset || 0) + i);
       });
@@ -1145,8 +1149,11 @@
 
   function randomOf(list) { return list[Math.floor(Math.random() * list.length)]; }
 
-  function coverImg(c) {
-    var img = el('img', { alt: '', loading: 'lazy', decoding: 'async' });
+  // eager: pictures that are on screen at once (the home page tiles) must not wait for the lazy-loading logic;
+  // first: the largest one on the page gets the highest fetch priority.
+  function coverImg(c, eager, first) {
+    var img = el('img', { alt: '', loading: eager ? 'eager' : 'lazy', decoding: 'async' });
+    if (first) img.setAttribute('fetchpriority', 'high');
     setImage(img, c, 'thumbs');
     img.addEventListener('error', function () { img.hidden = true; });
     return img;
@@ -1171,7 +1178,8 @@
     var withTags = cards.filter(function (c) { return (c.tags || []).length; });
     var tiles = el('div', { class: 'tiles' });
     function tile(tag, attrs, cover, title, text) {
-      var node = el(tag, attrs, el('span', { class: 'tile-img' }, cover ? coverImg(cover) : null),
+      var first = !tiles.firstChild;
+      var node = el(tag, attrs, el('span', { class: 'tile-img' }, cover ? coverImg(cover, true, first) : null),
         el('span', { class: 'tile-body' }, el('span', { class: 'tile-title', text: title }), el('span', { class: 'tile-text', text: text })));
       tiles.appendChild(node);
       return node;
@@ -1209,11 +1217,15 @@
       newest.forEach(function (c, i) {
         var title = isUntitled(c) ? pubName(c.publisher) : loc(c.title);
         var meta = [yearLabel(c), catalogLabel(c)].filter(Boolean).join(' · ');
-        var item = el('a', { class: 'recent-item', href: '#', title: title + ' · ' + meta },
+        var item = el('a', { class: 'recent-item', href: cardUrl(c), title: title + ' · ' + meta },
           el('span', { class: 'tile-img' }, coverImg(c)),
           el('span', { class: 'tile-body' }, el('span', { class: 'tile-title', text: title }),
             el('span', { class: 'tile-text', text: meta })));
-        item.addEventListener('click', function (e) { e.preventDefault(); openViewer(newest, i); });
+        item.addEventListener('click', function (e) {
+          if (modifiedClick(e)) return;
+          e.preventDefault();
+          openViewer(newest, i);
+        });
         row2.appendChild(item);
       });
       app.appendChild(row2);
@@ -2088,6 +2100,25 @@
     window.addEventListener('pagehide', persistScroll);
   }
 
+  // The "back to top" button: shown after about one and a half screens of scrolling.
+  function initToTop() {
+    var btn = document.getElementById('to-top');
+    if (!btn) return;
+    var queued = false;
+    function update() {
+      queued = false;
+      btn.hidden = window.scrollY < window.innerHeight * 1.5;
+    }
+    window.addEventListener('scroll', function () {
+      if (!queued) { queued = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    btn.addEventListener('click', function () {
+      var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+    });
+    update();
+  }
+
   // The scroll position saved for the history entry we are on, or null (a new entry, nothing saved).
   function savedScroll() {
     var s = history.state;
@@ -2195,6 +2226,8 @@
     viewer.expand.setAttribute('title', t('zoomOpen'));
     zoom.root.setAttribute('aria-label', t('zoomLabel'));
     zoom.close.setAttribute('aria-label', t('close'));
+    var top = document.getElementById('to-top');
+    if (top) { top.setAttribute('aria-label', t('toTop')); top.setAttribute('title', t('toTop')); }
   }
 
   function setLang(next) {
@@ -2255,6 +2288,7 @@
   function start() {
     initViewer();
     initScrollMemory();
+    initToTop();
     initSearch();
     applyLang();
     Array.prototype.forEach.call(document.querySelectorAll('[data-lang]'), function (b) {

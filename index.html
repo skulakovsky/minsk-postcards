@@ -8,6 +8,9 @@
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#f4efe6">
   <link rel="canonical" href="https://www.postcard-museum.by/">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Музей открыток Минска">
   <meta property="og:title" content="Музей открыток Минска — Больше чем просто открытки">
@@ -30,7 +33,7 @@
     "description": "Музей открыток Минска: как менялся город на открытках разных лет. Улицы, площади, здания, издатели и серии."
   }
   </script>
-  <link rel="stylesheet" href="css/style.css?v=118">
+  <link rel="stylesheet" href="css/style.css?v=119">
   <!-- Yandex.Metrika counter (not on localhost, so that the owner's own checks do not count) -->
   <script>
     if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
@@ -99,6 +102,11 @@
     </div>
   </footer>
 
+  <button type="button" class="to-top" id="to-top" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+
   <div id="viewer" class="viewer" hidden role="dialog" aria-modal="true">
     <p id="v-status" class="sr-only" role="status" aria-live="polite"></p>
     <button type="button" class="v-btn v-close" id="v-close">&times;</button>
@@ -117,6 +125,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=118"></script>
+  <script src="js/app.js?v=119"></script>
 </body>
 </html>
