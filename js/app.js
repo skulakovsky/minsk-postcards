@@ -69,7 +69,7 @@
       backSample: 'Пример оборотной стороны',
       backZoom: 'Нажмите, чтобы увеличить', backShrink: 'Нажмите, чтобы уменьшить',
       vYear: 'Год', vCity: 'Город', vNumber: 'Номер',
-      copyLink: 'Скопировать ссылку', linkCopied: 'Ссылка скопирована',
+      copyLink: 'Скопировать ссылку', linkCopied: 'Ссылка скопирована', shareLink: 'Поделиться',
       noBack: 'Пример оборотной стороны пока не добавлен.',
       moreInfo: 'Дополнительная информация о серии появится позже.',
       showOnMap: 'Показать на карте', onMap: 'На карте', panorama: 'Панорама', openPanorama: 'Открыть панораму места', noMap: 'Локация не указана',
@@ -174,7 +174,7 @@
       backSample: 'Sample of the back side',
       backZoom: 'Click to enlarge', backShrink: 'Click to reduce',
       vYear: 'Year', vCity: 'City', vNumber: 'Number',
-      copyLink: 'Copy link', linkCopied: 'Link copied',
+      copyLink: 'Copy link', linkCopied: 'Link copied', shareLink: 'Share',
       noBack: 'No back-side sample has been added yet.',
       moreInfo: 'More information about the series will appear later.',
       showOnMap: 'Show on map', onMap: 'On the map', panorama: 'Panorama', openPanorama: 'Open the panorama of the place', noMap: 'No location set',
@@ -814,11 +814,20 @@
       if (coordsId) mapBox.appendChild(el('a', { href: placeMapHash(coordsId), text: t('onMap') }));
       actions.appendChild(mapBox);
     }
-    var share = el('button', { type: 'button', class: 'v-share', text: t('copyLink') });
-    share.addEventListener('click', function () {
+    // Phones and tablets: the system "Share" sheet (messengers, social networks). Elsewhere: copy the link.
+    var canShare = !!(navigator.share && window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+    var shareLabel = t(canShare ? 'shareLink' : 'copyLink');
+    var share = el('button', { type: 'button', class: 'v-share', text: shareLabel });
+    function copyAndTell() {
       copyText(cardPageUrl(c)).then(function (ok) {
         if (ok) share.textContent = t('linkCopied');
-        setTimeout(function () { share.textContent = t('copyLink'); }, 2000);
+        setTimeout(function () { share.textContent = shareLabel; }, 2000);
+      });
+    }
+    share.addEventListener('click', function () {
+      if (!canShare) { copyAndTell(); return; }
+      navigator.share({ title: title || t('title'), url: cardPageUrl(c) }).catch(function (err) {
+        if (!err || err.name !== 'AbortError') copyAndTell(); // the user closing the sheet is not an error
       });
     });
     actions.appendChild(share);
@@ -845,7 +854,11 @@
     viewer.next.disabled = viewer.index === viewer.list.length - 1;
     fitViewerImage();
     if (zoom.open) zoomLoad();
+    if (viewer.img.complete && viewer.img.naturalWidth) preloadNeighbours(); // already cached: there will be no load event
+  }
 
+  // The neighbours are fetched only after the current picture has arrived, so they do not compete with it for the connection.
+  function preloadNeighbours() {
     [viewer.index - 1, viewer.index + 1].forEach(function (i) {
       if (viewer.list[i]) new Image().src = 'images/full/' + viewer.list[i].file;
     });
@@ -938,7 +951,7 @@
     viewer.root.addEventListener('click', function (e) {
       if (e.target === viewer.root) closeViewer();
     });
-    viewer.img.addEventListener('load', function () { viewer.imgbox.classList.remove('loading'); fitViewerImage(); });
+    viewer.img.addEventListener('load', function () { viewer.imgbox.classList.remove('loading'); fitViewerImage(); preloadNeighbours(); });
     window.addEventListener('resize', fitViewerImage);
     viewer.img.addEventListener('error', function () { viewer.imgbox.classList.remove('loading'); });
     viewer.expand.addEventListener('click', openZoom);

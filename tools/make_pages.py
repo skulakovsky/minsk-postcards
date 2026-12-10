@@ -32,7 +32,7 @@ DATA = ROOT / "data"
 OUT = ROOT / "pages"
 DEFAULT_BASE = "https://www.postcard-museum.by/"
 
-CSS_VERSION = 119  # keep equal to the ?v= of css/style.css in index.html
+CSS_VERSION = 120  # keep equal to the ?v= of css/style.css in index.html
 METRIKA_HEAD = "  <!-- Yandex.Metrika counter (not on localhost, so that the owner's own checks do not count) -->\n  <script>\n    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {\n      (function(m,e,t,r,i,k,a){\n        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};\n        m[i].l=1*new Date();\n        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}\n        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)\n      })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114887566', 'ym');\n      ym(114887566, 'init', {ssr: true, clickmap: true, trackLinks: true, accurateTrackBounce: true, trackHash: true, webvisor: false, referrer: document.referrer, url: location.href});\n    }\n  </script>\n"
 METRIKA_BODY = '  <noscript><div><img src="https://mc.yandex.ru/watch/114887566" style="position:absolute; left:-9999px;" alt=""></div></noscript>\n'
 SITE_TITLE = "Музей открыток Минска"
@@ -376,7 +376,9 @@ def build_series(site, used):
         parts.append(thumb_grid(site, lst, up, to_card_page=True))
         if back:
             parts.append("    <h2>Пример оборотной стороны</h2>")
-            parts.append(f'    <div class="back-sample"><img src="{esc(up + "images/backs/" + quote(back))}" '
+            bsize = image_size("images/backs/" + back)  # width/height reserve the space, so the page does not jump when the picture arrives
+            bdims = f' width="{bsize[0]}" height="{bsize[1]}"' if bsize else ""
+            parts.append(f'    <div class="back-sample"><img src="{esc(up + "images/backs/" + quote(back))}"{bdims} '
                          f'alt="Пример оборотной стороны: {esc(pub)}, {esc(label)}" loading="lazy" decoding="async"></div>')
         for para in paragraphs(loc(info.get("info"))):
             parts.append(f'    <p class="muted">{esc(para)}</p>')
