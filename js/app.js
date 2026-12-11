@@ -105,7 +105,19 @@
       decade: function (d) { return d + '-е'; },
       loadError: 'Не удалось загрузить данные. Если вы открыли index.html двойным щелчком, запустите локальный сервер (например, python -m http.server) и откройте http://localhost:8000.',
       close: 'Закрыть', prev: 'Предыдущая', next: 'Следующая', viewerLabel: 'Просмотр открытки',
-      vMore: 'Подробнее', vLess: 'Свернуть', zoomOpen: 'Увеличить открытку', zoomLabel: 'Увеличение открытки', toTop: 'Наверх'
+      vMore: 'Подробнее', vLess: 'Свернуть', zoomOpen: 'Увеличить открытку', zoomLabel: 'Увеличение открытки', toTop: 'Наверх',
+      navFav: 'Избранное',
+      favAdd: 'В избранное', favIn: 'В избранном', favRemove: 'Убрать из избранного',
+      favTitle: 'Избранное', favSharedTitle: 'Подборка открыток',
+      favCountLabel: 'Открыток: ',
+      favEmpty: 'Пока здесь пусто. Нажмите на сердечко на открытке, чтобы сохранить её сюда.',
+      favEmptyShared: 'По этой ссылке нет открыток: возможно, они были удалены или ссылка повреждена.',
+      favNote: 'Избранное хранится в этом браузере. Чтобы открыть его на другом устройстве или показать другу, скопируйте ссылку на подборку.',
+      favSharedNote: 'Эту подборку собрал другой посетитель. Её можно добавить в своё избранное.',
+      favShare: 'Скопировать ссылку на подборку', favShareSend: 'Поделиться подборкой', favLinkCopied: 'Ссылка скопирована',
+      favClear: 'Очистить избранное', favClearAsk: 'Убрать все открытки из избранного?',
+      favAddAll: 'Добавить всё в мои', favAddedAll: 'Добавлено в избранное', favMine: 'Моё избранное',
+      metaFav: 'Избранные открытки Минска: личная подборка из музея открыток, которой можно поделиться по ссылке.'
     },
     en: {
       title: 'Minsk Postcard Museum',
@@ -210,7 +222,19 @@
       decade: function (d) { return d + 's'; },
       loadError: 'Could not load the data. If you opened index.html by double-clicking it, start a local server (for example python -m http.server) and open http://localhost:8000.',
       close: 'Close', prev: 'Previous', next: 'Next', viewerLabel: 'Postcard viewer',
-      vMore: 'Details', vLess: 'Collapse', zoomOpen: 'Zoom in', zoomLabel: 'Postcard zoom', toTop: 'Back to top'
+      vMore: 'Details', vLess: 'Collapse', zoomOpen: 'Zoom in', zoomLabel: 'Postcard zoom', toTop: 'Back to top',
+      navFav: 'Favourites',
+      favAdd: 'Add to favourites', favIn: 'In favourites', favRemove: 'Remove from favourites',
+      favTitle: 'Favourites', favSharedTitle: 'A selection of postcards',
+      favCountLabel: 'Postcards: ',
+      favEmpty: 'Nothing here yet. Tap the heart on a postcard to save it here.',
+      favEmptyShared: 'There are no postcards at this link: they may have been removed or the link is damaged.',
+      favNote: 'Favourites are kept in this browser. To open them on another device or show them to a friend, copy the link to the selection.',
+      favSharedNote: 'This selection was made by another visitor. You can add it to your own favourites.',
+      favShare: 'Copy link to the selection', favShareSend: 'Share the selection', favLinkCopied: 'Link copied',
+      favClear: 'Clear favourites', favClearAsk: 'Remove all postcards from favourites?',
+      favAddAll: 'Add all to mine', favAddedAll: 'Added to favourites', favMine: 'My favourites',
+      metaFav: 'Favourite postcards of Minsk: a personal selection from the postcard museum that can be shared by link.'
     }
   };
 
@@ -777,7 +801,8 @@
     viewer.caption.replaceChildren();
     if (title) viewer.caption.appendChild(el('div', { class: 'v-title', text: title }));
 
-    // narrow window: only the title, the year and this button are visible; the rest opens with it (CSS: .v-brief, .details-open)
+    // narrow window: only the title, one line of the main facts (year, publisher, series), the heart and this button are visible;
+    // the rest opens with it (CSS: .v-brief, .details-open)
     var more = el('button', { type: 'button', class: 'v-share v-more', text: t(viewer.details ? 'vLess' : 'vMore'), 'aria-expanded': viewer.details ? 'true' : 'false' });
     more.addEventListener('click', function () {
       viewer.details = !viewer.details;
@@ -785,7 +810,9 @@
       more.setAttribute('aria-expanded', viewer.details ? 'true' : 'false');
       fitViewerImage();
     });
-    viewer.caption.appendChild(el('div', { class: 'v-brief' }, el('span', { class: 'v-yr', text: yearLabel(c) }), more));
+    var briefText = [yearLabel(c), c.publisher ? pubName(c.publisher) : '', catalogLabel(c)].filter(Boolean).join(' \u00b7 ');
+    viewer.caption.appendChild(el('div', { class: 'v-brief' }, el('span', { class: 'v-yr', text: briefText }),
+      el('span', { class: 'v-brief-btns' }, favButton(c, 'v-fav-brief', false), more)));
 
     var facts = el('dl', { class: 'v-facts' });
     var fact = function (label, value) {
@@ -831,6 +858,7 @@
       });
     });
     actions.appendChild(share);
+    actions.appendChild(favButton(c, 'v-fav', true));
     viewer.caption.appendChild(actions);
 
     var rels = el('div', { class: 'v-rels' });
@@ -944,6 +972,162 @@
     return svg;
   }
 
+  // ---- favourites ---------------------------------------------------------
+  // The ids of saved cards live in localStorage (this browser only, nothing goes to a server). A selection is shared
+  // as a plain link: #/favorites?ids=a,b,c shows those cards to anyone and offers to add them to their own list.
+
+  var FAV_KEY = 'favs';
+  var favIds = loadFavs();
+
+  function loadFavs() {
+    try {
+      var v = JSON.parse(localStorage.getItem(FAV_KEY) || '[]');
+      return Array.isArray(v) ? v.filter(function (x) { return typeof x === 'string'; }) : [];
+    } catch (e) { return []; }
+  }
+
+  function saveFavs() {
+    try { localStorage.setItem(FAV_KEY, JSON.stringify(favIds)); } catch (e) { /* storage is blocked: the list lives until the page is closed */ }
+  }
+
+  function isFav(id) { return favIds.indexOf(id) >= 0; }
+
+  // Saved cards that still exist in the data, in the order they were added.
+  function favCards() {
+    return favIds.map(function (id) { return byId[id]; }).filter(Boolean);
+  }
+
+  function toggleFav(id) {
+    var i = favIds.indexOf(id);
+    if (i >= 0) favIds.splice(i, 1); else favIds.push(id);
+    saveFavs();
+    refreshFavs();
+  }
+
+  function heartIcon(size) {
+    var ns = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('width', String(size || 18));
+    svg.setAttribute('height', String(size || 18));
+    svg.setAttribute('aria-hidden', 'true');
+    var path = document.createElementNS(ns, 'path');
+    path.setAttribute('d', 'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z');
+    svg.appendChild(path);
+    return svg;
+  }
+
+  // Colour, label and tooltip of one heart button follow the saved list. withText: a pill with words next to the heart.
+  function paintFav(b) {
+    var on = isFav(b.getAttribute('data-fav'));
+    var label = t(on ? 'favRemove' : 'favAdd');
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-label', label);
+    b.setAttribute('title', label);
+    var txt = b.querySelector('.fav-txt');
+    if (txt) txt.textContent = t(on ? 'favIn' : 'favAdd');
+  }
+
+  function favButton(c, cls, withText) {
+    var b = el('button', { type: 'button', class: 'fav-btn ' + cls, 'data-fav': c.id }, heartIcon(withText ? 15 : 18));
+    if (withText) b.appendChild(el('span', { class: 'fav-txt' }));
+    paintFav(b);
+    b.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      toggleFav(c.id);
+    });
+    return b;
+  }
+
+  // Every heart on the screen (grid, viewer) and the counter in the header.
+  function refreshFavs() {
+    Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), paintFav);
+    var link = document.getElementById('nav-fav');
+    if (link) {
+      var n = ready ? favCards().length : favIds.length;
+      link.hidden = n === 0;
+      var num = document.getElementById('nav-fav-n');
+      if (num) num.textContent = String(n);
+    }
+  }
+
+  function favLink(list) {
+    return location.origin + location.pathname + '#/favorites?ids=' + list.map(function (c) { return encodeURIComponent(c.id); }).join(',');
+  }
+
+  // A small pill button that shares (phones) or copies (elsewhere) the link, and tells it in its own label for 2 seconds.
+  function linkButton(url, title) {
+    var canShare = !!(navigator.share && window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+    var label = t(canShare ? 'favShareSend' : 'favShare');
+    var btn = el('button', { type: 'button', class: 'chip', text: label });
+    function copyAndTell() {
+      copyText(url).then(function (ok) {
+        if (ok) btn.textContent = t('favLinkCopied');
+        setTimeout(function () { btn.textContent = label; }, 2000);
+      });
+    }
+    btn.addEventListener('click', function () {
+      if (!canShare) { copyAndTell(); return; }
+      navigator.share({ title: title, url: url }).catch(function (err) {
+        if (!err || err.name !== 'AbortError') copyAndTell();
+      });
+    });
+    return btn;
+  }
+
+  // #/favorites: your saved cards; #/favorites?ids=a,b,c: a selection somebody sent you.
+  function renderFavorites(params) {
+    var shared = typeof params.ids === 'string';
+    var list;
+    if (shared) {
+      var seen = {};
+      list = params.ids.split(',').map(function (id) { return byId[id]; }).filter(function (c) {
+        if (!c || seen[c.id]) return false;
+        seen[c.id] = true;
+        return true;
+      });
+    } else {
+      list = favCards();
+    }
+    var title = t(shared ? 'favSharedTitle' : 'favTitle');
+    setPageMeta(title, t('metaFav'));
+    app.appendChild(el('h1', null, document.createTextNode(title), el('span', { class: 'h1-count', text: ' (' + list.length + ')' })));
+
+    if (!list.length) {
+      app.appendChild(el('p', { class: 'empty', text: t(shared ? 'favEmptyShared' : 'favEmpty') }));
+      if (shared && favIds.length) app.appendChild(el('a', { class: 'chip', href: '#/favorites', text: t('favMine') }));
+      return;
+    }
+
+    var bar = el('div', { class: 'fav-bar' });
+    if (shared) {
+      var addAll = el('button', { type: 'button', class: 'chip', text: t('favAddAll') });
+      addAll.addEventListener('click', function () {
+        list.forEach(function (c) { if (!isFav(c.id)) favIds.push(c.id); });
+        saveFavs();
+        refreshFavs();
+        addAll.textContent = t('favAddedAll');
+        setTimeout(function () { addAll.textContent = t('favAddAll'); }, 2000);
+      });
+      bar.appendChild(addAll);
+      if (favIds.length) bar.appendChild(el('a', { class: 'chip', href: '#/favorites', text: t('favMine') }));
+    } else {
+      bar.appendChild(linkButton(favLink(list), title + ' — ' + t('title')));
+      var clear = el('button', { type: 'button', class: 'chip', text: t('favClear') });
+      clear.addEventListener('click', function () {
+        if (!window.confirm(t('favClearAsk'))) return;
+        favIds = [];
+        saveFavs();
+        render();
+      });
+      bar.appendChild(clear);
+    }
+    app.appendChild(bar);
+    app.appendChild(el('p', { class: 'count', text: t(shared ? 'favSharedNote' : 'favNote') }));
+    renderBlocks(flatBlocks(list));
+  }
+
   function initViewer() {
     viewer.close.addEventListener('click', closeViewer);
     viewer.prev.addEventListener('click', function () { step(-1); });
@@ -1033,6 +1217,7 @@
       if (metaLine) caption.appendChild(el('div', { class: 'cap-meta', text: metaLine }));
       if (otherNames[c.id]) caption.appendChild(el('div', { class: 'cap-same', text: otherNames[c.id] + ' \u00b7 ' + yearLabel(c) }));
       var card = el('div', { class: 'card' }, a, caption);
+      card.appendChild(favButton(c, 'fav-card', false));
       var gis = geoIcons(panoramaOf(c), coordsPlaceOf(c));
       if (gis.length) {
         var gbox = el('div', { class: 'card-geo' });
@@ -2181,6 +2366,7 @@
     else if (p[0] === 'map') renderMap(route.params);
     else if (p[0] === 'publishers') renderPublishers(route.params);
     else if (p[0] === 'search') renderSearch(route.params);
+    else if (p[0] === 'favorites') renderFavorites(route.params);
     else if (p[0] === 'gallery' || Object.keys(route.params).length) renderGallery(route.params);
     else renderHome();
     if (typeof restoreY === 'number' && restoreY > 0) restoreScroll(restoreY);
@@ -2241,6 +2427,9 @@
     zoom.close.setAttribute('aria-label', t('close'));
     var top = document.getElementById('to-top');
     if (top) { top.setAttribute('aria-label', t('toTop')); top.setAttribute('title', t('toTop')); }
+    var fav = document.getElementById('nav-fav');
+    if (fav) { fav.setAttribute('aria-label', t('navFav')); fav.setAttribute('title', t('navFav')); }
+    refreshFavs();
   }
 
   function setLang(next) {
@@ -2329,6 +2518,7 @@
       validate();
       buildFooter();
       ready = true;
+      refreshFavs();
       onHashChange();
     }).catch(function (err) {
       console.error(err);

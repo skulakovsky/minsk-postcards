@@ -33,7 +33,9 @@
     "description": "Музей открыток Минска: как менялся город на открытках разных лет. Улицы, площади, здания, издатели и серии."
   }
   </script>
-  <link rel="stylesheet" href="css/style.css?v=120">
+  <link rel="stylesheet" href="css/style.css?v=121">
+  <link rel="preload" href="data/postcards.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/tags.json" as="fetch" crossorigin>
   <!-- Yandex.Metrika counter (not on localhost, so that the owner's own checks do not count) -->
   <script>
     if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
@@ -60,6 +62,7 @@
       <a href="#/map" data-i18n="navMap"></a>
       <a href="#/publishers" data-i18n="navPublishers"></a>
       <a href="#/about" data-i18n="navAbout"></a>
+      <a href="#/favorites" id="nav-fav" class="nav-fav" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><span id="nav-fav-n"></span></a>
     </nav>
     <div class="search">
       <input type="search" id="site-search" autocomplete="off" aria-controls="suggest">
@@ -76,6 +79,10 @@
       <h1>Музей открыток Минска</h1>
       <p>Музей открыток Минска: как менялся город на открытках разных лет. Улицы, площади, здания, издатели и серии</p>
       <p>Для просмотра галереи нужен включённый JavaScript. Связаться с автором: <a href="mailto:contact@postcard-museum.by">contact@postcard-museum.by</a></p>
+      <ul>
+        <li><a href="pages/places.html">Места на открытках</a></li>
+        <li><a href="pages/publishers.html">Издатели и серии</a></li>
+      </ul>
     </noscript>
   </main>
 
@@ -125,6 +132,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=120"></script>
+  <script src="js/app.js?v=121"></script>
 </body>
 </html>
