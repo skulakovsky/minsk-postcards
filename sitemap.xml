@@ -37,6 +37,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/aleksandrov-passage-business-center.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/alexander-chapel.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -68,6 +73,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/apteka-sliozberga.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/aquatics-palace.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -322,6 +332,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/filimonova-st.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/fire-station.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -383,6 +398,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/gorodskoy-sad.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/gorodskoy-val-st.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -457,6 +477,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/hotel-minsk.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/hotel-nord.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -498,6 +523,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/hotel_belarus.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/house-of-cinema.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -553,6 +583,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/kirova-st.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/kiseleva-st.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -702,6 +737,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/masherov-avenue.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/maz-palace-of-culture-and-technology.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/microdistrict-vostok.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -742,6 +787,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/minsk-arena.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/minsk-television-center.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -757,7 +807,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/monument-to-architects.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/monument-to-gritsevets.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/monument-to-maksim-bahdanovich.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/monument-to-maxim-gorky.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -902,6 +967,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/pamyatnik-adamu-mitskevichu.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/parkway.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -938,6 +1008,16 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/piotr-pavel-cathedral.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/planeta-hotel.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/planetarium.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -993,6 +1073,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/prison.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/pritytsky-s.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -1053,6 +1138,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/restaurant-akvarium.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/restaurant-zaslavl.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -1152,6 +1242,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/skoryna-av.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/sobornaya-square.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -1247,6 +1342,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/the-governor-s-carriage-sculpture.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/theater-ballet.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -1262,6 +1362,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/theater-of-musical-comedy.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/tiuremnaya-st.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -1273,6 +1378,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/tourist-hotel.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/trade-union-house.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -1322,6 +1432,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/vera-khoruzhaya-st.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/victory-monument.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
@@ -1367,12 +1482,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/yakub-kolas-st.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/yanka-kupala-museum.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/yanka-kupala-park.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/yeniseyskaya-st.html</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.6</priority>
   </url>
@@ -5769,7 +5894,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1970_planeta_05.jpg</image:loc>
-      <image:title>Государственный ордена Ленина академический Большой театр оперы и балета БССР, Планета, Москва, 1970</image:title>
+      <image:title>Большой театр оперы и балета БССР, Планета, Москва, 1970</image:title>
     </image:image>
   </url>
   <url>
@@ -5949,7 +6074,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1974-belarus-1.9.jpg</image:loc>
-      <image:title>Памятник Якубу Колосу, Издательство «Беларусь», 1974</image:title>
+      <image:title>Памятник Якубу Коласу, Издательство «Беларусь», 1974</image:title>
     </image:image>
   </url>
   <url>
@@ -6255,7 +6380,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.01.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #1</image:title>
+      <image:title>Дом-музей I съезда РСДРП, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6264,7 +6389,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.02.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #2</image:title>
+      <image:title>Улица Кирова, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6273,7 +6398,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.03.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #3</image:title>
+      <image:title>Памятник Янке Купале, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6282,7 +6407,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.04.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #4</image:title>
+      <image:title>В ботаническом саду, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6291,7 +6416,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.05.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #5</image:title>
+      <image:title>Дом Кино. Улица Притыцкого., Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6300,7 +6425,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.06.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #6</image:title>
+      <image:title>Филармония. Кинотеатр Москва., Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6309,7 +6434,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.07.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #7</image:title>
+      <image:title>Улица Карбышева, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6318,7 +6443,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.08.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #8</image:title>
+      <image:title>Проспект Машерова, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6327,7 +6452,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.09.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #9</image:title>
+      <image:title>Улица Опанского, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6336,7 +6461,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.10.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #10</image:title>
+      <image:title>Площадь Якуба Коласа, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6345,7 +6470,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.11.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #11</image:title>
+      <image:title>Ленинский проспект, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6354,7 +6479,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.12.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #12</image:title>
+      <image:title>Центральная площадь, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6363,7 +6488,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.13.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #13</image:title>
+      <image:title>Гостиница Юбилейная. Дворец спорта., Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6372,7 +6497,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.14.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #14</image:title>
+      <image:title>Набережная реки Свислочь, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6381,7 +6506,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.15.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #15</image:title>
+      <image:title>ВДНХ БССР, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6390,7 +6515,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.16.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #16</image:title>
+      <image:title>Микрорайон Зеленый Луг-5, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6399,7 +6524,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.17.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #17</image:title>
+      <image:title>Ресторан Заславль, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6408,7 +6533,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.18.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #18</image:title>
+      <image:title>Площадь Калинина, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6417,7 +6542,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.19.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #19</image:title>
+      <image:title>Новый микрорайон, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6426,7 +6551,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.20.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #20</image:title>
+      <image:title>Театр музыкальной комедии БССР, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6435,7 +6560,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.21.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #21</image:title>
+      <image:title>Проспект Рокоссовского, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6444,7 +6569,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.22.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #22</image:title>
+      <image:title>Торговый центр Вильнюс, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6453,7 +6578,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.23.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #23</image:title>
+      <image:title>Бульвар Луначарского, Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6462,7 +6587,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-belarus-1.24.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1978, Серия 1, #24</image:title>
+      <image:title>Памятник Ленину. Площадь Ленина., Издательство «Беларусь», 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6480,7 +6605,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.01.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #1</image:title>
+      <image:title>Площадь Победы, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6489,7 +6614,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.02.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #2</image:title>
+      <image:title>Политехнический институт, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6498,7 +6623,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.03.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #3</image:title>
+      <image:title>Дворец культуры профсоюзов, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6507,7 +6632,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.04.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #4</image:title>
+      <image:title>Академия Наук БССР. Ботанический сад., Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6516,7 +6641,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.05.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #5</image:title>
+      <image:title>Национальный художественный музей, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6525,7 +6650,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.06.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #6</image:title>
+      <image:title>Памятник Янке Купале, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6534,7 +6659,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.07.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #7</image:title>
+      <image:title>Дом правительства. Памятник В.И. Ленину, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6543,7 +6668,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.08.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #8</image:title>
+      <image:title>Во дворце водного спорта, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6552,7 +6677,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.09.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #9</image:title>
+      <image:title>Центральная площадь. Праздничное выступление спортсменов., Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6561,7 +6686,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.10.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #10</image:title>
+      <image:title>Площадь Якуба Коласа. Памятник Якубу Коласу., Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6570,7 +6695,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.11.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #11</image:title>
+      <image:title>Празднование 30-летия победы в ВОВ. Почетный караул у обелиска Победы, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6579,7 +6704,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.12.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #12</image:title>
+      <image:title>Дом-музей I съезда РСДРП, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6588,7 +6713,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-plakat-1.13.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1978, Серия 1, #13</image:title>
+      <image:title>Памятник Н. Гастелло. Памятник танку Т-34, Плакат, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6597,7 +6722,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.01.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #1</image:title>
+      <image:title>Дом правительства, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6606,7 +6731,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.02.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #2</image:title>
+      <image:title>Улица Карла Маркса, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6615,7 +6740,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.03.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #3</image:title>
+      <image:title>Площадь Победы, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6624,7 +6749,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.04.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #4</image:title>
+      <image:title>Дворец спорта, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6633,7 +6758,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.05.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #5</image:title>
+      <image:title>Художественный музей, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6642,7 +6767,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.06.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #6</image:title>
+      <image:title>Большой театр оперы и балета, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6651,7 +6776,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.07.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #7</image:title>
+      <image:title>Государственный цирк, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6660,7 +6785,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.08.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #8</image:title>
+      <image:title>Площадь Якуба Коласа, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6669,7 +6794,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.09.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #9</image:title>
+      <image:title>Гостиница Юбилейная, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6678,7 +6803,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-1.10.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 1, #10</image:title>
+      <image:title>Партизанский проспект, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6696,7 +6821,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-2.01.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 2, #1</image:title>
+      <image:title>Панорама Минска, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6705,7 +6830,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1978-planeta-2.02.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1978, Серия 2, #2</image:title>
+      <image:title>Площадь Победы. Памятник В.И. Ленину. ул. Харьковская, Планета, Москва, 1978</image:title>
     </image:image>
   </url>
   <url>
@@ -6966,7 +7091,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-aeroflot-1.02.jpg</image:loc>
-      <image:title>Открытка, Планета – Союзпечать, 1980, Серия 1, #2</image:title>
+      <image:title>Набережная реки Свислочь, Планета – Союзпечать, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -6975,7 +7100,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-aeroflot-1.03.jpg</image:loc>
-      <image:title>Открытка, Планета – Союзпечать, 1980, Серия 1, #3</image:title>
+      <image:title>Площадь Победы, Планета – Союзпечать, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7029,7 +7154,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.01.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #1</image:title>
+      <image:title>Гостиница Юность, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7038,7 +7163,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.02.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #2</image:title>
+      <image:title>Минск промышленный, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7047,7 +7172,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.03.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #3</image:title>
+      <image:title>Гостиница Турист, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7056,7 +7181,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.04.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #4</image:title>
+      <image:title>Площадь Ленина, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7065,7 +7190,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.05.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #5</image:title>
+      <image:title>Монумент Победы, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7074,7 +7199,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.06.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #6</image:title>
+      <image:title>Дом-музей I съезда РСДРП, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7083,7 +7208,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.07.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #7</image:title>
+      <image:title>Площадь Якуба Коласа, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7092,7 +7217,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.08.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #8</image:title>
+      <image:title>Река Свислочь, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7101,7 +7226,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.09.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #9</image:title>
+      <image:title>Политехнический институт, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7110,7 +7235,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.10.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #10</image:title>
+      <image:title>Ленинский проспект, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7119,7 +7244,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.11.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #11</image:title>
+      <image:title>Дворец спорта, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7128,7 +7253,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.12.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #12</image:title>
+      <image:title>Привокзальная площадь, Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7137,7 +7262,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1980-turist-1.13.jpg</image:loc>
-      <image:title>Открытка, Турист, Москва, 1980, Серия 1, #13</image:title>
+      <image:title>Парк имени Максима Горького. Планетарий., Турист, Москва, 1980</image:title>
     </image:image>
   </url>
   <url>
@@ -7146,7 +7271,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1981-belarus-1.02.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1981, Серия 1, #2</image:title>
+      <image:title>Почтампт, Министерство связи СССР, 1981</image:title>
     </image:image>
   </url>
   <url>
@@ -7155,7 +7280,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1981-belarus-1.07.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1981, Серия 1, #7</image:title>
+      <image:title>Центральный детский парк им. М. Горького. Планетарий., Министерство связи СССР, 1981</image:title>
     </image:image>
   </url>
   <url>
@@ -7173,7 +7298,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1982-belarus-1.02.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1982, Серия 1, #2</image:title>
+      <image:title>Дворец водного спорта, Издательство «Беларусь», 1982</image:title>
     </image:image>
   </url>
   <url>
@@ -7182,7 +7307,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1982-belarus-1.03.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1982, Серия 1, #3</image:title>
+      <image:title>гостиница Турист, Издательство «Беларусь», 1982</image:title>
     </image:image>
   </url>
   <url>
@@ -7191,7 +7316,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1982-belarus-1.04.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1982, Серия 1, #4</image:title>
+      <image:title>Гостиница Юность, Издательство «Беларусь», 1982</image:title>
     </image:image>
   </url>
   <url>
@@ -7200,7 +7325,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1982-belarus-1.05.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1982, Серия 1, #5</image:title>
+      <image:title>Гостиница Юбилейная, Издательство «Беларусь», 1982</image:title>
     </image:image>
   </url>
   <url>
@@ -7209,7 +7334,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1982-belarus-1.06.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1982, Серия 1, #6</image:title>
+      <image:title>Гостиница Планета, Издательство «Беларусь», 1982</image:title>
     </image:image>
   </url>
   <url>
@@ -7218,7 +7343,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1982-minsv-sssr-1.01.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1982</image:title>
+      <image:title>Улица имени Якуба Коласа, Министерство связи СССР, 1982</image:title>
     </image:image>
   </url>
   <url>
@@ -7227,7 +7352,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1982-planeta-1.01.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1982</image:title>
+      <image:title>Город-герой Минск, Планета, Москва, 1982</image:title>
     </image:image>
   </url>
   <url>
@@ -7236,7 +7361,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1983-minsv-sssr-1.01.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1983</image:title>
+      <image:title>Дом Кино. Гостиница Беларусь. Троицкое предместье., Министерство связи СССР, 1983</image:title>
     </image:image>
   </url>
   <url>
@@ -7245,7 +7370,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1983-planeta-1.01.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1983</image:title>
+      <image:title>Госцирк, Планета, Москва, 1983</image:title>
     </image:image>
   </url>
   <url>
@@ -7263,7 +7388,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1984-minsv-sssr-1.01.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1984, Серия 1, #1</image:title>
+      <image:title>Стадион Динамо, Министерство связи СССР, 1984</image:title>
     </image:image>
   </url>
   <url>
@@ -7272,7 +7397,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1984-minsv-sssr-1.02.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1984, Серия 1, #2</image:title>
+      <image:title>Дом-музей I съезда РСДРП, Министерство связи СССР, 1984</image:title>
     </image:image>
   </url>
   <url>
@@ -7281,7 +7406,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.01.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #1</image:title>
+      <image:title>Памятник Янке Купале, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7290,7 +7415,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.02.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #2</image:title>
+      <image:title>Уголок старого города - Троицкое предместье, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7299,7 +7424,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.03.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #3</image:title>
+      <image:title>Памятник Якубу Коласу, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7308,7 +7433,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.04.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #4</image:title>
+      <image:title>Театр музыкальной комедии БССР, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7317,7 +7442,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.05.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #5</image:title>
+      <image:title>Дом профсоюзов, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7326,7 +7451,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.06.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #6</image:title>
+      <image:title>Проспект имени Машерова и набережная Свислочи, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7335,7 +7460,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.07.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #7</image:title>
+      <image:title>Мост через реку Свислочь, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7344,7 +7469,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.08.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #8</image:title>
+      <image:title>Жилые дома в микрорайоне Восток-I, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7353,7 +7478,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.09.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #9</image:title>
+      <image:title>Жилые дома на Ленинском проспекте, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7362,7 +7487,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.10.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #10</image:title>
+      <image:title>Государственный художественный музей БССР, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7371,7 +7496,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.11.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #11</image:title>
+      <image:title>Площадь имени Якуба Коласа, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7380,7 +7505,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1985-planeta-1.12.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1985, Серия 1, #12</image:title>
+      <image:title>Жилые дома на Харьковской улице, Планета, Москва, 1985</image:title>
     </image:image>
   </url>
   <url>
@@ -7389,7 +7514,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1986-minsv-sssr-1.01.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1986</image:title>
+      <image:title>Памятник Якубу Коласу, Министерство связи СССР, 1986</image:title>
     </image:image>
   </url>
   <url>
@@ -7398,7 +7523,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.01.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #1</image:title>
+      <image:title>Памятник Максиму Горькому. Государственный цирк., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7407,7 +7532,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.02.jpg</image:loc>
-      <image:title>Площадь Победы, Издательство «Беларусь», 1987</image:title>
+      <image:title>Площадь Победы, Издательство «Беларусь», 1987, Серия 1, #2</image:title>
     </image:image>
   </url>
   <url>
@@ -7416,7 +7541,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.03.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #3</image:title>
+      <image:title>Памятник Максиму Богдановичу. Театр музкомедии., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7425,7 +7550,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.04.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #4</image:title>
+      <image:title>Сквер Янки Купалы. Кинотеатр Октябрь., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7434,7 +7559,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.05.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #5</image:title>
+      <image:title>Проспект Машерова. Дом профсоюзов., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7443,7 +7568,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.06.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #6</image:title>
+      <image:title>Проспект Рокоссовского, Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7452,7 +7577,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.07.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #7</image:title>
+      <image:title>Памятник Ленину. Площадь Ленина., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7461,7 +7586,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.08.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #8</image:title>
+      <image:title>Слепянская водная система, Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7470,7 +7595,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.09.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #9</image:title>
+      <image:title>Троицкое предместье, Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7479,7 +7604,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.10.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #10</image:title>
+      <image:title>ВДНХ БССР, Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7488,7 +7613,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.11.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #11</image:title>
+      <image:title>Жилой дом на Ленинском проспекте. Площадь Калинина., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7497,7 +7622,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.12.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #12</image:title>
+      <image:title>Дом Кино. Жилой дом на Ленинском проспекте., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7506,7 +7631,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.13.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #13</image:title>
+      <image:title>Улица Карбышева, Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7515,7 +7640,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.14.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #14</image:title>
+      <image:title>Улица Якуба Коласа. Улица Верый Хоружей., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7524,7 +7649,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.15.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #15</image:title>
+      <image:title>Дворец искусства. Дом работников искусств., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7533,7 +7658,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.16.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #16</image:title>
+      <image:title>Дворец культуры и техники МАЗа. Улица Енисейская., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7551,7 +7676,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.18.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #18</image:title>
+      <image:title>Автовокзал Восточный. Улица Опанского., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7560,7 +7685,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.19.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #19</image:title>
+      <image:title>Застройка в районе Комсомольского озера. Улица Немига., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7569,7 +7694,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.20.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #20</image:title>
+      <image:title>Академия наук. Политехнический институт., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7578,7 +7703,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.21.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #21</image:title>
+      <image:title>Универмаг Беларусь. Партизанский проспект., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7587,7 +7712,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.22.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #22</image:title>
+      <image:title>Станция метро &quot;Парк Челюскинцев&quot;, Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7596,7 +7721,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.23.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #23</image:title>
+      <image:title>Площадь Якуба Коласа. Памятник Якубу Коласу., Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7605,7 +7730,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-1.24.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 1, #24</image:title>
+      <image:title>Привокзальная площадь, Издательство «Беларусь», 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7614,7 +7739,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-belarus-2.01.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1987, Серия 2, #1</image:title>
+      <image:title>Площадь Победы, Издательство «Беларусь», 1987, Серия 2, #1</image:title>
     </image:image>
   </url>
   <url>
@@ -7623,7 +7748,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1987-minsv-sssr-1.01.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1987</image:title>
+      <image:title>Дом Кино. Кинотеатр Москва. Кинотеатр Октябрь., Министерство связи СССР, 1987</image:title>
     </image:image>
   </url>
   <url>
@@ -7632,7 +7757,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1989-minsv-sssr-1.01.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1989</image:title>
+      <image:title>Панорамы Минска, Министерство связи СССР, 1989</image:title>
     </image:image>
   </url>
   <url>
@@ -7641,7 +7766,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1989-planeta-1.01.jpg</image:loc>
-      <image:title>Открытка, Планета, Москва, 1989</image:title>
+      <image:title>Площадь Ленина, Планета, Москва, 1989</image:title>
     </image:image>
   </url>
   <url>
@@ -7650,7 +7775,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-minsv-sssr-1.01.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1990</image:title>
+      <image:title>Троицкое предместье, Министерство связи СССР, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7668,7 +7793,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.02.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #2</image:title>
+      <image:title>Гостиница Беларусь, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7677,7 +7802,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.03.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #3</image:title>
+      <image:title>Памятник В.И. Ленину возле Дома правительства, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7686,7 +7811,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.04.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #4</image:title>
+      <image:title>Памятник Якубу Коласу, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7695,7 +7820,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.05.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #5</image:title>
+      <image:title>На берегу реки Свислочь, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7704,7 +7829,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.06.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #6</image:title>
+      <image:title>Памятник Янке Купале, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7713,7 +7838,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.07.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #7</image:title>
+      <image:title>Троицкое предместье, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7722,7 +7847,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.08.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #8</image:title>
+      <image:title>Административное здание, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7731,7 +7856,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.09.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #9</image:title>
+      <image:title>В новом микрорайоне, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7740,7 +7865,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.10.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #10</image:title>
+      <image:title>Дворец спорта, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7749,7 +7874,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.11.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #11</image:title>
+      <image:title>Жилые дома на Ленинском проспекте, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7758,7 +7883,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.12.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #12</image:title>
+      <image:title>Автовокзал Восточный, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7767,7 +7892,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.13.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #13</image:title>
+      <image:title>Театр музыкальной комедии БССР, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7776,7 +7901,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.14.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #14</image:title>
+      <image:title>Жилой дом на улице В. Хоружей, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7785,7 +7910,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-1.15.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 1, #15</image:title>
+      <image:title>Обелиск городу-герою Минску, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7794,7 +7919,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-2.01.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 2, #1</image:title>
+      <image:title>Корчма, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7803,7 +7928,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1990-plakat-2.02.jpg</image:loc>
-      <image:title>Открытка, Плакат, Москва, 1990, Серия 2, #2</image:title>
+      <image:title>Дом-музей I съезда РСДРП, Плакат, Москва, 1990</image:title>
     </image:image>
   </url>
   <url>
@@ -7812,7 +7937,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1991-minsv-sssr-1.01.jpg</image:loc>
-      <image:title>Открытка, Министерство связи СССР, 1991</image:title>
+      <image:title>Памятник Якубу Коласу, Министерство связи СССР, 1991</image:title>
     </image:image>
   </url>
   <url>
@@ -7911,7 +8036,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1993-belarus-1.01.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1993</image:title>
+      <image:title>Площадь Победы, Издательство «Беларусь», 1993</image:title>
     </image:image>
   </url>
   <url>
@@ -7920,7 +8045,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1993-kavaler-1.01.jpg</image:loc>
-      <image:title>Открытка, Kavaler, 1993</image:title>
+      <image:title>Троицкое предместье. Верхний город., Kavaler, 1993</image:title>
     </image:image>
   </url>
   <url>
@@ -7929,7 +8054,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1994-belarus-1.01.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1994, Серия 1, #1</image:title>
+      <image:title>Площадь Победы и проспект Франциска Скорины, Издательство «Беларусь», 1994</image:title>
     </image:image>
   </url>
   <url>
@@ -7938,7 +8063,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1994-belarus-1.02.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1994, Серия 1, #2</image:title>
+      <image:title>Архитектура в стиле модерн, Издательство «Беларусь», 1994</image:title>
     </image:image>
   </url>
   <url>
@@ -7947,7 +8072,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1994-belarus-1.03.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1994, Серия 1, #3</image:title>
+      <image:title>Римско-католический собор Святых Симеона и Елены, Издательство «Беларусь», 1994</image:title>
     </image:image>
   </url>
   <url>
@@ -7956,7 +8081,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1994-belarus-1.04.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1994, Серия 1, #4</image:title>
+      <image:title>Дом работников искусств, Издательство «Беларусь», 1994</image:title>
     </image:image>
   </url>
   <url>
@@ -7965,7 +8090,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1994-belarus-1.05.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1994, Серия 1, #5</image:title>
+      <image:title>Ночная улица зимой, Издательство «Беларусь», 1994</image:title>
     </image:image>
   </url>
   <url>
@@ -7974,7 +8099,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1994-belarus-1.06.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1994, Серия 1, #6</image:title>
+      <image:title>Панорама старого города: Троицкое предместье и Верхний город, Издательство «Беларусь», 1994</image:title>
     </image:image>
   </url>
   <url>
@@ -7983,7 +8108,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1994-belarus-1.07.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1994, Серия 1, #7</image:title>
+      <image:title>Панорама проспекта Машерова, Издательство «Беларусь», 1994</image:title>
     </image:image>
   </url>
   <url>
@@ -7992,7 +8117,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1994-belarus-1.08.jpg</image:loc>
-      <image:title>Открытка, Издательство «Беларусь», 1994, Серия 1, #8</image:title>
+      <image:title>Берега реки Свислочь, Издательство «Беларусь», 1994</image:title>
     </image:image>
   </url>
   <url>
@@ -8325,7 +8450,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.01.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #1</image:title>
+      <image:title>Гостиница Европа, Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8334,7 +8459,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.02.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #2</image:title>
+      <image:title>Улица Ленина, Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8343,7 +8468,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.03.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #3</image:title>
+      <image:title>Памятник зодчим всех поколений. Гостиница Минск., Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8352,7 +8477,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.04.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #4</image:title>
+      <image:title>Вид на гостиницу Минск. Площадь Независимости, Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8361,7 +8486,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.05.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #5</image:title>
+      <image:title>Привокзальная площадь, Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8370,7 +8495,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.06.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #6</image:title>
+      <image:title>Дом Кино, Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8379,7 +8504,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.07.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #7</image:title>
+      <image:title>Скульптура &quot;Повозка Губернатора&quot;. Площадь Свободы., Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8388,7 +8513,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.08.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #8</image:title>
+      <image:title>Троицкое предместье, Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8397,7 +8522,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.09.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #9</image:title>
+      <image:title>Ратуша. Площадь Свободы, Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8406,7 +8531,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.10.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #10</image:title>
+      <image:title>Церковь Святой Марии Магдалины, Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8415,7 +8540,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.11.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #11</image:title>
+      <image:title>Памятник Адаму Мицкевичу. Улица Городской Вал., Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8424,7 +8549,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2007-belpost-1.12.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2007, Серия 1, #12</image:title>
+      <image:title>Костел Симеона и Елены, Белпочта, 2007</image:title>
     </image:image>
   </url>
   <url>
@@ -8775,7 +8900,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2013-belpost-1.01.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2013</image:title>
+      <image:title>Панорама города, Белпочта, 2013</image:title>
     </image:image>
   </url>
   <url>
@@ -8802,7 +8927,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2014-belpost-1.02.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2014, Серия 1, #2</image:title>
+      <image:title>Национальная библиотека, Белпочта, 2014</image:title>
     </image:image>
   </url>
   <url>
@@ -8811,7 +8936,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2014-belpost-1.03.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2014, Серия 1, #3</image:title>
+      <image:title>Минск-Арена, Белпочта, 2014</image:title>
     </image:image>
   </url>
   <url>
@@ -8820,7 +8945,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2014-belpost-1.04.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2014, Серия 1, #4</image:title>
+      <image:title>Панорама города, Белпочта, 2014</image:title>
     </image:image>
   </url>
   <url>
@@ -9090,7 +9215,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2024-belpost-1.13.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2024</image:title>
+      <image:title>Почтампт в Минске, Белпочта, 2024</image:title>
     </image:image>
   </url>
   <url>
@@ -9180,7 +9305,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2025-belpost-1.10.jpg</image:loc>
-      <image:title>Открытка, Белпочта, 2025</image:title>
+      <image:title>Стела Минск - город-Герой. Национальный музей истории ВОВ., Белпочта, 2025</image:title>
     </image:image>
   </url>
   <url>

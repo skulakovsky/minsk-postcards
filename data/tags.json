@@ -1978,7 +1978,7 @@
   "monument-to-yakub-kolas": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "памятник Якубу Колосу",
+    "ru": "памятник Якубу Коласу",
     "en": "Monument to Yakub Kolas",
     "coords": {
       "lat": 53.91568,
@@ -2592,5 +2592,89 @@
     "type": "street",
     "ru": "ул. Филимонова",
     "en": "Filimonova St."
+  },
+  "theater-of-musical-comedy": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "Театр музкомедии",
+    "en": "Theater of Musical Comedy"
+  },
+  "trade-union-house": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дом профсоюзов",
+    "en": "Trade Union House"
+  },
+  "masherov-avenue": {
+    "city": "minsk",
+    "type": "avenue",
+    "ru": "проспект Машерова",
+    "en": "Masherov Avenue"
+  },
+  "maz-palace-of-culture-and-technology": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "ДК МАЗ",
+    "en": "MAZ Palace of Culture and Technology"
+  },
+  "yeniseyskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Енисейская",
+    "en": "Yeniseyskaya St."
+  },
+  "yakub-kolas-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Якуба Коласа",
+    "en": "Yakub Kolas St."
+  },
+  "vera-khoruzhaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Веры Хоружей",
+    "en": "Vera Khoruzhaya St."
+  },
+  "monument-to-maksim-bahdanovich": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "памятник Максиму Богдановичу",
+    "en": "monument to Maksim Bahdanovich"
+  },
+  "monument-to-maxim-gorky": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "памятник Максиму Горькому",
+    "en": "monument to Maxim Gorky"
+  },
+  "planeta-hotel": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "гостиница Планета",
+    "en": "Planeta Hotel"
+  },
+  "aquatics-palace": {
+    "city": "minsk",
+    "type": "sport-object",
+    "ru": "Дворец водного спорта",
+    "en": "Aquatics Palace"
+  },
+  "planetarium": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Планетарий",
+    "en": "Planetarium"
+  },
+  "pritytsky-s": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Притыцкого",
+    "en": "Pritytsky S."
+  },
+  "restaurant-zaslavl": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "ресторан Заславль",
+    "en": "Restaurant Zaslavl"
   }
 }
