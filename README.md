@@ -63,6 +63,7 @@ images/full/           large versions for the viewer (generated, not in git)
 images/thumbs/         gallery thumbnails (generated, not in git)
 images/backs/          series back-side samples (generated, not in git)
 images/og.jpg          link preview image
+tools/import_scans.py  adds new scans to the data and rebuilds images and pages in one step
 tools/make_images.py   builds images/ from scans/
 tools/make_pages.py    builds pages/ and sitemap.xml
 tools/check_data.py    data validation before upload
@@ -70,6 +71,17 @@ tools/editor.py        local data editor (writes postcards.json and tags.json)
 ```
 
 ## Adding postcards
+
+### Quick way: `import_scans.py`
+
+For scans named `YYYY-publisher-series.number` (for example `2007-belpost-1.05.jpg`; the series back-side sample is `2007-belpost-1.00-back.jpg`):
+
+```
+python tools/import_scans.py --dry-run     # show what would be added
+python tools/import_scans.py               # import, then run make_images, make_pages and check_data
+```
+
+The script appends records for new scans to the end of `data/postcards.json` (title "Без названия", no tags), adds new series with their back-side sample to `data/series.json`, and does not touch existing records. The publisher is taken from the scan name token (the same token as before) or from the folder name. For a publisher it does not know it prints the exact option to pass: `--pub TOKEN=existing-id` or `--new-pub "TOKEN=id|Русское название|English name"`. Backups of changed data files go to `tools/backups/`. The manual steps below describe the same process and are needed only for unusual names.
 
 ### 1. Scans
 
@@ -246,7 +258,3 @@ Also open the site and the browser console (F12). The console shows a warning wi
 - `tools/editor.py` writes to `postcards.json` and `tags.json`: close it while editing these files by hand.
 
 ## Known gaps
-
-- The scans are not protected from copying. Before any monetization, decide whether to add watermarks and in which resolution to show pictures; `tools/make_images.py` is the natural place for it. The project is non-commercial.
-- Many postcards still have no title or places (tags), and most series have no description or back-side sample. Run `python tools/check_data.py` for the current numbers.
-- Some publisher names were taken from scan folder names and should be double-checked.
