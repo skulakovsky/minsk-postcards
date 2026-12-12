@@ -173,7 +173,7 @@
 
   { "id": "7-8.208", "file": "7-8.208.jpg", "catalog": "7-8.208", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 8, "seriesId": "fialko-8", "number": 208,
     "title": {"ru": "Русское Собрание", "en": "Russian Assembly"},
-    "tags": ["russian-assembly"] },
+    "tags": ["russian-assembly", "podgornaya-st", "literary-and-artistic-society"] },
 
   { "id": "7-8.209", "file": "7-8.209.jpg", "catalog": "7-8.209", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 8, "seriesId": "fialko-8", "number": 209,
     "title": {"ru": "ул. Преображенская", "en": "Preobrazhenskaya St."},

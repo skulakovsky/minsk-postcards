@@ -16,18 +16,23 @@
   "gubernatorskaya": {
     "city": "minsk",
     "type": "street",
+    "period": "pre-revolution",
     "ru": "ул. Губернаторская",
-    "en": "Gubernatorskaya St."
+    "en": "Gubernatorskaya St.",
+    "same": "lenin-st"
   },
   "petropavlovskaya": {
     "city": "minsk",
     "type": "street",
+    "period": "pre-revolution",
     "ru": "ул. Петропавловская",
-    "en": "Petropavlovskaya St."
+    "en": "Petropavlovskaya St.",
+    "same": "engelsa"
   },
   "skobelevskaya": {
     "city": "minsk",
     "type": "street",
+    "period": "pre-revolution",
     "ru": "ул. Скобелевская",
     "en": "Skobelevskaya St."
   },
@@ -76,6 +81,7 @@
   "preobrazhenskaya": {
     "city": "minsk",
     "type": "street",
+    "period": "pre-revolution",
     "ru": "ул. Преображенская",
     "en": "Preobrazhenskaya St."
   },
@@ -94,14 +100,18 @@
   "podgornaya-st": {
     "city": "minsk",
     "type": "street",
+    "period": "pre-revolution",
     "ru": "ул. Подгорная",
-    "en": "Podgornaya St."
+    "en": "Podgornaya St.",
+    "same": "karla-marksa-st"
   },
   "policeyskaya-st": {
     "city": "minsk",
     "type": "street",
+    "period": "pre-revolution",
     "ru": "ул. Полицейская",
-    "en": "Politseyskaya St."
+    "en": "Politseyskaya St.",
+    "same": "kupaly-st"
   },
   "serpuhovskaya-st": {
     "city": "minsk",
@@ -267,7 +277,7 @@
   },
   "troitskoe-suburb": {
     "city": "minsk",
-    "type": "street",
+    "type": "areas",
     "ru": "Троицкое предместье",
     "en": "Trinity Suburb",
     "coords": {
@@ -1956,7 +1966,7 @@
   "akademiya-iskusst": {
     "city": "minsk",
     "type": "education",
-    "ru": "Академия Искусст",
+    "ru": "Академия Искусств",
     "en": "Академия Искусст",
     "coords": {
       "lat": 53.92284,
@@ -2458,7 +2468,7 @@
   },
   "consumers-society-for-employees-of-the-l-r-railway": {
     "city": "minsk",
-    "type": "stores",
+    "type": "building",
     "ru": "Общество потребителей служащих Л.-Р ж.д.",
     "en": "Consumers' Society for Employees of the L.-R. Railway",
     "coords": {
@@ -2756,5 +2766,15 @@
     "type": "stores",
     "ru": "Музыкальный магазин З.Б. Протаса",
     "en": "Z. B. Protas’s Music Store"
+  },
+  "literary-and-artistic-society": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Литературно-артистическое общество",
+    "en": "Literary and Artistic Society",
+    "coords": {
+      "lat": 53.89662,
+      "lng": 27.55399
+    }
   }
 }
