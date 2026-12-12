@@ -48,8 +48,8 @@
     "name": { "ru": "Музеи", "en": "Museums" }
   },
   "monuments": {
-    "title": { "ru": "Памятники", "en": "Monuments" },
-    "name": { "ru": "Памятники", "en": "Monuments" }
+    "title": { "ru": "Памятники и скульптуры", "en": "Monuments" },
+    "name": { "ru": "Памятники и скульптуры", "en": "Monuments" }
   },
   "education": {
     "title": { "ru": "Учебные заведения", "en": "Educational institutions" },
@@ -59,20 +59,24 @@
     "title": { "ru": "Религиозные объекты", "en": "Religious sites" },
     "name": { "ru": "Религиозный объект", "en": "Religious site" }
   },
-  "object": {
-    "title": { "ru": "Объекты", "en": "Objects" },
-    "name": { "ru": "Объект", "en": "Object" }
-  },
   "sport-object": {
     "title": { "ru": "Спортивные объекты", "en": "Sports facilities" },
     "name": { "ru": "Спортивные объекты", "en": "Sports facilities" }
   },
-  "special-object": {
-    "title": { "ru": "Особые объекты", "en": "Special objects" },
-    "name": { "ru": "Особый объект", "en": "Special object" }
+  "object": {
+    "title": { "ru": "Объекты", "en": "Objects" },
+    "name": { "ru": "Объект", "en": "Object" }
+  },
+  "bridges": {
+    "title": { "ru": "Мосты", "en": "Bridges" },
+    "name": { "ru": "Мосты", "en": "Bridges" }
   },
   "generic": {
-    "title": { "ru": "Общие виды", "en": "General views" },
-    "name": { "ru": "Общий вид", "en": "General view" }
+    "title": { "ru": "Панорамы", "en": "General views" },
+    "name": { "ru": "Панорамы", "en": "General view" }
+  },
+  "places": {
+    "title": { "ru": "Места", "en": "Places" },
+    "name": { "ru": "Места", "en": "Places" }
   }
 }

@@ -1565,7 +1565,7 @@
 
   { "id": "1970_planeta_09", "file": "1970_planeta_09.jpg", "catalog": "1970_planeta_09", "city": "minsk", "year": 1970, "publisher": "planeta-moscow", "seriesId": "planeta-moscow-1970",
     "title": {"ru": "Ботанический сад Академии наук БССР", "en": "Botanical Garden of the Academy of Sciences of the BSSR"},
-    "tags": ["botanic-garden"] },
+    "tags": ["botanical-garden"] },
 
   { "id": "1970_planeta_10", "file": "1970_planeta_10.jpg", "catalog": "1970_planeta_10", "city": "minsk", "year": 1970, "publisher": "planeta-moscow", "seriesId": "planeta-moscow-1970",
     "title": {"ru": "Памятник В.И. Ленину", "en": "Monument to V. I. Lenin"},

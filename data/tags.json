@@ -530,7 +530,7 @@
   },
   "gorodskoy-sad-vhod": {
     "city": "minsk",
-    "type": "object",
+    "type": "places",
     "ru": "вход в Губернаторский сад",
     "en": "Entrance to the Governor’s Garden",
     "coords": {
@@ -661,12 +661,14 @@
   "sobornaya-square": {
     "city": "minsk",
     "type": "square",
+    "period": "pre-revolution",
     "ru": "Соборная площадь",
     "en": "Sobornaya Square",
     "coords": {
       "lat": 53.903705,
       "lng": 27.555714
-    }
+    },
+    "same": "freedom-square"
   },
   "lenin-square": {
     "city": "minsk",
@@ -1254,7 +1256,7 @@
   },
   "fire-station": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "building",
     "ru": "Пожарное депо",
     "en": "Fire station",
     "panorama": "https://yandex.by/maps/-/CXsrEIyL",
@@ -1291,7 +1293,7 @@
   },
   "military-cemetary": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "places",
     "ru": "Военное кладбище",
     "en": "Military Cemetery",
     "panorama": "https://yandex.by/maps/-/CXsrM089",
@@ -1349,7 +1351,7 @@
   },
   "dom-kino": {
     "city": "minsk",
-    "type": "object",
+    "type": "building",
     "period": "soviet",
     "ru": "Дом кино",
     "en": "Cinema Club",
@@ -1362,7 +1364,7 @@
   "alexander-ii-monument": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "Памятник Александру II",
+    "ru": "памятник Александру II",
     "en": "Emperor Alexander II monument",
     "coords": {
       "lat": 53.903056,
@@ -1382,7 +1384,7 @@
   "tank-monument": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "Памятник танку Т-34",
+    "ru": "памятник танку Т-34",
     "en": "T-34 Tank Monument",
     "coords": {
       "lat": 53.901667,
@@ -1392,7 +1394,7 @@
   "lenin-monument": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "Памятник В.И. Ленину",
+    "ru": "памятник В. Ленину",
     "en": "Monument to V. I. Lenin",
     "coords": {
       "lat": 53.89598,
@@ -1402,7 +1404,7 @@
   "sculpture-runners": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "Скульптура 'Бегущие'",
+    "ru": "скульптура 'Бегущие'",
     "en": "'The Runners' sculpture",
     "coords": {
       "lat": 53.894179,
@@ -1537,7 +1539,7 @@
   },
   "science-academy": {
     "city": "minsk",
-    "type": "object",
+    "type": "building",
     "ru": "Академия наук",
     "en": "Academy of Sciences",
     "coords": {
@@ -1557,7 +1559,7 @@
   },
   "prison": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "building",
     "ru": "Тюремный замок",
     "en": "Prison Castle",
     "panorama": "https://yandex.by/maps/-/CXsrB2LB",
@@ -1599,7 +1601,7 @@
   },
   "bicycle-track": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "sport-object",
     "ru": "Велотрек",
     "en": "Cycledrom",
     "coords": {
@@ -1626,7 +1628,7 @@
   "cinema-moscow": {
     "city": "minsk",
     "type": "theaters",
-    "ru": "Кинотеатр Москва",
+    "ru": "кинотеатр Москва",
     "en": "Moskva Cinema",
     "coords": {
       "lat": 53.908222,
@@ -1636,7 +1638,7 @@
   "cinema-mir": {
     "city": "minsk",
     "type": "theaters",
-    "ru": "Кинотеатр Мир",
+    "ru": "кинотеатр Мир",
     "en": "Mir Cinema",
     "coords": {
       "lat": 53.908525,
@@ -1730,7 +1732,7 @@
   "monument-to-yanka-kupala-the-first-one": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "Памятник Янке Купале (первый)",
+    "ru": "памятник Я. Купале (первый)",
     "en": "Monument to Yanka Kupala (the first one)",
     "coords": {
       "lat": 53.90165,
@@ -1936,7 +1938,7 @@
   "monument-to-gritsevets": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "памятник Грицевцу",
+    "ru": "памятник С. Грицевцу",
     "en": "Monument to Gritsevets",
     "coords": {
       "lat": 53.900497,
@@ -1988,7 +1990,7 @@
   "monument-to-yakub-kolas": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "памятник Якубу Коласу",
+    "ru": "памятник Я. Коласу",
     "en": "Monument to Yakub Kolas",
     "coords": {
       "lat": 53.91568,
@@ -2023,7 +2025,7 @@
   },
   "zhuravynka-restaurant": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "building",
     "ru": "ресторан Журавинка",
     "en": "Zhuravynka Restaurant",
     "coords": {
@@ -2080,7 +2082,7 @@
   "monument-to-yanka-kupala": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "памятник Янке Купале",
+    "ru": "памятник Я. Купале",
     "en": "Monument to Yanka Kupala",
     "coords": {
       "lat": 53.90583,
@@ -2091,7 +2093,8 @@
     "city": "minsk",
     "type": "street",
     "ru": "Парковая магистраль",
-    "en": "Parkway"
+    "en": "Parkway",
+    "same": "pobediteley-av"
   },
   "yanka-kupala-park": {
     "city": "minsk",
@@ -2111,7 +2114,7 @@
   },
   "yakub-kolas-square": {
     "city": "minsk",
-    "type": "street",
+    "type": "square",
     "ru": "площадь Якуба Коласа",
     "en": "Yakub Kolas Square",
     "coords": {
@@ -2121,7 +2124,7 @@
   },
   "entrance-to-the-botanical-garden": {
     "city": "minsk",
-    "type": "object",
+    "type": "places",
     "ru": "вход в Ботанический сад",
     "en": "Entrance to the Botanical Garden",
     "coords": {
@@ -2366,7 +2369,7 @@
   },
   "descent-toward-the-realschule": {
     "city": "minsk",
-    "type": "object",
+    "type": "places",
     "ru": "спуск к Реальному училищу",
     "en": "descent toward the Realschule"
   },
@@ -2384,7 +2387,7 @@
   },
   "garden-bridge": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "bridges",
     "ru": "Садовый (Веселый) мост",
     "en": "Garden Bridge",
     "coords": {
@@ -2394,7 +2397,7 @@
   },
   "zakharyevsky-bridge": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "bridges",
     "ru": "Захарьевский мост",
     "en": "Zakharyevsky Bridge",
     "coords": {
@@ -2404,7 +2407,7 @@
   },
   "podgonny-bridge": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "bridges",
     "ru": "Подгорный мост",
     "en": "Podgorny Bridge",
     "coords": {
@@ -2414,7 +2417,7 @@
   },
   "entrance-to-alexander-garden": {
     "city": "minsk",
-    "type": "object",
+    "type": "places",
     "ru": "вход в Александровский сквер",
     "en": "Entrance to Alexander Garden"
   },
@@ -2537,7 +2540,7 @@
   },
   "house-of-cinema": {
     "city": "minsk",
-    "type": "object",
+    "type": "building",
     "ru": "Дом Кино (ул. Толбухина)",
     "en": "House of Cinema",
     "coords": {
@@ -2548,7 +2551,7 @@
   "monument-to-architects": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "Памятник зодчим",
+    "ru": "памятник зодчим",
     "en": "Monument to architects",
     "coords": {
       "lat": 53.8968,
@@ -2558,7 +2561,7 @@
   "the-governor-s-carriage-sculpture": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "Скульптура Повозка Губернатора",
+    "ru": "скульптура 'Повозка Губернатора'",
     "en": "\"The Governor’s Carriage\" sculpture",
     "coords": {
       "lat": 53.90368,
@@ -2574,8 +2577,8 @@
   "pamyatnik-adamu-mitskevichu": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "Monument to Adam Mickiewicz",
-    "en": "Памятник Адаму Мицкевичу",
+    "ru": "памятник А. Мицкевичу",
+    "en": "Monument to Adam Mickiewicz",
     "coords": {
       "lat": 53.90062,
       "lng": 27.5496
@@ -2619,7 +2622,11 @@
     "city": "minsk",
     "type": "avenue",
     "ru": "проспект Машерова",
-    "en": "Masherov Avenue"
+    "en": "Masherov Avenue",
+    "same": [
+      "parkway",
+      "pobediteley-av"
+    ]
   },
   "maz-palace-of-culture-and-technology": {
     "city": "minsk",
@@ -2648,13 +2655,13 @@
   "monument-to-maksim-bahdanovich": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "памятник Максиму Богдановичу",
+    "ru": "памятник М. Богдановичу",
     "en": "monument to Maksim Bahdanovich"
   },
   "monument-to-maxim-gorky": {
     "city": "minsk",
     "type": "monuments",
-    "ru": "памятник Максиму Горькому",
+    "ru": "памятник М. Горькому",
     "en": "monument to Maxim Gorky"
   },
   "planeta-hotel": {
@@ -2689,7 +2696,7 @@
   },
   "alexandrovsky-bridge": {
     "city": "minsk",
-    "type": "object",
+    "type": "bridges",
     "ru": "Александровский (Хлусов) мост",
     "en": "Alexandrovsky Bridge",
     "coords": {
