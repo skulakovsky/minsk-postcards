@@ -1548,7 +1548,7 @@
     "tags": ["tolbukhina"] },
 
   { "id": "1970_planeta_05", "file": "1970_planeta_05.jpg", "catalog": "1970_planeta_05", "city": "minsk", "year": 1970, "publisher": "planeta-moscow", "seriesId": "planeta-moscow-1970",
-    "title": {"ru": "Государственный ордена Ленина академический Большой театр оперы и балета БССР", "en": "State Academic Bolshoi Opera and Ballet Theatre of the Byelorussian SSR, awarded the Order of Lenin"},
+    "title": {"ru": "Большой театр оперы и балета БССР", "en": "Bolshoi Opera and Ballet Theatre of the Byelorussian SSR, awarded the Order of Lenin"},
     "tags": ["theater-ballet"] },
 
   { "id": "1970_planeta_06", "file": "1970_planeta_06.jpg", "catalog": "1970_planeta_06", "city": "minsk", "year": 1970, "publisher": "planeta-moscow", "seriesId": "planeta-moscow-1970",
@@ -2404,108 +2404,108 @@
     "tags": ["refrigerator-factory", "parkway"] },
 
   { "id": "1978-plakat-1.01", "file": "1978-plakat-1.01.jpg", "catalog": "1978-plakat-1.01", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 1,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Площадь Победы", "en": "Viktory Square"},
+    "tags": ["victory-square", "victory-monument"] },
 
   { "id": "1978-plakat-1.02", "file": "1978-plakat-1.02.jpg", "catalog": "1978-plakat-1.02", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 2,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Политехнический институт", "en": "Polytechnic Institute"},
+    "tags": ["politeh-institut"] },
 
   { "id": "1978-plakat-1.03", "file": "1978-plakat-1.03.jpg", "catalog": "1978-plakat-1.03", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 3,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Дворец культуры профсоюзов", "en": "Trade Union Palace of Culture"},
+    "tags": ["palace-profsoyuz"] },
 
   { "id": "1978-plakat-1.04", "file": "1978-plakat-1.04.jpg", "catalog": "1978-plakat-1.04", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 4,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Академия Наук БССР. Ботанический сад.", "en": "Academy of Sciences of the Byelorussian SSR. Botanical Garden."},
+    "tags": ["science-academy", "botanical-garden"] },
 
   { "id": "1978-plakat-1.05", "file": "1978-plakat-1.05.jpg", "catalog": "1978-plakat-1.05", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 5,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Национальный художественный музей", "en": "National Art Museum"},
+    "tags": ["museum-arts"] },
 
   { "id": "1978-plakat-1.06", "file": "1978-plakat-1.06.jpg", "catalog": "1978-plakat-1.06", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 6,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Памятник Янке Купале", "en": "Monument to Yanka Kupala"},
+    "tags": ["monument-to-yanka-kupala"] },
 
   { "id": "1978-plakat-1.07", "file": "1978-plakat-1.07.jpg", "catalog": "1978-plakat-1.07", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 7,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Дом правительства. Памятник В.И. Ленину", "en": "Government House. Monument to V.I. Lenin"},
+    "tags": ["government-house", "lenin-monument"] },
 
   { "id": "1978-plakat-1.08", "file": "1978-plakat-1.08.jpg", "catalog": "1978-plakat-1.08", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 8,
-    "title": {"ru": "Без названия", "en": "Untitled"},
+    "title": {"ru": "Во дворце водного спорта", "en": "At the Palace of Aquatic Sports"},
     "tags": [] },
 
   { "id": "1978-plakat-1.09", "file": "1978-plakat-1.09.jpg", "catalog": "1978-plakat-1.09", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 9,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Центральная площадь. Праздничное выступление спортсменов.", "en": "Central Square. A festive performance by athletes."},
+    "tags": ["central-square"] },
 
   { "id": "1978-plakat-1.10", "file": "1978-plakat-1.10.jpg", "catalog": "1978-plakat-1.10", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 10,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Площадь Якубу Колосу. Памятник Якубу Колосу.", "en": "Yakub Kolas Square. Monument to Yakub Kolas."},
+    "tags": ["yakub-kolas-square", "monument-to-yakub-kolas"] },
 
   { "id": "1978-plakat-1.11", "file": "1978-plakat-1.11.jpg", "catalog": "1978-plakat-1.11", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 11,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Празднование 30-летия победы в ВОВ. Почетный караул у обелиска Победы", "en": "Celebration of the 30th anniversary of the victory in the Great Patriotic War. Honor guard at the Victory Obelisk."},
+    "tags": ["lenin-st", "victory-monument"] },
 
   { "id": "1978-plakat-1.12", "file": "1978-plakat-1.12.jpg", "catalog": "1978-plakat-1.12", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 12,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Дом-музей I съезда РСДРП", "en": "House-Museum of the First Congress of the RSDLP"},
+    "tags": ["museum-rsdrp"] },
 
   { "id": "1978-plakat-1.13", "file": "1978-plakat-1.13.jpg", "catalog": "1978-plakat-1.13", "city": "minsk", "year": 1978, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1978-1", "number": 13,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Памятник Н. Гастелло. Памятник танку Т-34", "en": "Monument to N. Gastello. Monument to the T-34 tank"},
+    "tags": ["tank-monument"] },
 
   { "id": "1978-planeta-1.01", "file": "1978-planeta-1.01.jpg", "catalog": "1978-planeta-1.01", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 1,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Дом правительства", "en": "Government House"},
+    "tags": ["government-house"] },
 
   { "id": "1978-planeta-1.02", "file": "1978-planeta-1.02.jpg", "catalog": "1978-planeta-1.02", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 2,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Улица Карла Маркса", "en": "Karl Marx Street"},
+    "tags": ["karla-marksa-st", "tank-monument"] },
 
   { "id": "1978-planeta-1.03", "file": "1978-planeta-1.03.jpg", "catalog": "1978-planeta-1.03", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 3,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Площадь Победы", "en": "Viktory Square"},
+    "tags": ["victory-square", "victory-monument"] },
 
   { "id": "1978-planeta-1.04", "file": "1978-planeta-1.04.jpg", "catalog": "1978-planeta-1.04", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 4,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Дворец спорта", "en": "Sports Palace"},
+    "tags": ["palace-of-sports"] },
 
   { "id": "1978-planeta-1.05", "file": "1978-planeta-1.05.jpg", "catalog": "1978-planeta-1.05", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 5,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Художественный музей", "en": "Art Museum"},
+    "tags": ["museum-arts"] },
 
   { "id": "1978-planeta-1.06", "file": "1978-planeta-1.06.jpg", "catalog": "1978-planeta-1.06", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 6,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Большой театр оперы и балета", "en": "Bolshoi Opera and Ballet Theater. State Circus."},
+    "tags": ["theater-ballet", "river-svisloch"] },
 
   { "id": "1978-planeta-1.07", "file": "1978-planeta-1.07.jpg", "catalog": "1978-planeta-1.07", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 7,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Государственный цирк", "en": "State Circus"},
+    "tags": ["state-circus"] },
 
   { "id": "1978-planeta-1.08", "file": "1978-planeta-1.08.jpg", "catalog": "1978-planeta-1.08", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 8,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Площадь Якуба Коласа", "en": "Yakub Kolas Square"},
+    "tags": ["yakub-kolas-square"] },
 
   { "id": "1978-planeta-1.09", "file": "1978-planeta-1.09.jpg", "catalog": "1978-planeta-1.09", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 9,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Гостиница Юбилейная", "en": "Yubileynaya Hotel"},
+    "tags": ["hotel-jubilee"] },
 
   { "id": "1978-planeta-1.10", "file": "1978-planeta-1.10.jpg", "catalog": "1978-planeta-1.10", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 10,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Партизанский проспект", "en": "Partizansky Avenue"},
+    "tags": ["partizanski-avenue"] },
 
   { "id": "1978-planeta-1.11", "file": "1978-planeta-1.11.jpg", "catalog": "1978-planeta-1.11", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 1, "seriesId": "planeta-moscow-1978-1", "number": 11,
     "title": {"ru": "Памятник В.И. Ленину", "en": "Monument to V. I. Lenin"},
     "tags": ["lenin-monument"] },
 
   { "id": "1978-planeta-2.01", "file": "1978-planeta-2.01.jpg", "catalog": "1978-planeta-2.01", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 2, "seriesId": "planeta-moscow-1978-2", "number": 1,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Панорама Минска", "en": "City panorama"},
+    "tags": ["general-view", "lenin-square"] },
 
   { "id": "1978-planeta-2.02", "file": "1978-planeta-2.02.jpg", "catalog": "1978-planeta-2.02", "city": "minsk", "year": 1978, "publisher": "planeta-moscow", "series": 2, "seriesId": "planeta-moscow-1978-2", "number": 2,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Площадь Победы. Памятник В.И. Ленину. ул. Харьковская", "en": "Victory Square. Monument to V. I. Lenin. Kharkovskaya Street."},
+    "tags": ["victory-square", "victory-monument", "kharkovskaya-st", "lenin-monument"] },
 
   { "id": "1979-belarus-1.01", "file": "1979-belarus-1.01.jpg", "catalog": "1979-belarus-1.01", "city": "minsk", "year": 1979, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1979-1", "number": 1,
     "title": {"ru": "Дом Кино. Партизанский проспект", "en": "House of Cinema. Partizansky Avenue"},
@@ -3288,8 +3288,8 @@
     "tags": ["glav-pochtampt"] },
 
   { "id": "1978-belarus-1.01", "file": "1978-belarus-1.01.jpg", "catalog": "1978-belarus-1.01", "city": "minsk", "year": 1978, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1978-1", "number": 1,
-    "title": {"ru": "Без названия", "en": "Untitled"},
-    "tags": [] },
+    "title": {"ru": "Дом-музей I съезда РСДРП", "en": "House-Museum of the First Congress of the RSDLP"},
+    "tags": ["museum-rsdrp"] },
 
   { "id": "1978-belarus-1.02", "file": "1978-belarus-1.02.jpg", "catalog": "1978-belarus-1.02", "city": "minsk", "year": 1978, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1978-1", "number": 2,
     "title": {"ru": "Без названия", "en": "Untitled"},
@@ -3957,5 +3957,77 @@
 
   { "id": "1969-zviazda-1.02", "file": "1969-zviazda-1.02.jpg", "catalog": "1969-zviazda-1.02", "city": "minsk", "year": 1969, "publisher": "zviazda", "series": 1, "seriesId": "zviazda-1969-1", "number": 2,
     "title": {"ru": "Ленинский проспект", "en": "Lenin Avenue"},
-    "tags": ["lenin-av", "central-square"] }
+    "tags": ["lenin-av", "central-square"] },
+
+  { "id": "2007-belpost-1.01", "file": "2007-belpost-1.01.jpg", "catalog": "2007-belpost-1.01", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 1,
+    "title": {"ru": "Гостиница Европа", "en": "Hotel Europe"},
+    "tags": ["hotel-europa"] },
+
+  { "id": "2007-belpost-1.02", "file": "2007-belpost-1.02.jpg", "catalog": "2007-belpost-1.02", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 2,
+    "title": {"ru": "Улица Ленина", "en": "Lenin Street"},
+    "tags": ["lenin-st"] },
+
+  { "id": "2007-belpost-1.03", "file": "2007-belpost-1.03.jpg", "catalog": "2007-belpost-1.03", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 3,
+    "title": {"ru": "Памятник зодчим всех поколений. Гостиница Минск.", "en": "Monument to architects of all generations. Hotel Minsk."},
+    "tags": ["hotel-minsk", "monument-to-architects"] },
+
+  { "id": "2007-belpost-1.04", "file": "2007-belpost-1.04.jpg", "catalog": "2007-belpost-1.04", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 4,
+    "title": {"ru": "Вид на гостиницу Минск. Площадь Независимости", "en": "View of the Minsk Hotel. Independence Square"},
+    "tags": ["hotel-minsk", "nezalezhnasti-square"] },
+
+  { "id": "2007-belpost-1.05", "file": "2007-belpost-1.05.jpg", "catalog": "2007-belpost-1.05", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 5,
+    "title": {"ru": "Привокзальная площадь", "en": "Privokzalnaya Square"},
+    "tags": ["vokzal-square", "city-gateway"] },
+
+  { "id": "2007-belpost-1.06", "file": "2007-belpost-1.06.jpg", "catalog": "2007-belpost-1.06", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 6,
+    "title": {"ru": "Дом Кино", "en": "House of Cinema"},
+    "tags": ["house-of-cinema", "tolbukhina"] },
+
+  { "id": "2007-belpost-1.07", "file": "2007-belpost-1.07.jpg", "catalog": "2007-belpost-1.07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 7,
+    "title": {"ru": "Скульптура \"Повозка Губернатора\". Площадь Свободы.", "en": "\"The Governor’s Carriage\" sculpture. Freedom Square."},
+    "tags": ["freedom-square", "the-governor-s-carriage-sculpture"] },
+
+  { "id": "2007-belpost-1.08", "file": "2007-belpost-1.08.jpg", "catalog": "2007-belpost-1.08", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 8,
+    "title": {"ru": "Троицкое предместье", "en": "Trinity Suburb"},
+    "tags": ["troitskoe-suburb"] },
+
+  { "id": "2007-belpost-1.09", "file": "2007-belpost-1.09.jpg", "catalog": "2007-belpost-1.09", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 9,
+    "title": {"ru": "Ратуша. Площадь Свободы", "en": "Town Hall. Freedom Square"},
+    "tags": ["city-hall", "freedom-square"] },
+
+  { "id": "2007-belpost-1.10", "file": "2007-belpost-1.10.jpg", "catalog": "2007-belpost-1.10", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 10,
+    "title": {"ru": "Церковь Святой Марии Магдалины", "en": "Church of Saint Mary Magdalene"},
+    "tags": ["church-of-saint-mary-magdalene", "kiseleva-st"] },
+
+  { "id": "2007-belpost-1.11", "file": "2007-belpost-1.11.jpg", "catalog": "2007-belpost-1.11", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 11,
+    "title": {"ru": "Памятник Адаму Мицкевичу. Улица Городской Вал.", "en": "Monument to Adam Mickiewicz. Gorodskoy Val Street."},
+    "tags": ["pamyatnik-adamu-mitskevichu", "gorodskoy-val-st"] },
+
+  { "id": "2007-belpost-1.12", "file": "2007-belpost-1.12.jpg", "catalog": "2007-belpost-1.12", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 12,
+    "title": {"ru": "Костел Симеона и Елены", "en": "Church of Saints Simeon and Helena"},
+    "tags": ["krasny-kostel"] },
+
+  { "id": "2013-belpost-1.01", "file": "2013-belpost-1.01.jpg", "catalog": "2013-belpost-1.01", "city": "minsk", "year": 2013, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2013-1", "number": 1,
+    "title": {"ru": "Панорама города", "en": "City panorama"},
+    "tags": ["aleksandrov-passage-business-center", "filimonova-st", "nezalezhnasti-av"] },
+
+  { "id": "2014-belpost-1.02", "file": "2014-belpost-1.02.jpg", "catalog": "2014-belpost-1.02", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": 2,
+    "title": {"ru": "Национальная библиотека", "en": "National library"},
+    "tags": ["library-national"] },
+
+  { "id": "2014-belpost-1.03", "file": "2014-belpost-1.03.jpg", "catalog": "2014-belpost-1.03", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": 3,
+    "title": {"ru": "Минск-Арена", "en": "Minsk-Arena"},
+    "tags": ["minsk-arena"] },
+
+  { "id": "2014-belpost-1.04", "file": "2014-belpost-1.04.jpg", "catalog": "2014-belpost-1.04", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": 4,
+    "title": {"ru": "Панорама города", "en": "City panorama"},
+    "tags": ["library-national", "vokzal-square", "city-gateway", "theater-ballet", "victory-square", "victory-monument"] },
+
+  { "id": "2024-belpost-1.13", "file": "2024-belpost-1.13.jpg", "catalog": "2024-belpost-1.13", "city": "minsk", "year": 2024, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2024-1", "number": 13,
+    "title": {"ru": "Почтампт в Минске", "en": "Main Post Office in Minsk"},
+    "tags": ["glav-pochtampt"] },
+
+  { "id": "2025-belpost-1.10", "file": "2025-belpost-1.10.jpg", "catalog": "2025-belpost-1.10", "city": "minsk", "year": 2025, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2025-1", "number": 10,
+    "title": {"ru": "Стела Минск - город-Герой. Национальный музей истории ВОВ.", "en": "\"Minsk – Hero City\" stele. National Museum of the History of the Great Patriotic War."},
+    "tags": ["monument-minsk-hero", "museum-vov"] }
 ]

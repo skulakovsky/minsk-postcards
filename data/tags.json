@@ -2513,5 +2513,84 @@
       "lat": 53.90355,
       "lng": 27.55565
     }
+  },
+  "minsk-arena": {
+    "city": "minsk",
+    "type": "sport-object",
+    "ru": "Минск-Арена",
+    "en": "Minsk-Arena",
+    "panorama": "https://yandex.by/maps/-/CXT4nY74",
+    "coords": {
+      "lat": 53.93625,
+      "lng": 27.48204
+    }
+  },
+  "house-of-cinema": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "Дом Кино (ул. Толбухина)",
+    "en": "House of Cinema",
+    "coords": {
+      "lat": 53.93059,
+      "lng": 27.61073
+    }
+  },
+  "monument-to-architects": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Памятник зодчим",
+    "en": "Monument to architects",
+    "coords": {
+      "lat": 53.8968,
+      "lng": 27.54947
+    }
+  },
+  "the-governor-s-carriage-sculpture": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Скульптура Повозка Губернатора",
+    "en": "\"The Governor’s Carriage\" sculpture",
+    "coords": {
+      "lat": 53.90368,
+      "lng": 27.55652
+    }
+  },
+  "kiseleva-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Киселева",
+    "en": "Kiseleva St."
+  },
+  "pamyatnik-adamu-mitskevichu": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Monument to Adam Mickiewicz",
+    "en": "Памятник Адаму Мицкевичу",
+    "coords": {
+      "lat": 53.90062,
+      "lng": 27.5496
+    }
+  },
+  "gorodskoy-val-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Городской Вал",
+    "en": "Gorodskoy Val St."
+  },
+  "aleksandrov-passage-business-center": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "б.ц. Александров Пассаж",
+    "en": "Aleksandrov Passage Business Center",
+    "coords": {
+      "lat": 53.93098,
+      "lng": 27.64588
+    }
+  },
+  "filimonova-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Филимонова",
+    "en": "Filimonova St."
   }
 }
