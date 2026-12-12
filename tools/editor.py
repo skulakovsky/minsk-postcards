@@ -1,13 +1,13 @@
-"""Local editor for data/postcards.json and data/tags.json.
+"""Local editor for data/postcards.json, data/tags.json and data/tag-types.json.
 
-Fill in titles and tags of postcards and the places (tags) with a picture next to the form,
+Fill in titles and tags of postcards, the places (tags) and the place types with a picture next to the form,
 instead of editing a 150 KB JSON file by hand.
 
 Run:      python tools/editor.py            (then open http://localhost:8001/tools/editor.html)
 Options:  --port 8001
 
 What it does
-- serves the whole site folder (so the pictures work) and two save requests: one postcard, one place;
+- serves the whole site folder (so the pictures work) and save requests: one postcard, one place, place types;
 - before every write the old file is copied to tools/backups/ (last 30 copies of each file are kept);
 - the file is read again before every write, so manual edits made while the editor is open are not lost;
 - postcards.json keeps its hand-made layout (3 lines per card); tags.json is written with 2-space indent.
@@ -215,6 +215,74 @@ def save_tag(body):
         return {"id": tid, "tag": ordered}
 
 
+def format_types(types):
+    """The layout of tag-types.json: one type = 'title' and 'name' lines, each with ru and en on one line."""
+    def pair(p):
+        return "{ " + ", ".join(f"{dumps(k)}: {dumps(v)}" for k, v in p.items()) + " }"
+    out = [f'  {dumps(k)}: {{\n    "title": {pair(v["title"])},\n    "name": {pair(v["name"])}\n  }}' for k, v in types.items()]
+    return "{\n" + ",\n".join(out) + "\n}\n"
+
+
+def save_type(body):
+    """body: { id, create?, title: {ru, en}, name: {ru, en} }
+    title = heading of the group on the Places page (plural); name = label of one place on a postcard (singular)."""
+    tid = body.get("id")
+    if not isinstance(tid, str) or not tid:
+        raise ValueError("Type id is required")
+    if body.get("create") and not ID_RE.match(tid):
+        raise ValueError("Type id: only a-z (lower case), 0-9, dot, dash, underscore (got %r)" % (tid,))
+    with LOCK:
+        types = read_json("tag-types.json")
+        exists = tid in types
+        if body.get("create") and exists:
+            raise ValueError("A type with this id already exists: " + tid)
+        if not body.get("create") and not exists:
+            raise ValueError("No such type: " + tid)
+        entry = {}
+        for field, label in (("title", "Group title"), ("name", "Name")):
+            src = body.get(field) or {}
+            ru = clean_text(src.get("ru", ""), label + " ru")
+            en = clean_text(src.get("en", ""), label + " en")
+            if not ru and not en:
+                raise ValueError(label + " is required")
+            entry[field] = {"ru": ru or en, "en": en or ru}
+        types[tid] = entry
+        write_text("tag-types.json", format_types(types))
+        return {"id": tid, "type": entry, "order": list(types)}
+
+
+def move_type(body):
+    """body: { id, dir: -1 | 1 }  (the order of the file is the order of the groups on the Places page)"""
+    tid, step = body.get("id"), body.get("dir")
+    if step not in (-1, 1):
+        raise ValueError("dir: -1 or 1 expected")
+    with LOCK:
+        types = read_json("tag-types.json")
+        keys = list(types)
+        if tid not in keys:
+            raise ValueError("No such type: %s" % tid)
+        i, j = keys.index(tid), keys.index(tid) + step
+        if 0 <= j < len(keys):
+            keys[i], keys[j] = keys[j], keys[i]
+            write_text("tag-types.json", format_types({k: types[k] for k in keys}))
+        return {"order": keys}
+
+
+def delete_type(body):
+    """body: { id }  (refused while some place still uses the type)"""
+    tid = body.get("id")
+    with LOCK:
+        types = read_json("tag-types.json")
+        if tid not in types:
+            raise ValueError("No such type: %s" % tid)
+        used = [k for k, t in read_json("tags.json").items() if t.get("type") == tid]
+        if used:
+            raise ValueError("Type is used by %d place(s), e.g. %s. Move them to another type first." % (len(used), ", ".join(used[:3])))
+        del types[tid]
+        write_text("tag-types.json", format_types(types))
+        return {"order": list(types)}
+
+
 def build_pages():
     """Runs tools/make_pages.py (static pages and sitemap.xml)."""
     done = subprocess.run([sys.executable, str(ROOT / "tools" / "make_pages.py")], capture_output=True, text=True,
@@ -224,7 +292,8 @@ def build_pages():
     return {"log": done.stdout.strip()}
 
 
-ROUTES = {"/api/card": save_card, "/api/tag": save_tag, "/api/build": lambda body: build_pages()}
+ROUTES = {"/api/card": save_card, "/api/tag": save_tag, "/api/type": save_type, "/api/type-move": move_type,
+          "/api/type-delete": delete_type, "/api/build": lambda body: build_pages()}
 
 
 # ---- the server -------------------------------------------------------------
