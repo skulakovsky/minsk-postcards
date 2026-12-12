@@ -2676,5 +2676,85 @@
     "type": "building",
     "ru": "ресторан Заславль",
     "en": "Restaurant Zaslavl"
+  },
+  "alexandrovsky-bridge": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "Александровский (Хлусов) мост",
+    "en": "Alexandrovsky Bridge",
+    "coords": {
+      "lat": 53.906734,
+      "lng": 27.555749
+    }
+  },
+  "frumkin-s-tableware-and-lamp-factory": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Посудная и ламповая фабрика Фрумкина",
+    "en": "Frumkin’s Tableware and Lamp Factory",
+    "coords": {
+      "lat": 53.9033,
+      "lng": 27.5545
+    }
+  },
+  "mutual-credit-society-polish-bank": {
+    "city": "minsk",
+    "type": "banks",
+    "ru": "Общество взаимного кредита (Польский банк)",
+    "en": "Mutual Credit Society (Polish Bank)",
+    "coords": {
+      "lat": 53.8994,
+      "lng": 27.5554
+    }
+  },
+  "platform-at-the-vilna-railway-station": {
+    "city": "minsk",
+    "type": "stations",
+    "ru": "перон Виленского вокзала",
+    "en": "platform at the Vilna railway station"
+  },
+  "dvorzhets-printing-and-lithography-establishment": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "типо-литография Дворжеца",
+    "en": "Dvorzhets Printing and Lithography Establishment",
+    "coords": {
+      "lat": 53.9019,
+      "lng": 27.5579
+    }
+  },
+  "a-b-rudzikov-s-dental-office": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "зубоврачебный кабинет А. Б. Рудзикова",
+    "en": "A. B. Rudzikov’s dental office",
+    "coords": {
+      "lat": 53.9019,
+      "lng": 27.5579
+    }
+  },
+  "nobel-brothers-oil-production-partnership": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Товарищество нефтяного производства братьев Нобель",
+    "en": "Nobel Brothers Oil Production Partnership"
+  },
+  "gurvich-s-tableware-and-tobacco-trade": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Посудная табачная торговля Гурвича",
+    "en": "Gurvich’s Tableware and Tobacco Trade"
+  },
+  "h-s-rubinstein-s-literary-shop": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "литературный магазин Х.С. Рубинштейна",
+    "en": "H. S. Rubinstein’s literary shop"
+  },
+  "z-b-protas-s-music-store": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Музыкальный магазин З.Б. Протаса",
+    "en": "Z. B. Protas’s Music Store"
   }
 }
