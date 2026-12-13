@@ -58,7 +58,9 @@
           'уточнение подписей, годов издания и мест съёмки у открыток, уже представленных на сайте'
         ] },
         'Открытки, размещённые на сайте, находятся в собрании автора либо предоставлены другими филокартистами. Такие открытки отмечены символом * при просмотре.',
-        'Проект некоммерческий. Он рассчитан на всех, кому интересна история Минска и её отражение в открытках.'
+        'Проект некоммерческий. Он рассчитан на всех, кому интересна история Минска и её отражение в открытках.',
+        { h: 'Использование материалов' },
+        'Материалы сайта можно просматривать и использовать в личных целях, а цитировать их со ссылкой на postcard-museum.by. Для публикаций в СМИ и любого коммерческого использования нужно письменное согласие автора: напишите ему по адресу из раздела «Связаться с автором».'
       ],
       aboutThanksTitle: 'Благодарности и ссылки',
       aboutContactTitle: 'Связаться с автором',
@@ -66,6 +68,7 @@
       aboutContactAfter: '.',
       aboutStats: 'Сайт собирает обезличенную статистику посещений (Яндекс.Метрика) и использует для этого cookie. Это нужно, чтобы понимать, что в музее интересно посетителям.',
       seriesPageSub: 'Страница серии',
+      crumbsLabel: 'Навигационная цепочка',
       backSample: 'Пример оборотной стороны',
       backZoom: 'Нажмите, чтобы увеличить', backShrink: 'Нажмите, чтобы уменьшить',
       vLoan: '* Открытка из частной коллекции', vYear: 'Год', vCity: 'Город', vNumber: 'Номер',
@@ -175,7 +178,9 @@
           'clarifying captions, years of issue and shooting locations for postcards already shown on the site'
         ] },
         'The postcards shown on the site belong to the author\'s collection or have been kindly provided by other postcard collectors. Postcards of the second kind are marked with the * symbol when viewed.',
-        'The project is non-commercial. It is meant for everyone who is interested in the history of Minsk and how it is reflected in postcards.'
+        'The project is non-commercial. It is meant for everyone who is interested in the history of Minsk and how it is reflected in postcards.',
+        { h: 'Use of materials' },
+        'You may view the materials of the site and use them for personal purposes, and quote them with a link to postcard-museum.by. Publication in the media and any commercial use require the written consent of the author: write to the address in the "Contact the author" section.'
       ],
       aboutThanksTitle: 'Acknowledgements and links',
       aboutContactTitle: 'Contact the author',
@@ -183,6 +188,7 @@
       aboutContactAfter: '.',
       aboutStats: 'The site collects anonymous visit statistics (Yandex Metrika) and uses cookies for this. It helps to understand what visitors find interesting in the museum.',
       seriesPageSub: 'Series page',
+      crumbsLabel: 'Breadcrumbs',
       backSample: 'Sample of the back side',
       backZoom: 'Click to enlarge', backShrink: 'Click to reduce',
       vLoan: '* Postcard from a private collection', vYear: 'Year', vCity: 'City', vNumber: 'Number',
@@ -1838,7 +1844,8 @@
     if (per) list = list.filter(function (c) { return inPeriod(c, per); });
 
     var kind = tagTypes[tag.type] ? loc(tagTypes[tag.type].name) : t('eOther');
-    app.appendChild(el('div', { class: 'eyebrow', text: tag.city ? kind + ' · ' + cityLabel(tag.city) : kind }));
+    app.appendChild(crumbs([[t('navPlaces'), placesHash(params && params.period)],
+      [tag.city ? kind + ' · ' + cityLabel(tag.city) : kind, null]]));
     app.appendChild(el('h1', { text: loc(tag) }));
     if (tag.description) app.appendChild(el('p', { text: loc(tag.description) }));
     var same = sameOf(id);
@@ -1917,6 +1924,17 @@
     renderBlocks(blocks);
   }
 
+  // Breadcrumbs above the title, the same look as on the static pages: items are [text, hash or null].
+  function crumbs(items) {
+    var box = el('div', { class: 'eyebrow', role: 'navigation', 'aria-label': t('crumbsLabel') });
+    items.forEach(function (it, i) {
+      if (i) box.appendChild(document.createTextNode(' / '));
+      if (it[1]) box.appendChild(el('a', { href: it[1], text: it[0] }));
+      else box.appendChild(document.createTextNode(it[0]));
+    });
+    return box;
+  }
+
   function renderSeries(id) {
     var list = sortCards(cards.filter(function (c) { return sid(c) === id; }));
     if (!list.length) {
@@ -1929,7 +1947,9 @@
       t('metaSeries', pubName(first.publisher), numbered ? t('series') + ' ' + first.series : yearRange(list)));
     var info = series[id] || {};
 
-    app.appendChild(el('div', { class: 'eyebrow', text: t('seriesPageSub') }));
+    app.appendChild(crumbs([[t('navPublishers'), '#/publishers'],
+      first.publisher ? [pubName(first.publisher), buildHash({ pub: first.publisher })] : [t('noPublisher'), null],
+      [numbered ? t('series') + ' ' + first.series : t('seriesPageSub'), null]]));
     app.appendChild(el('h1', { text: pubName(first.publisher) }));
     app.appendChild(el('p', { class: 'count', text: (numbered ? t('series') + ' ' + first.series + ' · ' : '') + yearRange(list) + ' · ' + t('found', list.length) }));
 

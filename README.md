@@ -66,7 +66,7 @@ images/backs/          series back-side samples (generated, not in git)
 images/og.jpg          link preview image
 tools/import_scans.py  adds new scans to the data and rebuilds images and pages in one step
 tools/make_images.py   builds images/ from scans/
-tools/make_pages.py    builds pages/ and sitemap.xml
+tools/make_pages.py    builds pages/, 404.html and sitemap.xml
 tools/check_data.py    data validation before upload
 tools/editor.py        local data editor (writes postcards.json, tags.json, series.json, thanks.json)
 ```
@@ -238,6 +238,8 @@ Also open the site and the browser console (F12). The console shows a warning wi
 ## Publishing
 
 **SEO.** `index.html` has the page description, the canonical address `https://www.postcard-museum.by/`, link preview tags (Open Graph, `images/og.jpg` 1200x630) and JSON-LD markup. `robots.txt` and `sitemap.xml` are in the root. Search engines do not index `#` addresses, so series, publishers, places and every postcard have regular HTML pages in `pages/`. They are built by `python tools/make_pages.py` (it also updates `sitemap.xml`): run it after every change to the data, texts or tagline. The "Copy link" button in the viewer gives the address of such a page (`pages/card/<id>.html`), and messengers show the picture and the title for it. The page title and description change on navigation (`setPageMeta` in `app.js`).
+
+**404 page.** `404.html` in the root is built by `make_pages.py` (not indexed, not in the sitemap). The hosting (nginx) must be told to show it for missing addresses; if the hosting panel has an "error pages" setting, point 404 to `/404.html`.
 
 **Cache.** After editing CSS or JS, bump `?v=` in `index.html` and keep `CSS_VERSION` in `tools/make_pages.py` equal to it.
 

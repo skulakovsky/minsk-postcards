@@ -23,7 +23,7 @@ import shutil
 import sys
 from collections import Counter
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -32,7 +32,7 @@ DATA = ROOT / "data"
 OUT = ROOT / "pages"
 DEFAULT_BASE = "https://www.postcard-museum.by/"
 
-CSS_VERSION = 125  # keep equal to the ?v= of css/style.css in index.html
+CSS_VERSION = 126  # keep equal to the ?v= of css/style.css in index.html
 METRIKA_HEAD = "  <!-- Yandex.Metrika counter (not on localhost, so that the owner's own checks do not count) -->\n  <script>\n    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {\n      (function(m,e,t,r,i,k,a){\n        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};\n        m[i].l=1*new Date();\n        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}\n        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)\n      })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114887566', 'ym');\n      ym(114887566, 'init', {ssr: true, clickmap: true, trackLinks: true, accurateTrackBounce: true, trackHash: true, webvisor: false, referrer: document.referrer, url: location.href});\n    }\n  </script>\n"
 METRIKA_BODY = '  <noscript><div><img src="https://mc.yandex.ru/watch/114887566" style="position:absolute; left:-9999px;" alt=""></div></noscript>\n'
 SITE_TITLE = "Музей открыток Минска"
@@ -671,6 +671,26 @@ def write_sitemap(site):
     (ROOT / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
+def build_404(site):
+    """404.html in the site root: the page a visitor sees for a broken address. It is not in sitemap.xml and not indexed.
+    A <base> tag makes its links work from any address depth (the server shows it for /any/missing/path)."""
+    body = "\n".join([
+        "    <h1>Страница не найдена</h1>",
+        '    <p class="count">Такого адреса нет: возможно, ссылка устарела или в ней опечатка.</p>',
+        '    <ul class="plain">',
+        '      <li><a href="#/">На главную</a></li>',
+        '      <li><a href="#/gallery">Галерея</a></li>',
+        '      <li><a href="pages/places.html">Места на открытках</a></li>',
+        '      <li><a href="pages/publishers.html">Издатели и серии</a></li>',
+        "    </ul>"])
+    text = page(site, "404.html", "Страница не найдена", "Страница не найдена.", body)
+    text = text.replace('<meta name="robots" content="index, follow">', '<meta name="robots" content="noindex">')
+    text = re.sub(r'  <link rel="canonical"[^\n]*\n', "", text)
+    base_path = urlparse(site.base).path or "/"
+    text = text.replace("<head>\n", f'<head>\n  <base href="{esc(base_path)}">\n', 1)
+    (ROOT / "404.html").write_text(text, encoding="utf-8", newline="\n")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--base", default=DEFAULT_BASE, help="site address, default " + DEFAULT_BASE)
@@ -688,6 +708,7 @@ def main():
     build_publishers(site)
     build_publisher_pages(site, used)
     build_cards(site)
+    build_404(site)
     write_sitemap(site)
 
     unused = [t for t in site.tags if t not in site.by_tag]
