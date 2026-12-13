@@ -5,7 +5,10 @@ Run:      python tools/import_scans.py              (import, then rebuild images
 
 What it does
 1. Finds scans in scans/ that are not in data/postcards.json yet. The name must be
-   YYYY-token-series.number, e.g. 2007-belpost-1.05.jpg (a back-side sample is 2007-belpost-1.00-back.jpg).
+   YYYY-token-series.number, e.g. 2007-belpost-1.05.jpg (a back-side sample is 2007-belpost-1.00-back.jpg),
+   or, for Russian Empire postcards, the catalog name PUBLISHER-SERIES.NUMBER, e.g. 1-14.5.jpg
+   (back: 1-14.00-back.jpg). The publisher and the year come from the earlier postcards of that catalog
+   publisher number / series, else from the folder name ("1910. Элиас Каплан").
 2. Appends one record per scan to the END of data/postcards.json as text (title "Без названия", no tags).
    Old records are not touched. Appends missing series (with the back-side sample) to data/series.json.
 3. Runs make_images.py, make_pages.py and check_data.py, prints a short report.
@@ -37,6 +40,9 @@ DATA = ROOT / "data"
 SCANS = ROOT / "scans"
 NAME_RE = re.compile(r"^(\d{4})-([a-z0-9][a-z0-9-]*?)-(\d+)\.(\d+[a-z]?)$")
 BACK_RE = re.compile(r"^(\d{4})-([a-z0-9][a-z0-9-]*?)-(\d+)\.00-back$")
+# Russian Empire postcards use catalog names: PUBLISHER.SERIES.NUMBER as "1-14.5" (back: "1-14.00-back")
+CAT_RE = re.compile(r"^(\d+)-(\d+)\.(\d+[a-z]?)$")
+CAT_BACK_RE = re.compile(r"^(\d+)-(\d+)\.00-back$")
 
 
 def read(name):
@@ -78,6 +84,14 @@ def main():
         m = NAME_RE.match(c.get("catalog", ""))
         if m:
             token_pubs[m.group(2)].add(c["publisher"])
+    # catalog publisher number -> publishers, and catalog series -> year
+    cat_pubs = collections.defaultdict(set)
+    cat_years = collections.defaultdict(collections.Counter)
+    for c in cards:
+        m = CAT_RE.match(c.get("catalog", ""))
+        if m:
+            cat_pubs[m.group(1)].add(c["publisher"])
+            cat_years[(m.group(1), m.group(2))][c.get("year")] += 1
     for item in args.pub:
         token, _, pid = item.partition("=")
         if pid not in pubs:
@@ -96,17 +110,19 @@ def main():
     by_ru = {(p.get("ru") or "").strip().lower(): pid for pid, p in pubs.items()}
 
     # scans
-    stems, backs = {}, {}
+    stems, backs, loaned = {}, {}, set()
     for src in sorted(SCANS.rglob("*")):
         if src.is_file() and src.suffix.lower() in SOURCE_EXT:
             name = slug(src.stem)
             (backs if "00-back" in name.lower() else stems).setdefault(name, src)
+            if src.stem.endswith("+"):  # "…05+.jpg": a postcard on loan from another collector
+                loaned.add(name)
 
     listed = {Path(c["file"]).stem for c in cards if c.get("file")}
     ids = {c.get("id") for c in cards}
     new = sorted(s for s in stems if s not in listed)
-    bad_names = [s for s in new if not NAME_RE.match(s)]
-    new = [s for s in new if NAME_RE.match(s)]
+    bad_names = [s for s in new if not NAME_RE.match(s) and not CAT_RE.match(s)]
+    new = [s for s in new if NAME_RE.match(s) or CAT_RE.match(s)]
 
     problems = []
 
@@ -131,17 +147,47 @@ def main():
         token_pubs[token] = set()
         return None
 
+    def folder_year(src):
+        m = re.match(r"^(\d{4})\.", src.parent.name)
+        return int(m.group(1)) if m else None
+
+    def cat_pick(num, src):
+        cand = cat_pubs.get(num, set())
+        if len(cand) == 1:
+            return next(iter(cand))
+        hit = by_ru.get(folder_text(src))
+        if hit and (not cand or hit in cand):
+            return hit
+        problems.append(f"catalog publisher number '{num}' (folder '{src.parent.name}') is unknown or ambiguous: "
+                        f"pass --pub {num}=ID")
+        return None
+
     records = []
     for s in new:
-        year, token, ser, num = NAME_RE.match(s).groups()
-        pid = pick(token, stems[s])
         if s in ids:
             problems.append(f"id '{s}' already exists in postcards.json")
             continue
+        cm = CAT_RE.match(s)
+        if cm:
+            num_pub, ser, num = cm.groups()
+            pid = token_pubs[num_pub] and next(iter(token_pubs[num_pub])) or cat_pick(num_pub, stems[s])
+            years = cat_years.get((num_pub, ser))
+            year = years.most_common(1)[0][0] if years else folder_year(stems[s])
+            if not pid:
+                continue
+            if not year:
+                problems.append(f"year of '{s}' is unknown: put the scan into a folder like '1910. Name'")
+                continue
+            records.append({"stem": s, "year": year, "pub": pid, "series": int(ser),
+                            "sid": f"{pid}-{ser}", "token": num_pub, "loan": s in loaned,
+                            "number": int(num) if num.isdigit() else num})
+            continue
+        year, token, ser, num = NAME_RE.match(s).groups()
+        pid = pick(token, stems[s])
         if not pid:
             continue
         records.append({"stem": s, "year": int(year), "pub": pid, "series": int(ser),
-                        "sid": f"{pid}-{year}-{ser}", "token": token,
+                        "sid": f"{pid}-{year}-{ser}", "token": token, "loan": s in loaned,
                         "number": int(num) if num.isdigit() else num})
 
     # back-side samples for series that have none
@@ -151,17 +197,27 @@ def main():
     for b, src in sorted(backs.items()):
         if b in linked_backs:
             continue
+        cm = CAT_BACK_RE.match(b)
         m = BACK_RE.match(b)
-        if not m:
+        if cm:
+            num_pub, ser = cm.groups()
+            cand = cat_pubs.get(num_pub) or set()
+            if len(cand) != 1:
+                cand = {by_ru.get(folder_text(src))} - {None}
+            if len(cand) != 1:
+                continue
+            sid = f"{next(iter(cand))}-{ser}"
+        elif m:
+            year, token, ser = m.groups()
+            cand = token_pubs.get(token) or set()
+            if len(cand) != 1:
+                cand = {by_ru.get(folder_text(src))} - {None}
+            if len(cand) != 1:
+                continue  # publisher unknown: it is already reported through the postcards
+            sid = f"{next(iter(cand))}-{year}-{ser}"
+        else:
             bad_names.append(b)
             continue
-        year, token, ser = m.groups()
-        cand = token_pubs.get(token) or set()
-        if len(cand) != 1:
-            cand = {by_ru.get(folder_text(src))} - {None}
-        if len(cand) != 1:
-            continue  # publisher unknown: it is already reported through the postcards
-        sid = f"{next(iter(cand))}-{year}-{ser}"
         if sid in all_sids and sid not in series:
             new_series[sid] = b + ".jpg"
     loose_backs = [sid for sid in {r["sid"] for r in records} if sid not in series and sid not in new_series]
@@ -212,7 +268,8 @@ def main():
             parts.append(
                 f'  {{ "id": {js(r["stem"])}, "file": {js(r["stem"] + ".jpg")}, "catalog": {js(r["stem"])}, '
                 f'"city": {js(args.city)}, "year": {r["year"]}, "publisher": {js(r["pub"])}, "series": {r["series"]}, '
-                f'"seriesId": {js(r["sid"])}, "number": {js(r["number"])},{n}'
+                f'"seriesId": {js(r["sid"])}, "number": {js(r["number"])},'
+                + (' "loan": true,' if r["loan"] else "") + f'{n}'
                 f'    "title": {{"ru": "Без названия", "en": "Untitled"}},{n}'
                 f'    "tags": [] }}')
         chunk = "," + n + n + ("," + n + n).join(parts)

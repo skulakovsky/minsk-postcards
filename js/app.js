@@ -57,9 +57,11 @@
           'приобретение открыток Минска, которых в собрании пока нет: автор готов выкупить их для пополнения онлайн-музея',
           'уточнение подписей, годов издания и мест съёмки у открыток, уже представленных на сайте'
         ] },
+        'Открытки, размещённые на сайте, находятся в собрании автора либо предоставлены другими филокартистами. Такие открытки отмечены символом * при просмотре.',
         'Проект некоммерческий. Он рассчитан на всех, кому интересна история Минска и её отражение в открытках.'
       ],
       aboutThanksTitle: 'Благодарности',
+      aboutThanksList: ['Олег Лобяк, филокартист (Минск, Беларусь) — за помощь в пополнении музея открытками из личной коллекции.'],
       aboutThanks: 'Здесь может быть Ваше имя или ссылка на Ваш ресурс.',
       aboutContactTitle: 'Связаться с автором',
       aboutContactBefore: 'По любым вопросам, идеям, правкам и дополнениям пишите на адрес ',
@@ -68,7 +70,7 @@
       seriesPageSub: 'Страница серии',
       backSample: 'Пример оборотной стороны',
       backZoom: 'Нажмите, чтобы увеличить', backShrink: 'Нажмите, чтобы уменьшить',
-      vYear: 'Год', vCity: 'Город', vNumber: 'Номер',
+      vLoan: '* Открытка из частной коллекции', vYear: 'Год', vCity: 'Город', vNumber: 'Номер',
       copyLink: 'Скопировать ссылку', linkCopied: 'Ссылка скопирована', shareLink: 'Поделиться',
       noBack: 'Пример оборотной стороны пока не добавлен.',
       moreInfo: 'Дополнительная информация о серии появится позже.',
@@ -174,9 +176,11 @@
           'acquiring postcards of Minsk that are not yet in the collection: the author is ready to buy them to enrich the online museum',
           'clarifying captions, years of issue and shooting locations for postcards already shown on the site'
         ] },
+        'The postcards shown on the site belong to the author\'s collection or have been kindly provided by other postcard collectors. Postcards of the second kind are marked with the * symbol when viewed.',
         'The project is non-commercial. It is meant for everyone who is interested in the history of Minsk and how it is reflected in postcards.'
       ],
       aboutThanksTitle: 'Acknowledgements',
+      aboutThanksList: ['Oleg Lobyak, postcard collector (Minsk, Belarus) — for helping to enrich the museum with postcards from his personal collection.'],
       aboutThanks: 'Your name or a link to your website could be here.',
       aboutContactTitle: 'Contact the author',
       aboutContactBefore: 'For any questions, ideas, corrections and additions, write to ',
@@ -185,7 +189,7 @@
       seriesPageSub: 'Series page',
       backSample: 'Sample of the back side',
       backZoom: 'Click to enlarge', backShrink: 'Click to reduce',
-      vYear: 'Year', vCity: 'City', vNumber: 'Number',
+      vLoan: '* Postcard from a private collection', vYear: 'Year', vCity: 'City', vNumber: 'Number',
       copyLink: 'Copy link', linkCopied: 'Link copied', shareLink: 'Share',
       noBack: 'No back-side sample has been added yet.',
       moreInfo: 'More information about the series will appear later.',
@@ -810,7 +814,7 @@
       more.setAttribute('aria-expanded', viewer.details ? 'true' : 'false');
       fitViewerImage();
     });
-    var briefText = [yearLabel(c), c.publisher ? pubName(c.publisher) : '', catalogLabel(c)].filter(Boolean).join(' \u00b7 ');
+    var briefText = [yearLabel(c) + (c.loan ? ' *' : ''), c.publisher ? pubName(c.publisher) : '', catalogLabel(c)].filter(Boolean).join(' \u00b7 ');
     viewer.caption.appendChild(el('div', { class: 'v-brief' }, el('span', { class: 'v-yr', text: briefText }),
       el('span', { class: 'v-brief-btns' }, favButton(c, 'v-fav-brief', false), more)));
 
@@ -820,11 +824,12 @@
       facts.appendChild(el('dd', null, typeof value === 'string' ? document.createTextNode(value) : value));
     };
     if (multiCity() && c.city) fact(t('vCity'), el('a', { href: buildHash({ city: c.city }), text: cityLabel(c.city) }));
-    fact(t('vYear'), yearLabel(c));
+    fact(t('vYear'), yearLabel(c) + (c.loan ? ' *' : ''));
     if (c.publisher) fact(t('publisher'), el('a', { href: buildHash({ city: c.city, pub: c.publisher }), text: pubName(c.publisher) }));
     if (c.series != null) fact(t('series'), String(c.series) + (c.number != null ? ', ' + t('no') + c.number : ''));
     else if (c.number != null) fact(t('vNumber'), String(c.number));
     viewer.caption.appendChild(facts);
+    if (c.loan) viewer.caption.appendChild(el('p', { class: 'v-loan', text: t('vLoan') })); // quiet mark, only here: no filter, no owner name
 
     var ul = el('ul', { class: 'v-tags' });
     (c.tags || []).forEach(function (id) {
@@ -1996,6 +2001,9 @@
       }
     });
     app.appendChild(el('h2', { class: 'about-h', text: t('aboutThanksTitle') }));
+    var thanks = el('ul', { class: 'about about-list' });
+    t('aboutThanksList').forEach(function (x) { thanks.appendChild(el('li', { text: x })); });
+    app.appendChild(thanks);
     app.appendChild(el('p', { class: 'about about-thanks', text: t('aboutThanks') }));
     app.appendChild(el('h2', { class: 'about-h', text: t('aboutContactTitle') }));
     app.appendChild(el('p', { class: 'about' }, document.createTextNode(t('aboutContactBefore')),

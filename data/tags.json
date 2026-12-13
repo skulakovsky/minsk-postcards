@@ -247,7 +247,6 @@
   "sovetskaya-st": {
     "city": "minsk",
     "type": "street",
-    "period": "soviet",
     "ru": "ул. Советская",
     "en": "Sovetskaya St."
   },
@@ -673,7 +672,6 @@
   "lenin-square": {
     "city": "minsk",
     "type": "square",
-    "period": "soviet",
     "ru": "площадь Ленина",
     "en": "Lenin Square",
     "same": "nezalezhnasti-square",
@@ -863,7 +861,8 @@
     "coords": {
       "lat": 53.898406,
       "lng": 27.551132
-    }
+    },
+    "same": "kultura-cinema"
   },
   "cold-synagogue": {
     "city": "minsk",
@@ -2782,6 +2781,51 @@
     "coords": {
       "lat": 53.89662,
       "lng": 27.55399
+    }
+  },
+  "kultura-cinema": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "кинотеатр Культура",
+    "en": "Kultura Cinema",
+    "coords": {
+      "lat": 53.898406,
+      "lng": 27.551132
+    },
+    "same": "choral-synagogue"
+  },
+  "volodarsky-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Володарского",
+    "en": "Volodarsky St."
+  },
+  "m-n-klots-s-dry-goods-business": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Мануфактурная торговля М. Н. Клоца",
+    "en": "M. N. Klots’s Dry Goods Business"
+  },
+  "a-yelkin-s-footwear-business": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Торговля обуви А. Слепяна",
+    "en": "A. Slepyan’s Footwear Trade"
+  },
+  "levin-s-tobacco-shop": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Табачная лавка Левина",
+    "en": "Levin’s Tobacco Shop"
+  },
+  "mnipi": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "МНИПИ",
+    "en": "MNIPI",
+    "coords": {
+      "lat": 53.9378,
+      "lng": 27.6015
     }
   }
 }

@@ -81,6 +81,8 @@ python tools/import_scans.py --dry-run     # show what would be added
 python tools/import_scans.py               # import, then run make_images, make_pages and check_data
 ```
 
+A scan with `+` at the end of the name (`2007-belpost-1.05+.jpg`) is a postcard borrowed from another collector: the `+` is dropped from the file name and `id`, and the record gets `"loan": true`. The site then shows `*` next to the year and the note "* Postcard from a private collection" in the postcard view (nowhere else, on purpose). If you add such a postcard by hand, add `"loan": true` yourself.
+
 The script appends records for new scans to the end of `data/postcards.json` (title "Без названия", no tags), adds new series with their back-side sample to `data/series.json`, and does not touch existing records. The publisher is taken from the scan name token (the same token as before) or from the folder name. For a publisher it does not know it prints the exact option to pass: `--pub TOKEN=existing-id` or `--new-pub "TOKEN=id|Русское название|English name"`. Backups of changed data files go to `tools/backups/`. The manual steps below describe the same process and are needed only for unusual names.
 
 ### 1. Scans

@@ -2737,7 +2737,7 @@
 
   { "id": "1987-belarus-1.08", "file": "1987-belarus-1.08.jpg", "catalog": "1987-belarus-1.08", "city": "minsk", "year": 1987, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1987-1", "number": 8,
     "title": {"ru": "Слепянская водная система", "en": "Slepyanka Water System"},
-    "tags": [] },
+    "tags": ["microdistrict-vostok"] },
 
   { "id": "1987-belarus-1.09", "file": "1987-belarus-1.09.jpg", "catalog": "1987-belarus-1.09", "city": "minsk", "year": 1987, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1987-1", "number": 9,
     "title": {"ru": "Троицкое предместье", "en": "Trinity Suburb"},
@@ -2849,11 +2849,11 @@
 
   { "id": "1990-plakat-1.08", "file": "1990-plakat-1.08.jpg", "catalog": "1990-plakat-1.08", "city": "minsk", "year": 1990, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1990-1", "number": 8,
     "title": {"ru": "Административное здание", "en": "Administrative building"},
-    "tags": [] },
+    "tags": ["yakub-kolas-st", "mnipi"] },
 
   { "id": "1990-plakat-1.09", "file": "1990-plakat-1.09.jpg", "catalog": "1990-plakat-1.09", "city": "minsk", "year": 1990, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1990-1", "number": 9,
     "title": {"ru": "В новом микрорайоне", "en": "In the new residential area"},
-    "tags": [] },
+    "tags": ["karbysheva-st", "zeleny-lug-microdistrict"] },
 
   { "id": "1990-plakat-1.10", "file": "1990-plakat-1.10.jpg", "catalog": "1990-plakat-1.10", "city": "minsk", "year": 1990, "publisher": "plakat-moscow", "series": 1, "seriesId": "plakat-moscow-1990-1", "number": 10,
     "title": {"ru": "Дворец спорта", "en": "Sports Palace"},
@@ -2881,7 +2881,7 @@
 
   { "id": "1990-plakat-2.01", "file": "1990-plakat-2.01.jpg", "catalog": "1990-plakat-2.01", "city": "minsk", "year": 1990, "publisher": "plakat-moscow", "series": 2, "seriesId": "plakat-moscow-1990-2", "number": 1,
     "title": {"ru": "Корчма", "en": "Tavern"},
-    "tags": [] },
+    "tags": ["troitskoe-suburb"] },
 
   { "id": "1990-plakat-2.02", "file": "1990-plakat-2.02.jpg", "catalog": "1990-plakat-2.02", "city": "minsk", "year": 1990, "publisher": "plakat-moscow", "series": 2, "seriesId": "plakat-moscow-1990-2", "number": 2,
     "title": {"ru": "Дом-музей I съезда РСДРП", "en": "House-Museum of the First Congress of the RSDLP"},
@@ -2909,7 +2909,7 @@
 
   { "id": "1994-belarus-1.02", "file": "1994-belarus-1.02.jpg", "catalog": "1994-belarus-1.02", "city": "minsk", "year": 1994, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1994-1", "number": 2,
     "title": {"ru": "Архитектура в стиле модерн", "en": "Art Nouveau architecture"},
-    "tags": [] },
+    "tags": ["kirova-st"] },
 
   { "id": "1994-belarus-1.03", "file": "1994-belarus-1.03.jpg", "catalog": "1994-belarus-1.03", "city": "minsk", "year": 1994, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1994-1", "number": 3,
     "title": {"ru": "Римско-католический собор Святых Симеона и Елены", "en": "Roman Catholic Cathedral of Saints Simeon and Helena"},
@@ -2921,7 +2921,7 @@
 
   { "id": "1994-belarus-1.05", "file": "1994-belarus-1.05.jpg", "catalog": "1994-belarus-1.05", "city": "minsk", "year": 1994, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1994-1", "number": 5,
     "title": {"ru": "Ночная улица зимой", "en": "A street at night in winter"},
-    "tags": [] },
+    "tags": ["komsomolskaya-st"] },
 
   { "id": "1994-belarus-1.06", "file": "1994-belarus-1.06.jpg", "catalog": "1994-belarus-1.06", "city": "minsk", "year": 1994, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1994-1", "number": 6,
     "title": {"ru": "Панорама старого города: Троицкое предместье и Верхний город", "en": "Panorama of the Old Town: Trinity Suburb and the Upper Town"},
@@ -3229,7 +3229,7 @@
 
   { "id": "2024-belpost-1.07", "file": "2024-belpost-1.07.jpg", "catalog": "2024-belpost-1.07", "city": "minsk", "year": 2024, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2024-1", "number": 7,
     "title": {"ru": "Театр имени Я.Купалы", "en": "Yanka Kupala Theatre"},
-    "tags": ["theater-kupaly", "city-theater"] },
+    "tags": ["theater-kupaly"] },
 
   { "id": "2024-belpost-1.08", "file": "2024-belpost-1.08.jpg", "catalog": "2024-belpost-1.08", "city": "minsk", "year": 2024, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2024-1", "number": 8,
     "title": {"ru": "Вид на ж-д вокзал. Ворота города", "en": "View of the railway station. Gateway to the city"},
@@ -3361,7 +3361,7 @@
 
   { "id": "1978-belarus-1.19", "file": "1978-belarus-1.19.jpg", "catalog": "1978-belarus-1.19", "city": "minsk", "year": 1978, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1978-1", "number": 19,
     "title": {"ru": "Новый микрорайон", "en": "New residential neighborhood"},
-    "tags": [] },
+    "tags": ["serebryanka-district"] },
 
   { "id": "1978-belarus-1.20", "file": "1978-belarus-1.20.jpg", "catalog": "1978-belarus-1.20", "city": "minsk", "year": 1978, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1978-1", "number": 20,
     "title": {"ru": "Театр музыкальной комедии БССР", "en": "Theater of Musical Comedy of the BSSR"},
@@ -3597,7 +3597,7 @@
 
   { "id": "1980-turist-1.02", "file": "1980-turist-1.02.jpg", "catalog": "1980-turist-1.02", "city": "minsk", "year": 1980, "publisher": "turist-moscow", "series": 1, "seriesId": "turist-moscow-1980-1", "number": 2,
     "title": {"ru": "Минск промышленный", "en": "Industrial Minsk"},
-    "tags": [] },
+    "tags": ["vdnkh"] },
 
   { "id": "1980-turist-1.03", "file": "1980-turist-1.03.jpg", "catalog": "1980-turist-1.03", "city": "minsk", "year": 1980, "publisher": "turist-moscow", "series": 1, "seriesId": "turist-moscow-1980-1", "number": 3,
     "title": {"ru": "Гостиница Турист", "en": "Tourist Hotel"},
@@ -4029,5 +4029,49 @@
 
   { "id": "2025-belpost-1.10", "file": "2025-belpost-1.10.jpg", "catalog": "2025-belpost-1.10", "city": "minsk", "year": 2025, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2025-1", "number": 10,
     "title": {"ru": "Стела Минск - город-Герой. Национальный музей истории ВОВ.", "en": "\"Minsk – Hero City\" stele. National Museum of the History of the Great Patriotic War."},
-    "tags": ["monument-minsk-hero", "museum-vov"] }
+    "tags": ["monument-minsk-hero", "museum-vov"] },
+
+  { "id": "1933-communa-1.01", "file": "1933-communa-1.01.jpg", "catalog": "1933-communa-1.01", "city": "minsk", "year": 1933, "publisher": "communa", "series": 1, "seriesId": "communa-1933-1", "number": 1,
+    "title": {"ru": "Кино Культура", "en": "Kultura Cinema"},
+    "tags": ["kultura-cinema", "volodarsky-st"] },
+
+  { "id": "1-4.8", "file": "1-4.8.jpg", "catalog": "1-4.8", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 4, "seriesId": "kaplan-4", "number": 8,
+    "title": {"ru": "Памятник Императору Александру II", "en": "Monument to Emperor Alexander II"},
+    "tags": ["alexander-ii-monument"] },
+
+  { "id": "1-4.19", "file": "1-4.19.jpg", "catalog": "1-4.19", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 4, "seriesId": "kaplan-4", "number": 19,
+    "title": {"ru": "Улица Захарьевская", "en": "Zakharyevskaya Street"},
+    "tags": ["zakharievskaya", "agriculture-comm", "konka"] },
+
+  { "id": "1-4.20", "file": "1-4.20.jpg", "catalog": "1-4.20", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 4, "seriesId": "kaplan-4", "number": 20,
+    "title": {"ru": "Кафедральный Костел", "en": "Cathedral"},
+    "tags": ["mariinsky-church"] },
+
+  { "id": "1-14.1", "file": "1-14.1.jpg", "catalog": "1-14.1", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 14, "seriesId": "kaplan-14", "number": 1,
+    "title": {"ru": "Вид на Минск", "en": "View of Minsk"},
+    "tags": ["general-view", "river-svisloch", "upper-town", "alexandrovsky-bridge"] },
+
+  { "id": "1-14.5", "file": "1-14.5.jpg", "catalog": "1-14.5", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 14, "seriesId": "kaplan-14", "number": 5,
+    "title": {"ru": "Сквер", "en": "Public garden"},
+    "tags": ["alexander-skwer", "alexander-fountain"] },
+
+  { "id": "1-14.9", "file": "1-14.9.jpg", "catalog": "1-14.9", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 14, "seriesId": "kaplan-14", "number": 9,
+    "title": {"ru": "Реальное училище", "en": "Realschule"},
+    "tags": ["realnoe-uchilische", "zakharievskaya", "descent-toward-the-realschule"] },
+
+  { "id": "7-6.5", "file": "7-6.5.jpg", "catalog": "7-6.5", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 6, "seriesId": "fialko-6", "number": 5,
+    "title": {"ru": "Литературно-Артистическое Общество", "en": "Literary and Artistic Society"},
+    "tags": ["literary-and-artistic-society", "podgornaya-st"] },
+
+  { "id": "7-7.5", "file": "7-7.5.jpg", "catalog": "7-7.5", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 7, "seriesId": "fialko-7", "number": 5, "loan": true,
+    "title": {"ru": "Литературно-Артистическое Общество", "en": "Literary and Artistic Society"},
+    "tags": ["literary-and-artistic-society", "podgornaya-st"] },
+
+  { "id": "1-15.1", "file": "1-15.1.jpg", "catalog": "1-15.1", "city": "minsk", "year": 1918, "publisher": "kaplan", "series": 15, "seriesId": "kaplan-15", "number": 1,
+    "title": {"ru": "Кафедральный Костел", "en": "Cathedral"},
+    "tags": ["mariinsky-church"] },
+
+  { "id": "22-5.8", "file": "22-5.8.jpg", "catalog": "22-5.8", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 5, "seriesId": "photo-postcards-5", "number": 8,
+    "title": {"ru": "Козьмо-Демьяновский переулок", "en": "Kozmo-Demyanovsky Lane"},
+    "tags": ["kozma-demyanovsky-per", "m-n-klots-s-dry-goods-business", "a-yelkin-s-footwear-business"] }
 ]

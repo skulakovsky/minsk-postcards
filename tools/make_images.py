@@ -27,8 +27,17 @@ CYR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэю
                ["a","b","v","g","d","e","e","zh","z","i","y","k","l","m","n","o","p","r","s","t","u","f","kh","ts","ch","sh","shch","","y","","e","yu","ya"]))
 
 
+STAR = "+"  # a scan named "...05+.jpg" is on loan from another collector: the mark is cut off the public names
+
+
+def is_star(stem):
+    return stem.endswith(STAR)
+
+
 def slug(name):
-    """ASCII output name: Cyrillic is transliterated, so files survive any hosting."""
+    """ASCII output name: Cyrillic is transliterated, so files survive any hosting. A trailing "+" (loan mark) is dropped."""
+    if is_star(name):
+        name = name[:-len(STAR)]
     return "".join(CYR.get(ch, ch) for ch in name.lower()) if any(c in CYR for c in name.lower()) else name
 
 

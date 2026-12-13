@@ -41,7 +41,9 @@ def err(text):
 
 
 def slug(name):
-    """The same rule as in make_images.py: Cyrillic file names become Latin."""
+    """The same rule as in make_images.py: Cyrillic file names become Latin, a trailing "+" (loan mark) is dropped."""
+    if name.endswith("+"):
+        name = name[:-1]
     low = name.lower()
     return "".join(CYR.get(ch, ch) for ch in low) if any(c in CYR for c in low) else name
 
@@ -123,6 +125,8 @@ def main():
             err(f"postcard {cid}: title must be {{\"ru\": ..., \"en\": ...}}")
         if "geo" in c:
             err(f"postcard {cid}: 'geo' was renamed to 'panorama'")
+        if "loan" in c and c["loan"] is not True:
+            err(f"postcard {cid}: 'loan' must be true (or the field removed)")
         if c.get("panorama") is not None and not (isinstance(c["panorama"], str) and geo_ok(c["panorama"])):
             err(f"postcard {cid}: wrong panorama (a link starting with http)")
         for t in c.get("tags", []):
@@ -238,12 +242,17 @@ def main():
 
     # scans <-> data
     stems, backs = {}, {}
+    plus = set()  # scans named "...+.jpg": on loan from another collector
     scans = ROOT / "scans"
     if scans.is_dir():
         for src in sorted(scans.rglob("*")):
             if src.is_file() and src.suffix.lower() in SOURCE_EXT:
                 name = slug(src.stem)
                 (backs if "00-back" in name.lower() else stems).setdefault(name, src)
+                if src.stem.endswith("+"):
+                    plus.add(name)
+    loan_cards = {Path(c["file"]).stem for c in cards if c.get("loan") and c.get("file")}
+    loan_mismatch = sorted((plus & {Path(c["file"]).stem for c in cards if c.get("file")}) ^ loan_cards) if scans.is_dir() else []
     listed = {Path(c["file"]).stem for c in cards if c.get("file")}
     linked_backs = {Path(v["back"]).stem for v in series.values() if v.get("back")}
     new_scans = sorted(set(stems) - listed)
@@ -287,6 +296,10 @@ def main():
     print(f"  postcards without a scan in scans/:   {len(no_scan)}" + (f"   {', '.join(no_scan[:8])}{' ...' if len(no_scan) > 8 else ''}" if no_scan else ""))
     print(f"  back-side scans not in series.json:   {len(loose_backs)}" + (f"   {', '.join(loose_backs)}" if loose_backs else ""))
     print(f"  pictures in images/full without a card: {len(orphans)}" + (f"   {', '.join(orphans[:8])}" if orphans else ""))
+    print(f"  postcards on loan (loan: true):       {len(loan_cards)}")
+    if loan_mismatch:
+        print(f"  loan mark differs from the scan name ('+'): {', '.join(loan_mismatch[:8])}"
+              "   (edit \"loan\" in postcards.json by hand)")
 
     if not args.quiet:
         rows = []
