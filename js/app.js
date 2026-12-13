@@ -1396,27 +1396,19 @@
     app.appendChild(tiles);
 
     // "Recently added": postcards are appended to postcards.json as they are scanned, so the last ones in the file are the newest.
-    // Row 1: the 6 series with the newest cards; row 2: the 6 newest cards themselves.
-    var lastAt = {};
-    cards.forEach(function (c, i) { var k = sid(c); if (k) lastAt[k] = i; });
-    var recent = Object.keys(lastAt).sort(function (a, b) { return lastAt[b] - lastAt[a]; }).slice(0, 6);
-    var newest = cards.slice(-6).reverse();
-    if (recent.length) {
+    // The 12 newest cards (two rows of 6), at most 3 from one series so that one big import does not fill the whole block.
+    var newest = [], perSeries = {};
+    for (var i = cards.length - 1; i >= 0 && newest.length < 12; i--) {
+      var key = sid(cards[i]) || cards[i].id;
+      if ((perSeries[key] || 0) >= 3) continue;
+      perSeries[key] = (perSeries[key] || 0) + 1;
+      newest.push(cards[i]);
+    }
+    if (newest.length) {
       app.appendChild(el('h2', { text: t('recentTitle') }));
       var row = el('div', { class: 'recent' });
-      recent.forEach(function (k) {
-        var list = bySid[k];
-        var name = pubName(list[0].publisher);
-        var meta = (list[0].series != null ? seriesLabel(list) + ' · ' : '') + yearRange(list) + ' · ' + t('recentSeries', list.length);
-        // The strip is compact and its captions are cut to one line with an ellipsis: the full text is in the tooltip.
-        row.appendChild(el('a', { class: 'recent-item', href: '#/series/' + encodeURIComponent(k), title: name + ' · ' + meta },
-          el('span', { class: 'tile-img' }, coverImg(list[0])),
-          el('span', { class: 'tile-body' }, el('span', { class: 'tile-title', text: name }),
-            el('span', { class: 'tile-text', text: meta }))));
-      });
-      app.appendChild(row);
-      // Row 2: the newest cards themselves; a click opens the viewer paging through these 6.
-      var row2 = el('div', { class: 'recent recent-cards' });
+      // The strip is compact and its captions are cut to one line with an ellipsis: the full text is in the tooltip.
+      // A click opens the viewer paging through these cards.
       newest.forEach(function (c, i) {
         var title = isUntitled(c) ? pubName(c.publisher) : loc(c.title);
         var meta = [yearLabel(c), catalogLabel(c)].filter(Boolean).join(' · ');
@@ -1429,9 +1421,9 @@
           e.preventDefault();
           openViewer(newest, i);
         });
-        row2.appendChild(item);
+        row.appendChild(item);
       });
-      app.appendChild(row2);
+      app.appendChild(row);
     }
   }
 

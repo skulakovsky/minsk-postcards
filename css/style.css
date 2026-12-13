@@ -450,14 +450,14 @@ h2 .n { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; f
   .cp-figure { padding: 8px; }
 }
 
-/* home: "recently added" is a compact strip (two rows of 6: the newest series, then the newest cards) so that it does not look like the big navigation tiles above it.
+/* home: "recently added" is a compact strip (12 newest cards, two rows of 6) so that it does not look like the big navigation tiles above it.
    Tablet: 3 per row. Phone: 2 per row. */
 .recent { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
 .recent-item .tile-body { padding: 6px 8px 8px; }
 .recent-item .tile-title, .recent-item .tile-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .recent-item .tile-title { font-size: 13px; }
 .recent-item .tile-text { font-size: 11px; margin-top: 2px; }
-.recent-cards { margin-top: 10px; }
+
 @media (max-width: 900px) { .recent { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 600px) {
   .recent { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 8px; }

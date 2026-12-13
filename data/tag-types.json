@@ -15,14 +15,6 @@
     "title": { "ru": "Районы", "en": "Districts" },
     "name": { "ru": "Районы", "en": "Districts" }
   },
-  "stores": {
-    "title": { "ru": "Магазины", "en": "Shops" },
-    "name": { "ru": "Магазины", "en": "Shops" }
-  },
-  "building": {
-    "title": { "ru": "Здания", "en": "Buildings" },
-    "name": { "ru": "Здания", "en": "Building" }
-  },
   "stations": {
     "title": { "ru": "Вокзалы", "en": "Stations" },
     "name": { "ru": "Вокзалы", "en": "Stations" }
@@ -35,48 +27,56 @@
     "title": { "ru": "Театры и кинотеатры", "en": "Theaters and Cinemas" },
     "name": { "ru": "Театры и кинотеатры", "en": "Theaters and Cinemas" }
   },
-  "urban-env": {
-    "title": { "ru": "Городская среда", "en": "Urban environment" },
-    "name": { "ru": "Городска среда", "en": "Urban environment" }
+  "religious-object": {
+    "title": { "ru": "Религиозные объекты", "en": "Religious sites" },
+    "name": { "ru": "Религиозный объект", "en": "Religious site" }
+  },
+  "building": {
+    "title": { "ru": "Здания", "en": "Buildings" },
+    "name": { "ru": "Здания", "en": "Building" }
   },
   "banks": {
     "title": { "ru": "Банки", "en": "Banks" },
     "name": { "ru": "Банки", "en": "Banks" }
   },
-  "museums": {
-    "title": { "ru": "Музеи", "en": "Museums" },
-    "name": { "ru": "Музеи", "en": "Museums" }
-  },
-  "monuments": {
-    "title": { "ru": "Памятники и скульптуры", "en": "Monuments" },
-    "name": { "ru": "Памятники и скульптуры", "en": "Monuments" }
-  },
   "education": {
     "title": { "ru": "Учебные заведения", "en": "Educational institutions" },
     "name": { "ru": "Учебные заведения", "en": "Educational institutions" }
   },
-  "religious-object": {
-    "title": { "ru": "Религиозные объекты", "en": "Religious sites" },
-    "name": { "ru": "Религиозный объект", "en": "Religious site" }
+  "museums": {
+    "title": { "ru": "Музеи", "en": "Museums" },
+    "name": { "ru": "Музеи", "en": "Museums" }
   },
   "sport-object": {
     "title": { "ru": "Спортивные объекты", "en": "Sports facilities" },
     "name": { "ru": "Спортивные объекты", "en": "Sports facilities" }
   },
-  "object": {
-    "title": { "ru": "Объекты", "en": "Objects" },
-    "name": { "ru": "Объект", "en": "Object" }
+  "monuments": {
+    "title": { "ru": "Памятники и скульптуры", "en": "Monuments" },
+    "name": { "ru": "Памятники и скульптуры", "en": "Monuments" }
+  },
+  "urban-env": {
+    "title": { "ru": "Городская среда", "en": "Urban environment" },
+    "name": { "ru": "Городска среда", "en": "Urban environment" }
+  },
+  "stores": {
+    "title": { "ru": "Магазины", "en": "Shops" },
+    "name": { "ru": "Магазины", "en": "Shops" }
   },
   "bridges": {
     "title": { "ru": "Мосты", "en": "Bridges" },
     "name": { "ru": "Мосты", "en": "Bridges" }
   },
-  "generic": {
-    "title": { "ru": "Панорамы", "en": "General views" },
-    "name": { "ru": "Панорамы", "en": "General view" }
+  "object": {
+    "title": { "ru": "Объекты", "en": "Objects" },
+    "name": { "ru": "Объект", "en": "Object" }
   },
   "places": {
     "title": { "ru": "Места", "en": "Places" },
     "name": { "ru": "Места", "en": "Places" }
+  },
+  "generic": {
+    "title": { "ru": "Панорамы", "en": "General views" },
+    "name": { "ru": "Панорамы", "en": "General view" }
   }
 }
