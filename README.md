@@ -36,7 +36,7 @@ The site UI and the data are bilingual (Russian and English). The code, the tool
 - **Postcard attributes:** the original scan name (`catalog`) and the location. Icons on the card: a picture icon links to a panorama (`panorama`, external link), a pin icon opens our "Map" page at this place (needs `coords`). Panoramas do not work on phones, so only the pin is kept there.
 - **Places page (`#/places`):** all tags with postcard counts, grouped by type, split by city when there is more than one city, and split into period sections (`data/periods.json`) with tabs. A "Find a place" field searches all periods while you type. The period lives in the URL (`#/places?period=soviet`, `#/places?period=all`).
 - **Map page (`#/map`):** places with coordinates (`coords`) on an OpenStreetMap map with a period filter. A click on a pin shows the name, the postcard count and thumbnails. The map needs internet for tiles; the Leaflet library itself is in `js/vendor/leaflet/` and loads only on this page. Upload this folder to the hosting.
-- **About (`#/about`):** project description, plans, a non-commercial statement, acknowledgements and contacts. Texts are in `STRINGS` in `js/app.js` (keys `aboutP`, `aboutThanks`, `aboutContact...`), in Russian and English. To add an acknowledgement, change `aboutThanks` in both language branches.
+- **About (`#/about`):** project description, plans, a non-commercial statement, acknowledgements and contacts. Texts are in `STRINGS` in `js/app.js` (keys `aboutP`, `aboutContact...`), in Russian and English. The "Acknowledgements and links" section lives in `data/thanks.json` (`items`: list points, `note`: the line under the list, each as `{ru, en}`). Edit it on the "Acknowledgements and links" tab of the editor. A link in a text is written as `[site name](https://address)`; only http(s) links are supported.
 - **Footer:** site name and tagline on the left, links on the right, a contact address and a "© year" line. The address is in `index.html`, the footer texts are in `STRINGS`.
 - **Loading:** a small spinner on every thumbnail, large image and back-side sample until the picture loads. The gallery and tag pages render in batches of about 60 postcards and load the next batch on scroll (with a "Show more" button as a fallback). Images are lazy-loaded.
 - **Two languages:** RU and EN. The choice is remembered in the browser.
@@ -53,6 +53,7 @@ js/vendor/leaflet/     map library (local copy)
 data/postcards.json    postcard list
 data/cities.json       cities
 data/series.json       series data: back-side sample and description
+data/thanks.json       acknowledgements and links for the About page
 data/tags.json         tags (streets, buildings, objects); each has a city
 data/tag-types.json    tag types: group titles on the Places page
 data/periods.json      periods for the Places page: titles and year ranges
@@ -67,7 +68,7 @@ tools/import_scans.py  adds new scans to the data and rebuilds images and pages 
 tools/make_images.py   builds images/ from scans/
 tools/make_pages.py    builds pages/ and sitemap.xml
 tools/check_data.py    data validation before upload
-tools/editor.py        local data editor (writes postcards.json and tags.json)
+tools/editor.py        local data editor (writes postcards.json, tags.json, series.json, thanks.json)
 ```
 
 ## Adding postcards
@@ -159,7 +160,7 @@ In `data/series.json` the key is the `seriesId`:
 }
 ```
 
-`back` is the picture name in `images/backs/`, `info` is optional text. Without `info` the description column shows "More information about the series will appear later". Paragraphs in `info` are separated by an empty line (`\n\n`). `make_images.py` reminds you of back-side samples that are missing from `series.json`.
+`back` is the picture name in `images/backs/`, `info` is optional text. Without `info` the description column shows "More information about the series will appear later". Paragraphs in `info` are separated by an empty line (`\n\n`). `make_images.py` reminds you of back-side samples that are missing from `series.json`. Both fields can be edited on the "Series" tab of the editor (it also lists series without a description).
 
 ### 3. New tag
 
@@ -257,6 +258,6 @@ Also open the site and the browser console (F12). The console shows a warning wi
 - All files (code, comments, documentation) are kept in English. Only site content (UI strings and data titles) is bilingual.
 - Do not rewrite the history of `main` and do not force push.
 - Never put passwords or keys into files or commits; use GitHub Secrets.
-- `tools/editor.py` writes to `postcards.json` and `tags.json`: close it while editing these files by hand.
+- `tools/editor.py` writes to `postcards.json`, `tags.json`, `series.json` and `thanks.json`: close it while editing these files by hand.
 
 ## Known gaps

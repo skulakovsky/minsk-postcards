@@ -60,9 +60,7 @@
         'Открытки, размещённые на сайте, находятся в собрании автора либо предоставлены другими филокартистами. Такие открытки отмечены символом * при просмотре.',
         'Проект некоммерческий. Он рассчитан на всех, кому интересна история Минска и её отражение в открытках.'
       ],
-      aboutThanksTitle: 'Благодарности',
-      aboutThanksList: ['Олег Лобяк, филокартист (Минск, Беларусь) — за помощь в пополнении музея открытками из личной коллекции.'],
-      aboutThanks: 'Здесь может быть Ваше имя или ссылка на Ваш ресурс.',
+      aboutThanksTitle: 'Благодарности и ссылки',
       aboutContactTitle: 'Связаться с автором',
       aboutContactBefore: 'По любым вопросам, идеям, правкам и дополнениям пишите на адрес ',
       aboutContactAfter: '.',
@@ -179,9 +177,7 @@
         'The postcards shown on the site belong to the author\'s collection or have been kindly provided by other postcard collectors. Postcards of the second kind are marked with the * symbol when viewed.',
         'The project is non-commercial. It is meant for everyone who is interested in the history of Minsk and how it is reflected in postcards.'
       ],
-      aboutThanksTitle: 'Acknowledgements',
-      aboutThanksList: ['Oleg Lobyak, postcard collector (Minsk, Belarus) — for helping to enrich the museum with postcards from his personal collection.'],
-      aboutThanks: 'Your name or a link to your website could be here.',
+      aboutThanksTitle: 'Acknowledgements and links',
       aboutContactTitle: 'Contact the author',
       aboutContactBefore: 'For any questions, ideas, corrections and additions, write to ',
       aboutContactAfter: '.',
@@ -253,6 +249,7 @@
   var series = {};
   var tagTypes = {};
   var periods = {};
+  var thanks = { items: [], note: {} };  // data/thanks.json: the "Acknowledgements and links" part of About
   var lazy = null;
   var orderedAll = null;
   var bySid = {};
@@ -1980,6 +1977,19 @@
 
   }
 
+  // Text with links written as [text](https://address): builds the element and turns only http(s) links into <a>.
+  function linkify(tag, text, cls) {
+    var node = el(tag, cls ? { class: cls } : null);
+    var re = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, last = 0, m;
+    while ((m = re.exec(text))) {
+      if (m.index > last) node.appendChild(document.createTextNode(text.slice(last, m.index)));
+      node.appendChild(el('a', { href: m[2], target: '_blank', rel: 'noopener', text: m[1] }));
+      last = re.lastIndex;
+    }
+    if (last < text.length) node.appendChild(document.createTextNode(text.slice(last)));
+    return node;
+  }
+
   function renderAbout() {
     setPageMeta(t('aboutTitle'), t('metaAbout'));
     app.appendChild(el('h1', { text: t('aboutTitle') }));
@@ -1993,10 +2003,13 @@
       }
     });
     app.appendChild(el('h2', { class: 'about-h', text: t('aboutThanksTitle') }));
-    var thanks = el('ul', { class: 'about about-list' });
-    t('aboutThanksList').forEach(function (x) { thanks.appendChild(el('li', { text: x })); });
-    app.appendChild(thanks);
-    app.appendChild(el('p', { class: 'about about-thanks', text: t('aboutThanks') }));
+    var thanksItems = (thanks.items || []).filter(function (x) { return loc(x); });
+    if (thanksItems.length) {
+      var thanksList = el('ul', { class: 'about about-list' });
+      thanksItems.forEach(function (x) { thanksList.appendChild(linkify('li', loc(x))); });
+      app.appendChild(thanksList);
+    }
+    if (loc(thanks.note)) app.appendChild(linkify('p', loc(thanks.note), 'about about-thanks'));
     app.appendChild(el('h2', { class: 'about-h', text: t('aboutContactTitle') }));
     app.appendChild(el('p', { class: 'about' }, document.createTextNode(t('aboutContactBefore')),
       el('a', { href: 'mailto:' + CONTACT_EMAIL, text: CONTACT_EMAIL }), document.createTextNode(t('aboutContactAfter'))));
@@ -2505,7 +2518,8 @@
       getJSON('data/cities.json'),
       getJSON('data/series.json').catch(function () { return {}; }),
       getJSON('data/tag-types.json').catch(function () { return {}; }),
-      getJSON('data/periods.json').catch(function () { return {}; })
+      getJSON('data/periods.json').catch(function () { return {}; }),
+      getJSON('data/thanks.json').catch(function () { return { items: [], note: {} }; })
     ]).then(function (res) {
       cards = res[0];
       tags = res[1];
@@ -2514,6 +2528,7 @@
       series = res[4];
       tagTypes = res[5];
       periods = res[6];
+      thanks = res[7];
       buildIndexes();
       validate();
       buildFooter();

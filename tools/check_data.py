@@ -182,6 +182,15 @@ def main():
         if not loc_ok(p.get("title")):
             err(f"periods.json: '{pid}': no title")
 
+    thanks = load("thanks.json", required=False)
+    if thanks:
+        rows = list(thanks.get("items") or []) + [thanks.get("note") or {}]
+        for i, row in enumerate(rows, 1):
+            for lang in ("ru", "en"):
+                for label, url in re.findall(r"\[([^\]]*)\]\(([^)]*)\)", (row or {}).get(lang, "")):
+                    if not label.strip() or not re.match(r"^https?://\S+$", url):
+                        err(f"thanks.json: item {i} {lang}: bad link [{label}]({url})")
+
     # places tied to a period (tag "period") that sit on a postcard of another period: they are hidden from
     # "Places" of that period, so it is most likely a wrong tag on the postcard
     wrong_period = []
