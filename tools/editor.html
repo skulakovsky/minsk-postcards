@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Редактор данных</title>
+  <title>Редактор открыток и мест</title>
   <style>
     :root { --paper: #f4efe6; --card: #fffdf8; --ink: #2b2420; --muted: #7d7167; --accent: #7a2e1f; --line: #ddd3c3; --ok: #2f6b3a; --bad: #a3271b; }
     * { box-sizing: border-box; }
@@ -61,26 +61,17 @@
     .pid { font: 12px/1.3 Consolas, monospace; background: #f3ece0; padding: 2px 6px; cursor: copy; user-select: all; word-break: break-all; display: inline-block; }
     .pid.copied { background: var(--ok); color: #fff; }
     textarea { width: 100%; padding: 6px 8px; border: 1px solid var(--line); background: #fff; resize: vertical; line-height: 1.45; }
-    .backpic { background: #fff; border: 1px solid var(--line); text-align: center; padding: 6px; margin-top: 6px; }
-    .backpic img { max-width: 100%; max-height: 260px; }
-    .strip { display: flex; gap: 4px; flex-wrap: wrap; margin: 6px 0; }
-    .strip img { width: 56px; height: 56px; object-fit: contain; background: #fff; border: 1px solid var(--line); }
-    .thanks-item { border: 1px solid var(--line); background: var(--card); padding: 8px 10px; margin: 8px 0; display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; align-items: start; }
-    .thanks-item .ctl { display: flex; flex-direction: column; gap: 4px; }
-    .narrow { max-width: 900px; }
     .empty { color: var(--muted); padding: 40px 0; text-align: center; }
     :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Редактор данных</h1>
+    <h1>Открытки и места</h1>
     <span class="tabs">
       <button type="button" id="tab-cards" aria-pressed="true">Открытки</button>
       <button type="button" id="tab-places" aria-pressed="false">Места</button>
       <button type="button" id="tab-types" aria-pressed="false">Типы</button>
-      <button type="button" id="tab-series" aria-pressed="false">Серии</button>
-      <button type="button" id="tab-thanks" aria-pressed="false">Благодарности и ссылки</button>
     </span>
     <span class="progress" id="progress"></span>
     <button type="button" class="sec" id="build" title="Пересобрать pages/ и sitemap.xml (tools/make_pages.py)">Обновить страницы для поиска</button>
@@ -113,10 +104,7 @@
   }
   function loc(o) { return o ? (typeof o === 'string' ? o : o.ru || o.en || '') : ''; }
 
-  var cards = [], tags = {}, pubs = {}, types = {}, cities = {}, periods = {}, seriesData = {}, thanks = { items: [], note: {} };
-  var sf = { q: '', show: 'noinfo' };  // series list filters
-  var sCur = null, sDraft = null;      // the series being edited and its draft { ru, en, back }
-  var backFiles = null;
+  var cards = [], tags = {}, pubs = {}, types = {}, cities = {}, periods = {};
   var tab = 'cards';
   var f = { q: '', show: 'todo', pub: '' };
   var cur = null;      // the card being edited
@@ -149,11 +137,9 @@
   function setTab(t) {
     if (dirty && !confirm('Есть несохранённые правки. Перейти без сохранения?')) return;
     dirty = false; tab = t;
-    ['cards', 'places', 'types', 'series', 'thanks'].forEach(function (k) { $('tab-' + k).setAttribute('aria-pressed', t === k); });
-    $('side').style.display = (t === 'cards' || t === 'series') ? '' : 'none';
+    ['cards', 'places', 'types'].forEach(function (k) { $('tab-' + k).setAttribute('aria-pressed', t === k); });
+    $('side').style.display = t === 'cards' ? '' : 'none';
     if (t === 'cards') { drawFilters(); drawList(); drawCard(); }
-    else if (t === 'series') { drawSeriesFilters(); drawSeriesList(); drawSeries(); }
-    else if (t === 'thanks') drawThanks();
     else if (t === 'types') drawTypes(); else drawPlaces();
   }
 
@@ -464,187 +450,23 @@
     draw();
   }
 
-  // ---- series -----------------------------------------------------------
-  var seriesList = [];
-  function buildSeriesList() {
-    var by = {};
-    cards.forEach(function (c) {
-      var k = c.seriesId || (c.series != null ? (c.publisher || '') + '-' + c.series : '');
-      if (k) (by[k] = by[k] || []).push(c);
-    });
-    seriesList = Object.keys(by).map(function (k) {
-      var l = by[k], first = l[0];
-      var ys = l.map(function (c) { return c.year != null ? [c.year, c.year] : [c.yearFrom, c.yearTo]; });
-      var a = Math.min.apply(null, ys.map(function (x) { return x[0]; })), b = Math.max.apply(null, ys.map(function (x) { return x[1]; }));
-      return { id: k, cards: l, pub: pubName(first.publisher), num: first.series, from: a, years: a === b ? String(a) : a + '–' + b };
-    }).sort(function (x, y) { return x.pub.localeCompare(y.pub, 'ru') || x.from - y.from || x.id.localeCompare(y.id); });
-  }
-  function hasInfo(id) { var i = seriesData[id] && seriesData[id].info; return !!(i && (i.ru || i.en)); }
-  function sTitle(s) { return s.pub + (s.num != null ? ', серия ' + s.num : ''); }
-
-  function drawSeriesFilters() {
-    var box = $('filters'); box.replaceChildren();
-    var q = el('input', { type: 'search', placeholder: 'Поиск: издатель, год, id серии…', value: sf.q, 'aria-label': 'Поиск' });
-    q.addEventListener('input', function () { sf.q = q.value; drawSeriesList(); });
-    var show = el('select', { 'aria-label': 'Показать' });
-    [['noinfo', 'Без описания'], ['noback', 'Без оборота'], ['all', 'Все серии']].forEach(function (o) {
-      var op = el('option', { value: o[0], text: o[1] }); if (o[0] === sf.show) op.selected = true; show.appendChild(op);
-    });
-    show.addEventListener('change', function () { sf.show = show.value; drawSeriesList(); });
-    box.appendChild(q); box.appendChild(show);
-  }
-  function drawSeriesList() {
-    var q = sf.q.trim().toLowerCase();
-    var vis = seriesList.filter(function (s) {
-      if (sf.show === 'noinfo' && hasInfo(s.id)) return false;
-      if (sf.show === 'noback' && seriesData[s.id] && seriesData[s.id].back) return false;
-      return !q || (s.id + ' ' + sTitle(s) + ' ' + s.years).toLowerCase().indexOf(q) >= 0;
-    });
-    var list = $('list'); list.replaceChildren();
-    if (!vis.length) list.appendChild(el('p', { class: 'empty', text: 'Ничего нет' }));
-    vis.forEach(function (s) {
-      var d = seriesData[s.id] || {};
-      var row = el('div', { class: 'row' + (sCur === s ? ' cur' : ''), tabindex: '0' },
-        el('img', { src: '../images/thumbs/' + encodeURIComponent(s.cards[0].file), loading: 'lazy', alt: '' }),
-        el('div', null,
-          el('div', { class: 't' }, el('span', { class: 'dot ' + (hasInfo(s.id) ? 'yes' : 'no'), title: 'описание' }), el('span', { class: 'dot ' + (d.back ? 'yes' : 'no'), title: 'оборот' }), sTitle(s)),
-          el('div', { class: 's', text: s.years + ' · открыток: ' + s.cards.length + ' · ' + s.id })));
-      var go = function () { selectSeries(s); };
-      row.addEventListener('click', go);
-      row.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
-      list.appendChild(row);
-    });
-    var done = seriesList.filter(function (s) { return hasInfo(s.id); }).length;
-    var p = $('progress'); p.textContent = 'Серий с описанием: ' + done + ' из ' + seriesList.length;
-    p.appendChild(el('span', { class: 'bar' }, el('i', { style: 'width:' + Math.round(done * 100 / Math.max(1, seriesList.length)) + '%' })));
-  }
-  function selectSeries(s) {
-    if (dirty && !confirm('Есть несохранённые правки. Перейти без сохранения?')) return;
-    sCur = s; dirty = false;
-    var d = seriesData[s.id] || {};
-    sDraft = { ru: (d.info && d.info.ru) || '', en: (d.info && d.info.en) || '', back: d.back || '' };
-    drawSeriesList(); drawSeries();
-  }
-  function drawSeries() {
-    var pane = $('pane'); pane.replaceChildren();
-    if (!sCur) { pane.appendChild(el('p', { class: 'empty', text: 'Выберите серию слева' })); return; }
-    var s = sCur, msg = el('span', { class: 'msg' });
-    var ru = el('textarea', { rows: '9', id: 's-ru', placeholder: 'Описание серии. Абзацы разделяйте пустой строкой.' });
-    var en = el('textarea', { rows: '9', id: 's-en', placeholder: 'Series description. Separate paragraphs with an empty line.' });
-    ru.value = sDraft.ru; en.value = sDraft.en;
-    ru.addEventListener('input', function () { sDraft.ru = ru.value; dirty = true; });
-    en.addEventListener('input', function () { sDraft.en = en.value; dirty = true; });
-    var backSel = el('select', { id: 's-back' });
-    var backBox = el('div', { class: 'backpic' });
-    function drawBack() {
-      backBox.replaceChildren();
-      if (sDraft.back) backBox.appendChild(el('img', { src: '../images/backs/' + encodeURIComponent(sDraft.back), alt: 'Оборот' }));
-      else backBox.appendChild(el('span', { class: 'hint', text: 'Оборот не выбран' }));
-    }
-    function fillBack() {
-      backSel.replaceChildren(el('option', { value: '', text: '— нет —' }));
-      var files = (backFiles || []).slice();
-      if (sDraft.back && files.indexOf(sDraft.back) < 0) files.unshift(sDraft.back);
-      files.forEach(function (n) { var o = el('option', { value: n, text: n }); if (n === sDraft.back) o.selected = true; backSel.appendChild(o); });
-    }
-    backSel.addEventListener('change', function () { sDraft.back = backSel.value; dirty = true; drawBack(); });
-    fillBack();
-    if (!backFiles) api('/api/backs').then(function (r) { if (r.ok) { backFiles = r.files; fillBack(); } });
-    drawBack();
-
-    var saveBtn = el('button', { type: 'button', class: 'main', text: 'Сохранить (Ctrl+Enter)' });
-    saveBtn.addEventListener('click', function () {
-      saveBtn.disabled = true; msg.className = 'msg'; msg.textContent = 'Сохраняю…';
-      api('/api/series', { id: s.id, back: sDraft.back, info: { ru: sDraft.ru, en: sDraft.en } }).then(function (r) {
-        saveBtn.disabled = false;
-        if (!r.ok) { msg.className = 'msg bad'; msg.textContent = r.error; return; }
-        if (Object.keys(r.entry).length) seriesData[s.id] = r.entry; else delete seriesData[s.id];
-        var d = r.entry || {};
-        sDraft = { ru: (d.info && d.info.ru) || '', en: (d.info && d.info.en) || '', back: d.back || '' };
-        ru.value = sDraft.ru; en.value = sDraft.en; dirty = false;
-        msg.className = 'msg ok'; msg.textContent = 'Сохранено';
-        drawSeriesList();
-      });
-    });
-    var strip = el('div', { class: 'strip' });
-    s.cards.slice(0, 24).forEach(function (c) { strip.appendChild(el('img', { src: '../images/thumbs/' + encodeURIComponent(c.file), alt: '', title: loc(c.title) })); });
-    pane.appendChild(el('div', { class: 'narrow' },
-      el('h2', { text: sTitle(s) + ', ' + s.years }),
-      el('p', { class: 'facts', text: s.id + ' · открыток: ' + s.cards.length }),
-      strip,
-      el('label', { for: 's-ru', text: 'Описание (рус)' }), ru,
-      el('label', { for: 's-en', text: 'Description (English)' }), en,
-      el('p', { class: 'hint', text: 'Абзацы разделяются пустой строкой. Пустое поле убирает язык; если заполнен только один язык, на сайте для другого показывается он же. Чтобы изменения попали в страницы для поиска, нажмите «Обновить страницы для поиска».' }),
-      el('label', { for: 's-back', text: 'Пример оборота (файл из images/backs/)' }), backSel, backBox,
-      el('div', { class: 'btns' }, saveBtn, msg)));
-    ru.focus();
-  }
-
-  // ---- acknowledgements and links ----------------------------------------
-  function drawThanks() {
-    var pane = $('pane'); pane.replaceChildren();
-    var draft = { items: (thanks.items || []).map(function (x) { return { ru: x.ru || '', en: x.en || '' }; }), note: { ru: (thanks.note && thanks.note.ru) || '', en: (thanks.note && thanks.note.en) || '' } };
-    var holder = el('div'), msg = el('span', { class: 'msg' });
-    $('progress').textContent = 'Пунктов: ' + draft.items.length;
-    function area(obj, key, ph, rows) {
-      var a = el('textarea', { rows: String(rows || 3), placeholder: ph });
-      a.value = obj[key]; a.addEventListener('input', function () { obj[key] = a.value; dirty = true; });
-      return a;
-    }
-    function swap(i, j) { if (j < 0 || j >= draft.items.length) return; var t = draft.items[i]; draft.items[i] = draft.items[j]; draft.items[j] = t; dirty = true; draw(); }
-    function draw() {
-      holder.replaceChildren();
-      draft.items.forEach(function (it, i) {
-        var up = el('button', { type: 'button', class: 'sec', text: '↑', title: 'Выше', 'aria-label': 'Выше', on: { click: function () { swap(i, i - 1); } } });
-        var down = el('button', { type: 'button', class: 'sec', text: '↓', title: 'Ниже', 'aria-label': 'Ниже', on: { click: function () { swap(i, i + 1); } } });
-        var del = el('button', { type: 'button', class: 'sec', text: 'Удалить', on: { click: function () { draft.items.splice(i, 1); dirty = true; draw(); } } });
-        up.disabled = i === 0; down.disabled = i === draft.items.length - 1;
-        holder.appendChild(el('div', { class: 'thanks-item' }, area(it, 'ru', 'Текст (рус)'), area(it, 'en', 'Text (English)'), el('div', { class: 'ctl' }, up, down, del)));
-      });
-      if (!draft.items.length) holder.appendChild(el('p', { class: 'hint', text: 'Пунктов нет' }));
-    }
-    var add = el('button', { type: 'button', class: 'sec', text: '+ Добавить пункт', on: { click: function () { draft.items.push({ ru: '', en: '' }); dirty = true; draw(); } } });
-    var save = el('button', { type: 'button', class: 'main', text: 'Сохранить (Ctrl+Enter)' });
-    save.addEventListener('click', function () {
-      save.disabled = true; msg.className = 'msg'; msg.textContent = 'Сохраняю…';
-      api('/api/thanks', { items: draft.items, note: draft.note }).then(function (r) {
-        save.disabled = false;
-        if (!r.ok) { msg.className = 'msg bad'; msg.textContent = r.error; return; }
-        thanks = { items: r.items, note: r.note }; dirty = false;
-        drawThanks();
-        var m = $('pane').querySelector('.msg'); if (m) { m.className = 'msg ok'; m.textContent = 'Сохранено'; }
-      });
-    });
-    pane.appendChild(el('div', { class: 'narrow' },
-      el('h2', { text: 'Благодарности и ссылки' }),
-      el('p', { class: 'hint', text: 'Это раздел «Благодарности и ссылки» на странице «О проекте»: список пунктов и строка под ним (курсивом). Ссылку в тексте пишите так: [название сайта](https://адрес), например: Спасибо [Минской открыточной группе](https://example.by) за помощь. Другая разметка не поддерживается. Пустые пункты при сохранении убираются. Данные лежат в data/thanks.json. Изменения видны на сайте сразу после выкладки файла (обновлять страницы для поиска не нужно).' }),
-      el('h3', { text: 'Пункты списка' }), holder, el('div', { class: 'btns' }, add),
-      el('h3', { text: 'Строка под списком' }),
-      el('div', { class: 'grid2' }, el('div', null, el('label', { text: 'Текст (рус)' }), area(draft.note, 'ru', 'Здесь может быть Ваше имя или ссылка на Ваш ресурс.', 2)),
-        el('div', null, el('label', { text: 'Text (English)' }), area(draft.note, 'en', 'Your name or a link to your website could be here.', 2))),
-      el('div', { class: 'btns' }, save, msg)));
-    draw();
-  }
-
   // ---- start ------------------------------------------------------------
   $('tab-cards').addEventListener('click', function () { setTab('cards'); });
   $('tab-places').addEventListener('click', function () { setTab('places'); });
   $('tab-types').addEventListener('click', function () { setTab('types'); });
-  $('tab-series').addEventListener('click', function () { setTab('series'); });
-  $('tab-thanks').addEventListener('click', function () { setTab('thanks'); });
   $('build').addEventListener('click', function () {
     var b = $('build'); b.disabled = true; var old = b.textContent; b.textContent = 'Собираю…';
     api('/api/build').then(function (r) { b.disabled = false; b.textContent = old; alert(r.ok ? r.log : 'Ошибка: ' + r.error); });
   });
   document.addEventListener('keydown', function (e) {
-    if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && ((tab === 'cards' && cur) || (tab === 'series' && sCur) || tab === 'thanks')) { e.preventDefault(); var b = document.querySelector('button.main'); if (b && !b.disabled) b.click(); }
+    if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && (tab === 'cards' && cur)) { e.preventDefault(); var b = document.querySelector('button.main'); if (b && !b.disabled) b.click(); }
   });
   window.addEventListener('beforeunload', function (e) { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
 
-  Promise.all([getJSON('../data/postcards.json'), getJSON('../data/tags.json'), getJSON('../data/publishers.json'), getJSON('../data/tag-types.json'), getJSON('../data/cities.json'), getJSON('../data/periods.json'), getJSON('../data/series.json'), getJSON('../data/thanks.json').catch(function () { return { items: [], note: {} }; })])
+  Promise.all([getJSON('../data/postcards.json'), getJSON('../data/tags.json'), getJSON('../data/publishers.json'), getJSON('../data/tag-types.json'), getJSON('../data/cities.json'), getJSON('../data/periods.json')])
     .then(function (r) {
-      cards = r[0]; tags = r[1]; pubs = r[2]; types = r[3]; cities = r[4]; periods = r[5]; seriesData = r[6]; thanks = r[7];
-      countTags(); buildSeriesList(); drawFilters(); drawList(); drawCard();
+      cards = r[0]; tags = r[1]; pubs = r[2]; types = r[3]; cities = r[4]; periods = r[5];
+      countTags(); drawFilters(); drawList(); drawCard();
     })
     .catch(function (e) { $('pane').replaceChildren(el('p', { class: 'empty', text: 'Не удалось загрузить данные (' + e.message + '). Откройте страницу через python tools/editor.py, а не двойным щелчком.' })); });
 })();

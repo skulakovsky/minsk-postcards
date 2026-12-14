@@ -26,7 +26,7 @@ The site UI and the data are bilingual (Russian and English). The code, the tool
 - **Search** in the header: matches place, publisher, series, title, year and number in both languages. Suggestions appear while typing (arrows and Enter work), the full result is at `#/search?q=...`. It needs no setup and is built from the same JSON files.
 - **Random postcard:** a tile on the home page opens the viewer on a random postcard. You can browse the whole collection from there, and "Another random one" jumps to the next.
 - **Publishers (`#/publishers`):** a card per publisher with years, number of series and postcards, and links to the series. Filter by period chips (from `data/periods.json`) and sort by year (default), alphabet or postcard count. The state is kept in the URL: `#/publishers?period=soviet&sort=count`. A long series list is collapsed (first 4 plus a "N more" button; change `PUB_CHIPS` in `app.js`).
-- **Publisher description:** the optional `info` field in `data/publishers.json`, in two languages, like `info` in `series.json`. It is shown on the publisher card and used by search.
+- **Publisher description:** the optional `info` field in `data/publishers.json` (`{ru, en}`, paragraphs separated by an empty line) and the optional `sources` list (strings, shown as a numbered list; a link is written as `[text](https://address)`). It is shown as the block "About the publisher" on the page of each series of this publisher (below "About the series"): the first paragraph is visible, the rest sits behind a "Read more" button. A link "About the publisher" with an anchor (`#/series/<id>?to=pub`, scrolls to the block) is on the series page header, in the postcard viewer, on the "Publishers" page and on the static postcard pages. It is not in breadcrumbs, the gallery, tag pages or search. The publisher card shows only the first paragraph. Publishers without `info` look as before. Edit it on the "Publishers" tab of `tools/texts.py`.
 - **Gallery:** a thumbnail grid with filters by publisher and decade. While there is one city, its name is shown instead of a "City" dropdown; the dropdown appears automatically once the data has more than one city. Filters live in the URL (`#/gallery?city=minsk&pub=kaplan&decade=1900`), so links can be shared.
 - **Publisher and series grouping:** the gallery shows blocks "publisher + series" separated by lines (a thick double line between publishers, a dashed line between series of one publisher). Blocks are ordered by the earliest postcard of the publisher, then by series number, then by year and number. Postcards without a series go last in the publisher block.
 - **Portrait and landscape postcards:** thumbnails sit in square cells without cropping; the viewer fits the postcard to the screen on either side.
@@ -36,7 +36,7 @@ The site UI and the data are bilingual (Russian and English). The code, the tool
 - **Postcard attributes:** the original scan name (`catalog`) and the location. Icons on the card: a picture icon links to a panorama (`panorama`, external link), a pin icon opens our "Map" page at this place (needs `coords`). Panoramas do not work on phones, so only the pin is kept there.
 - **Places page (`#/places`):** all tags with postcard counts, grouped by type, split by city when there is more than one city, and split into period sections (`data/periods.json`) with tabs. A "Find a place" field searches all periods while you type. The period lives in the URL (`#/places?period=soviet`, `#/places?period=all`).
 - **Map page (`#/map`):** places with coordinates (`coords`) on an OpenStreetMap map with a period filter. A click on a pin shows the name, the postcard count and thumbnails. The map needs internet for tiles; the Leaflet library itself is in `js/vendor/leaflet/` and loads only on this page. Upload this folder to the hosting.
-- **About (`#/about`):** project description, plans, a non-commercial statement, acknowledgements and contacts. Texts are in `STRINGS` in `js/app.js` (keys `aboutP`, `aboutContact...`), in Russian and English. The "Acknowledgements and links" section lives in `data/thanks.json` (`items`: list points, `note`: the line under the list, each as `{ru, en}`). Edit it on the "Acknowledgements and links" tab of the editor. A link in a text is written as `[site name](https://address)`; only http(s) links are supported.
+- **About (`#/about`):** project description, plans, a non-commercial statement, acknowledgements and contacts. Texts are in `STRINGS` in `js/app.js` (keys `aboutP`, `aboutContact...`), in Russian and English. The "Acknowledgements and links" section lives in `data/thanks.json` (`items`: list points, `note`: the line under the list, each as `{ru, en}`). Edit it on the "Acknowledgements and links" tab of `tools/texts.py`. A link in a text is written as `[site name](https://address)`; only http(s) links are supported.
 - **Footer:** site name and tagline on the left, links on the right, a contact address and a "© year" line. The address is in `index.html`, the footer texts are in `STRINGS`.
 - **Loading:** a small spinner on every thumbnail, large image and back-side sample until the picture loads. The gallery and tag pages render in batches of about 60 postcards and load the next batch on scroll (with a "Show more" button as a fallback). Images are lazy-loaded.
 - **Two languages:** RU and EN. The choice is remembered in the browser.
@@ -68,7 +68,9 @@ tools/import_scans.py  adds new scans to the data and rebuilds images and pages 
 tools/make_images.py   builds images/ from scans/
 tools/make_pages.py    builds pages/, 404.html and sitemap.xml
 tools/check_data.py    data validation before upload
-tools/editor.py        local data editor (writes postcards.json, tags.json, series.json, thanks.json)
+tools/editor.py        local editor of postcards, places and place types (writes postcards.json, tags.json; port 8001)
+tools/texts.py         local editor of texts: series, publishers, acknowledgements (writes series.json, publishers.json, thanks.json; port 8002)
+tools/editor_common.py code shared by both editors
 ```
 
 ## Adding postcards
@@ -160,7 +162,7 @@ In `data/series.json` the key is the `seriesId`:
 }
 ```
 
-`back` is the picture name in `images/backs/`, `info` is optional text. Without `info` the description column shows "More information about the series will appear later". Paragraphs in `info` are separated by an empty line (`\n\n`). `make_images.py` reminds you of back-side samples that are missing from `series.json`. Both fields can be edited on the "Series" tab of the editor (it also lists series without a description).
+`back` is the picture name in `images/backs/`, `info` is optional text. Without `info` the description column shows "More information about the series will appear later". Paragraphs in `info` are separated by an empty line (`\n\n`). `make_images.py` reminds you of back-side samples that are missing from `series.json`. Both fields can be edited on the "Series" tab of `tools/texts.py` (it also lists series without a description).
 
 ### 3. New tag
 
@@ -260,6 +262,6 @@ Also open the site and the browser console (F12). The console shows a warning wi
 - All files (code, comments, documentation) are kept in English. Only site content (UI strings and data titles) is bilingual.
 - Do not rewrite the history of `main` and do not force push.
 - Never put passwords or keys into files or commits; use GitHub Secrets.
-- `tools/editor.py` writes to `postcards.json`, `tags.json`, `series.json` and `thanks.json`: close it while editing these files by hand.
+- `tools/editor.py` writes to `postcards.json` and `tags.json`; `tools/texts.py` writes to `series.json`, `publishers.json` and `thanks.json`. They are independent and can run at the same time. Close the one that owns a file while editing it by hand.
 
 ## Known gaps

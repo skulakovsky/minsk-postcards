@@ -80,6 +80,8 @@
       noSeries: 'Такой серии нет.',
       seriesCards: 'Открытки серии',
       seriesInfo: 'Информация о серии', seriesAbout: 'Описание',
+      aboutPublisher: 'Об издателе', readFull: 'Читать полностью', readLess: 'Свернуть', pubSources: 'Источники',
+      pubAllCards: 'Все открытки издателя',
       city: 'Город',
       allCities: 'Все города',
       publisher: 'Издатель',
@@ -200,6 +202,8 @@
       noSeries: 'No such series.',
       seriesCards: 'Postcards of the series',
       seriesInfo: 'About the series', seriesAbout: 'Description',
+      aboutPublisher: 'About the publisher', readFull: 'Read more', readLess: 'Show less', pubSources: 'Sources',
+      pubAllCards: 'All postcards of the publisher',
       city: 'City',
       allCities: 'All cities',
       publisher: 'Publisher',
@@ -828,7 +832,15 @@
     };
     if (multiCity() && c.city) fact(t('vCity'), el('a', { href: buildHash({ city: c.city }), text: cityLabel(c.city) }));
     fact(t('vYear'), yearLabel(c) + (c.loan ? ' *' : ''));
-    if (c.publisher) fact(t('publisher'), el('a', { href: buildHash({ city: c.city, pub: c.publisher }), text: pubName(c.publisher) }));
+    if (c.publisher) {
+      var pubLinks = el('span', null, el('a', { href: buildHash({ city: c.city, pub: c.publisher }), text: pubName(c.publisher) }));
+      // "About the publisher": only when the text exists and the card belongs to a series (the text lives on the series page)
+      if (pubInfo(c.publisher) && sid(c)) {
+        pubLinks.appendChild(document.createTextNode(' \u00b7 '));
+        pubLinks.appendChild(el('a', { class: 'v-pub-about', href: pubAboutHash(sid(c)), text: t('aboutPublisher') }));
+      }
+      fact(t('publisher'), pubLinks);
+    }
     if (c.series != null) fact(t('series'), String(c.series) + (c.number != null ? ', ' + t('no') + c.number : ''));
     else if (c.number != null) fact(t('vNumber'), String(c.number));
     viewer.caption.appendChild(facts);
@@ -1437,11 +1449,55 @@
     return '#/publishers' + (q.length ? '?' + q.join('&') : '');
   }
 
-  // The optional description of a publisher: publishers.json -> "<id>": { ru, en, info: { ru, en } }.
+  // The optional description of a publisher: publishers.json -> "<id>": { ru, en, info: { ru, en }, sources: [text] }.
   function pubInfo(id) {
     var p = publishers[id];
     return p && p.info ? loc(p.info) : '';
   }
+
+  function pubParagraphs(id) {
+    return pubInfo(id).split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean);
+  }
+
+  // Link to the "About the publisher" block of a series page: the page opens scrolled to it (?to=pub).
+  function pubAboutHash(seriesId) { return '#/series/' + encodeURIComponent(seriesId) + '?to=pub'; }
+
+  // "About the publisher" on a series page: the first paragraph, the rest and the sources after "Read more".
+  function pubSection(pid) {
+    var paras = pubParagraphs(pid);
+    if (!paras.length) return null;
+    var sources = (publishers[pid] && publishers[pid].sources) || [];
+    var sec = el('section', { class: 'pub-block', id: 'pub-about', 'aria-labelledby': 'pub-about-h' });
+    sec.appendChild(el('h2', { id: 'pub-about-h', text: t('aboutPublisher') + ': ' + pubName(pid) }));
+    var box = el('div', { class: 'pub-block-box' });
+    box.appendChild(linkify('p', paras[0]));
+    var rest = el('div', { class: 'pub-block-rest', id: 'pub-block-rest' });
+    rest.hidden = true;
+    paras.slice(1).forEach(function (p) { rest.appendChild(linkify('p', p)); });
+    if (sources.length) {
+      rest.appendChild(el('h3', { text: t('pubSources') }));
+      var ol = el('ol', { class: 'pub-sources' });
+      sources.forEach(function (s) { ol.appendChild(linkify('li', s)); });
+      rest.appendChild(ol);
+    }
+    box.appendChild(rest);
+    var foot = el('p', { class: 'pub-block-foot' });
+    if (rest.firstChild) {
+      var toggle = el('button', { type: 'button', class: 'chip chip-more', 'aria-expanded': 'false', 'aria-controls': 'pub-block-rest', text: t('readFull') });
+      toggle.addEventListener('click', function () {
+        var open = toggle.getAttribute('aria-expanded') !== 'true';
+        rest.hidden = !open;
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.textContent = t(open ? 'readLess' : 'readFull');
+      });
+      foot.appendChild(toggle);
+    }
+    foot.appendChild(el('a', { href: buildHash({ pub: pid }), text: t('pubAllCards') }));
+    box.appendChild(foot);
+    sec.appendChild(box);
+    return sec;
+  }
+
 
   function renderPublishers(params) {
     params = params || {};
@@ -1516,13 +1572,15 @@
         });
         chips.appendChild(toggle);
       }
-      var info = pubInfo(id);
+      var info = pubParagraphs(id)[0] || '';
+      var aboutLink = info && sids.length ? el('a', { class: 'pub-more', href: pubAboutHash(sids[0]), text: t('aboutPublisher') }) : null;
       grid.appendChild(el('section', { class: 'pub' },
         el('a', { class: 'pub-img', href: buildHash({ pub: id }) }, coverImg(randomOf(list))),
         el('div', { class: 'pub-body' },
           el('h3', null, el('a', { href: buildHash({ pub: id }), text: pubName(id) })),
           el('p', { class: 'count', text: yearRange(list) + ' · ' + t('pubSeriesN', sids.length) + ' · ' + t('found', list.length) }),
           info ? el('p', { class: 'pub-info', text: info }) : null,
+          aboutLink,
           chips)));
     });
     app.appendChild(grid);
@@ -1951,7 +2009,13 @@
       first.publisher ? [pubName(first.publisher), buildHash({ pub: first.publisher })] : [t('noPublisher'), null],
       [numbered ? t('series') + ' ' + first.series : t('seriesPageSub'), null]]));
     app.appendChild(el('h1', { text: pubName(first.publisher) }));
-    app.appendChild(el('p', { class: 'count', text: (numbered ? t('series') + ' ' + first.series + ' · ' : '') + yearRange(list) + ' · ' + t('found', list.length) }));
+    var countP = el('p', { class: 'count', text: (numbered ? t('series') + ' ' + first.series + ' · ' : '') + yearRange(list) + ' · ' + t('found', list.length) });
+    var pubBox = first.publisher ? pubSection(first.publisher) : null;
+    if (pubBox) { // a quiet link to the block below: the page is long and the text about the publisher is easy to miss
+      countP.appendChild(document.createTextNode(' · '));
+      countP.appendChild(el('a', { href: pubAboutHash(id), class: 'to-pub', text: t('aboutPublisher') + ' ↓' }));
+    }
+    app.appendChild(countP);
 
     // Section 1: the postcards of the series (first: the series descriptions are not written yet).
     app.appendChild(el('h2', { class: 'series-cards-h', text: t('seriesCards') + ' (' + list.length + ')' }));
@@ -1995,6 +2059,8 @@
     infoSec.appendChild(cols);
     app.appendChild(infoSec);
 
+    // Section 3: about the publisher (the same text on every series of the publisher).
+    if (pubBox) app.appendChild(pubBox);
   }
 
   // Text with links written as [text](https://address): builds the element and turns only http(s) links into <a>.
@@ -2403,6 +2469,7 @@
     else if (p[0] === 'gallery' || Object.keys(route.params).length) renderGallery(route.params);
     else renderHome();
     if (typeof restoreY === 'number' && restoreY > 0) restoreScroll(restoreY);
+    else if (route.params.to === 'pub' && document.getElementById('pub-about')) document.getElementById('pub-about').scrollIntoView(); // the link "About the publisher"
     else window.scrollTo(0, 0);
     saveScroll();
   }

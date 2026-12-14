@@ -32,7 +32,7 @@ DATA = ROOT / "data"
 OUT = ROOT / "pages"
 DEFAULT_BASE = "https://www.postcard-museum.by/"
 
-CSS_VERSION = 126  # keep equal to the ?v= of css/style.css in index.html
+CSS_VERSION = 127  # keep equal to the ?v= of css/style.css in index.html
 METRIKA_HEAD = "  <!-- Yandex.Metrika counter (not on localhost, so that the owner's own checks do not count) -->\n  <script>\n    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {\n      (function(m,e,t,r,i,k,a){\n        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};\n        m[i].l=1*new Date();\n        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}\n        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)\n      })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114887566', 'ym');\n      ym(114887566, 'init', {ssr: true, clickmap: true, trackLinks: true, accurateTrackBounce: true, trackHash: true, webvisor: false, referrer: document.referrer, url: location.href});\n    }\n  </script>\n"
 METRIKA_BODY = '  <noscript><div><img src="https://mc.yandex.ru/watch/114887566" style="position:absolute; left:-9999px;" alt=""></div></noscript>\n'
 SITE_TITLE = "Музей открыток Минска"
@@ -343,6 +343,38 @@ def pub_info(site, pid):
     return loc(p.get("info")) if isinstance(p, dict) else ""
 
 
+LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
+def linkify(text):
+    """Escapes the text and turns [label](https://address) into a link (the same rule as linkify() in app.js)."""
+    out, last = [], 0
+    for m in LINK_RE.finditer(text):
+        out.append(esc(text[last:m.start()]))
+        out.append(f'<a href="{esc(m.group(2))}" target="_blank" rel="noopener">{esc(m.group(1))}</a>')
+        last = m.end()
+    out.append(esc(text[last:]))
+    return "".join(out)
+
+
+def pub_sources(site, pid):
+    p = site.publishers.get(pid)
+    return [s for s in (p.get("sources") or []) if s] if isinstance(p, dict) else []
+
+
+def pub_text_html(site, pid, indent="    ", cls=""):
+    """The text about a publisher (all paragraphs) and its sources as HTML lines."""
+    c = f' class="{cls}"' if cls else ""
+    lines = [f"{indent}<p{c}>{linkify(p)}</p>" for p in paragraphs(pub_info(site, pid))]
+    src = pub_sources(site, pid)
+    if lines and src:
+        lines.append(f"{indent}<h3>Источники</h3>")
+        lines.append(f'{indent}<ol class="pub-sources">')
+        lines += [f"{indent}  <li>{linkify(x)}</li>" for x in src]
+        lines.append(f"{indent}</ol>")
+    return lines
+
+
 def crumbs_html(items):
     """items: [(text, href or None)]"""
     parts = [f'<a href="{esc(h)}">{esc(t)}</a>' if h else esc(t) for t, h in items]
@@ -367,6 +399,8 @@ def build_series(site, used):
         links = f'<a href="{esc(up + "#/series/" + quote(s, safe=""))}">Открыть серию в галерее</a>'
         if pid:
             links += f' · <a href="{esc(up + site.pub_rel(pid))}">Все серии издателя</a>'
+        if pid and pub_info(site, pid):
+            links += ' · <a href="#pub-about">Об издателе ↓</a>'
         parts = [crumbs_html([("Издатели", up + "pages/publishers.html")] + pub_crumb + [(label, None)]),
                  f"    <h1>{esc(pub)}</h1>",
                  f'    <p class="count">{esc(label)} · {esc(year_range(lst))} · Открыток: {len(lst)}</p>',
@@ -382,6 +416,17 @@ def build_series(site, used):
                          f'alt="Пример оборотной стороны: {esc(pub)}, {esc(label)}" loading="lazy" decoding="async"></div>')
         for para in paragraphs(loc(info.get("info"))):
             parts.append(f'    <p class="muted">{esc(para)}</p>')
+        if pid and pub_info(site, pid):
+            # no JavaScript here: the first paragraph is open, the rest and the sources are in <details> (still in the page for search engines)
+            parts.append(f'    <h2 id="pub-about">Об издателе: {esc(pub)}</h2>')
+            parts.append(f"    <p>{linkify(paragraphs(pub_info(site, pid))[0])}</p>")
+            rest = pub_text_html(site, pid, "      ")[1:]
+            if rest:
+                parts.append("    <details>")
+                parts.append("      <summary>Читать полностью</summary>")
+                parts += rest
+                parts.append("    </details>")
+            parts.append(f'    <p><a href="{esc(up + "#/gallery?pub=" + quote(pid, safe=""))}">Все открытки издателя</a></p>')
         description = (f"Серия открыток Минска: {pub}, {label}. Пример оборотной стороны и все открытки серии "
                        f"({len(lst)}, {year_range(lst)}).")
         crumbs = [("Издатели", "pages/publishers.html")] + ([(pub, site.pub_rel(pid))] if pid else []) + [(label, rel)]
@@ -497,8 +542,7 @@ def build_publisher_pages(site, used):
                  f'    <p class="count">{esc(year_range(cards))} · Серий: {len(sids)} · Открыток: {len(cards)}</p>',
                  f'    <p><a href="{esc(up + "#/gallery?pub=" + quote(pid, safe=""))}">Открыть в галерее</a></p>']
         info = pub_info(site, pid)
-        for para in paragraphs(info):
-            parts.append(f'    <p class="pub-about">{esc(para)}</p>')
+        parts += pub_text_html(site, pid, cls="pub-about")
         for k in sids:
             lst = site.by_sid[k]
             _, label = site.series_title(lst)
@@ -555,7 +599,9 @@ def build_cards(site):
 
         facts = [("Год", esc(year))]
         if pid:
-            facts.append(("Издатель", f'<a href="{esc(up + site.pub_rel(pid))}">{esc(pub)}</a>'))
+            more = (f' · <a href="{esc(up + series_rel)}#pub-about">Об издателе</a>'
+                    if s and pub_info(site, pid) else "")  # the text lives on the series page
+            facts.append(("Издатель", f'<a href="{esc(up + site.pub_rel(pid))}">{esc(pub)}</a>{more}'))
         if s:
             what = series_label
             if c.get("series") is not None and c.get("number") is not None:

@@ -170,6 +170,14 @@ def main():
     for pid, p in pubs.items():
         if not (p.get("ru") and p.get("en")):
             err(f"publisher '{pid}': name must be in both languages")
+        info = p.get("info")
+        if info is not None and not (isinstance(info, dict) and set(info) <= {"ru", "en"} and all(isinstance(v, str) and v.strip() for v in info.values())):
+            err(f"publisher '{pid}': info must be {{\"ru\": text, \"en\": text}}")
+        src = p.get("sources")
+        if src is not None and not (isinstance(src, list) and all(isinstance(x, str) and x.strip() for x in src)):
+            err(f"publisher '{pid}': sources must be a list of texts")
+        if src and not info:
+            err(f"publisher '{pid}': sources without info (they are shown with the text)")
 
     sids = {c.get("seriesId") for c in cards if c.get("seriesId")}
     for s in sorted(set(series) - sids):
