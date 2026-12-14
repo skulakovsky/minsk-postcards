@@ -32,7 +32,7 @@ DATA = ROOT / "data"
 OUT = ROOT / "pages"
 DEFAULT_BASE = "https://www.postcard-museum.by/"
 
-CSS_VERSION = 127  # keep equal to the ?v= of css/style.css in index.html
+CSS_VERSION = 128  # keep equal to the ?v= of css/style.css in index.html
 METRIKA_HEAD = "  <!-- Yandex.Metrika counter (not on localhost, so that the owner's own checks do not count) -->\n  <script>\n    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {\n      (function(m,e,t,r,i,k,a){\n        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};\n        m[i].l=1*new Date();\n        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}\n        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)\n      })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114887566', 'ym');\n      ym(114887566, 'init', {ssr: true, clickmap: true, trackLinks: true, accurateTrackBounce: true, trackHash: true, webvisor: false, referrer: document.referrer, url: location.href});\n    }\n  </script>\n"
 METRIKA_BODY = '  <noscript><div><img src="https://mc.yandex.ru/watch/114887566" style="position:absolute; left:-9999px;" alt=""></div></noscript>\n'
 SITE_TITLE = "Музей открыток Минска"
@@ -417,15 +417,8 @@ def build_series(site, used):
         for para in paragraphs(loc(info.get("info"))):
             parts.append(f'    <p class="muted">{esc(para)}</p>')
         if pid and pub_info(site, pid):
-            # no JavaScript here: the first paragraph is open, the rest and the sources are in <details> (still in the page for search engines)
             parts.append(f'    <h2 id="pub-about">Об издателе: {esc(pub)}</h2>')
-            parts.append(f"    <p>{linkify(paragraphs(pub_info(site, pid))[0])}</p>")
-            rest = pub_text_html(site, pid, "      ")[1:]
-            if rest:
-                parts.append("    <details>")
-                parts.append("      <summary>Читать полностью</summary>")
-                parts += rest
-                parts.append("    </details>")
+            parts += pub_text_html(site, pid, cls="pub-about")
             parts.append(f'    <p><a href="{esc(up + "#/gallery?pub=" + quote(pid, safe=""))}">Все открытки издателя</a></p>')
         description = (f"Серия открыток Минска: {pub}, {label}. Пример оборотной стороны и все открытки серии "
                        f"({len(lst)}, {year_range(lst)}).")

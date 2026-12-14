@@ -303,7 +303,6 @@ body { min-height: 100vh; display: flex; flex-direction: column; }
 /* viewer: the picture height is set in JS (fitViewerImage); scrolling is only a last resort on very small windows */
 .v-figure { overflow-y: auto; scrollbar-width: thin; }
 
-.pub-info { margin: 0 0 10px; font-size: 14px; line-height: 1.45; color: var(--ink); }
 .filters .chips { align-items: center; }
 .chip-more { font: inherit; font-size: 13px; padding: 1px 10px; cursor: pointer; color: var(--accent); border-style: dashed; }
 
@@ -361,26 +360,22 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
   .series-cols, .series-cols.zoomed { grid-template-columns: minmax(0, 1fr); padding: 14px 14px 16px; }
 }
 
-/* series page: "About the publisher" (first paragraph, the rest after "Read more") */
+/* series page: "About the publisher": the text on the left, the sources in a narrower column on the right (like the series block above) */
 .pub-block { margin-top: 40px; scroll-margin-top: 12px; }
 .pub-block h2 { margin-top: 0; }
-.pub-block-box { padding: 16px 20px 18px; background: var(--card); border: 1px solid var(--line); }
-.pub-block-box p, .pub-block-box li { max-width: 70ch; line-height: 1.55; }
-.pub-block-box p { margin: 0 0 10px; }
-.pub-block-box h3 { margin: 18px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
-.pub-sources { margin: 0; padding-left: 22px; font-size: 14px; color: var(--muted); }
-.pub-sources li { margin: 0 0 4px; }
-.pub-block-foot { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin: 14px 0 0; }
+.pub-block-box { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px 36px; align-items: start; padding: 16px 20px 18px; background: var(--card); border: 1px solid var(--line); }
+.pub-block-box.has-sources { grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); }
+.pub-block-text p { margin: 0 0 10px; max-width: 80ch; line-height: 1.55; }
+.pub-block-text .pub-block-foot { margin: 14px 0 0; }
+.pub-block-side h3 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
+.pub-sources { margin: 0; padding-left: 22px; font-size: 14px; line-height: 1.45; color: var(--muted); }
+.pub-sources li { margin: 0 0 6px; }
 .to-pub { white-space: nowrap; }
-.pub-more { display: inline-block; margin: 0 0 10px; font-size: 14px; }
-/* static pages (tools/make_pages.py): the same text, "Read more" is a <details> */
-details > summary { cursor: pointer; color: var(--accent); margin: 0 0 8px; }
-details > p, .pub-about { max-width: 70ch; line-height: 1.55; }
-.pub-about { margin: 0 0 10px; }
-@media (max-width: 700px) {
-  .pub-block-box { padding: 14px 14px 16px; }
+/* static pages (tools/make_pages.py): the same text without JavaScript */
+.pub-about { max-width: 80ch; line-height: 1.55; margin: 0 0 10px; }
+@media (max-width: 900px) {
+  .pub-block-box, .pub-block-box.has-sources { grid-template-columns: minmax(0, 1fr); padding: 14px 14px 16px; }
 }
-
 
 /* phones: two cards per row instead of one huge card */
 @media (max-width: 600px) {
