@@ -2742,8 +2742,8 @@
   "a-b-rudzikov-s-dental-office": {
     "city": "minsk",
     "type": "stores",
-    "ru": "зубоврачебный кабинет А. Б. Рудзикова",
-    "en": "A. B. Rudzikov’s dental office",
+    "ru": "зубоврачебный кабинет А. Б. Рудзицкого",
+    "en": "A. B. Rudzitsky’s dental office",
     "coords": {
       "lat": 53.9019,
       "lng": 27.5579
@@ -2876,6 +2876,94 @@
     "coords": {
       "lat": 53.90178,
       "lng": 27.55396
+    }
+  },
+  "d-rubin-s-warsaw-style-jewish-sausage": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Варшавская еврейская колбасная Д. Рубина",
+    "en": "D. Rubin’s Warsaw-Style Jewish Sausage"
+  },
+  "hotel-moskau": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "Гостиница Москва",
+    "en": "Hotel Moskau"
+  },
+  "constantinople-bakery": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Константинопольская булочная",
+    "en": "Constantinople Bakery"
+  },
+  "s-b-fridman-s-warsaw-chemical-dye-works": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Варшавская химическая красильня С.Б. Фридмана",
+    "en": "S. B. Fridman’s Warsaw Chemical Dye-Works"
+  },
+  "pro-gymnasium-on-bogadelnaya": {
+    "city": "minsk",
+    "type": "education",
+    "ru": "Прогимназия на Богадельной",
+    "en": "Pro-gymnasium on Bogadelnaya",
+    "coords": {
+      "lat": 53.90165,
+      "lng": 27.55465
+    }
+  },
+  "a-z-tsarfin-s-cloth-and-textile-trade": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Суконно-Мануфактурная Торговля А. З. Царфина",
+    "en": "A. Z. Tsarfin’s Cloth and Textile Trade"
+  },
+  "lower-market": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Нижний Рынок",
+    "en": "Lower Market",
+    "coords": {
+      "lat": 53.9061,
+      "lng": 27.5539
+    }
+  },
+  "m-f-frumkin-s-fruit-trade": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Фруктовая торговля М.Ф. Фрумкина",
+    "en": "M.F. Frumkin’s Fruit Trade"
+  },
+  "podgorny-lane": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "Подгорный переулок",
+    "en": "Podgorny Lane"
+  },
+  "m-stornevich-s-pharmacy": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "аптека М. Сторневича",
+    "en": "M. Stornevich’s Pharmacy"
+  },
+  "floating-bathhouse": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "плавучая купальня",
+    "en": "floating bathhouse",
+    "coords": {
+      "lat": 53.9029,
+      "lng": 27.5681
+    }
+  },
+  "boat-landing": {
+    "city": "minsk",
+    "type": "object",
+    "ru": "лодочная пристань",
+    "en": "boat landing",
+    "coords": {
+      "lat": 53.9034,
+      "lng": 27.56835
     }
   }
 }
