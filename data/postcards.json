@@ -1975,7 +1975,7 @@
     "title": {"ru": "Памятник Императору Александру II", "en": "Emperor Alexander II monument"},
     "tags": ["alexander-ii-monument"] },
 
-  { "id": "1939_belar_01", "file": "1939_belar_01.jpg", "catalog": "1939_belar_01", "city": "minsk", "year": 1939, "publisher": "belar", "seriesId": "belar-1939",
+  { "id": "1939_belar_01", "file": "1939_belar_01.jpg", "catalog": "1939_belar_01", "city": "minsk", "year": 1938, "publisher": "belar", "seriesId": "belar-1938",
     "title": {"ru": "Парк имени М.Горького", "en": "M. Gorky Park"},
     "tags": ["gorky-park"] },
 
@@ -4073,5 +4073,37 @@
 
   { "id": "22-5.8", "file": "22-5.8.jpg", "catalog": "22-5.8", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 5, "seriesId": "photo-postcards-5", "number": 8,
     "title": {"ru": "Козьмо-Демьяновский переулок", "en": "Kozmo-Demyanovsky Lane"},
-    "tags": ["kozma-demyanovsky-per", "m-n-klots-s-dry-goods-business", "a-yelkin-s-footwear-business"] }
+    "tags": ["kozma-demyanovsky-per", "m-n-klots-s-dry-goods-business", "a-yelkin-s-footwear-business"] },
+
+  { "id": "2-3.5", "file": "2-3.5.jpg", "catalog": "2-3.5", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 3, "seriesId": "rubinstein-3", "number": 5,
+    "title": {"ru": "Улица Преображенская", "en": "Preobrazhenskaya Street"},
+    "tags": ["preobrazhenskaya", "hotel-machis"] },
+
+  { "id": "2005-belpost-1.02", "file": "2005-belpost-1.02.jpg", "catalog": "2005-belpost-1.02", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 2,
+    "title": {"ru": "Ратуша", "en": "City Hall"},
+    "tags": ["city-hall", "mariinsky-church"] },
+
+  { "id": "2005-belpost-1.03", "file": "2005-belpost-1.03.jpg", "catalog": "2005-belpost-1.03", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 3,
+    "title": {"ru": "Свято-Петро-Павловская Церковь", "en": "Saints Peter and Paul Church"},
+    "tags": ["saints-peter-and-paul-church", "nemiga-st"] },
+
+  { "id": "2005-belpost-1.04", "file": "2005-belpost-1.04.jpg", "catalog": "2005-belpost-1.04", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 4,
+    "title": {"ru": "Фонтаны. Октябрьская площадь. Дворец Республики.", "en": "Fountains. Oktyabrskaya Square. Palace of the Republic."},
+    "tags": ["palace-of-the-republic", "october-square"] },
+
+  { "id": "2005-belpost-1.05", "file": "2005-belpost-1.05.jpg", "catalog": "2005-belpost-1.05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 5,
+    "title": {"ru": "Набережная реки Свислочь", "en": "Svislach River Embankment"},
+    "tags": ["river-svisloch"] },
+
+  { "id": "2005-belpost-1.06", "file": "2005-belpost-1.06.jpg", "catalog": "2005-belpost-1.06", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 6,
+    "title": {"ru": "Свято-Духов Кафедральный Собор", "en": "Holy Spirit Cathedral"},
+    "tags": ["holy-spirit-church"] },
+
+  { "id": "2005-belpost-1.07", "file": "2005-belpost-1.07.jpg", "catalog": "2005-belpost-1.07", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 7,
+    "title": {"ru": "Троицкое предместье. Мемориальный комплекс «Остров Мужества и Скорби»", "en": "Trinity Suburb. \"Island of Courage and Sorrow\" Memorial Complex"},
+    "tags": ["troitskoe-suburb", "memorial-chapel-to-the-sons-of-the-fatherland-who-perished-beyond-its-borders", "river-svisloch", "island-of-courage-and-sorrow-memorial-complex"] },
+
+  { "id": "2005-belpost-1.08", "file": "2005-belpost-1.08.jpg", "catalog": "2005-belpost-1.08", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 8,
+    "title": {"ru": "Троицкое предместье", "en": "Trinity Suburb"},
+    "tags": ["troitskoe-suburb", "river-svisloch"] }
 ]

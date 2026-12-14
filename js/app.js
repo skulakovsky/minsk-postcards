@@ -57,8 +57,11 @@
           'приобретение открыток Минска, которых в собрании пока нет: автор готов выкупить их для пополнения онлайн-музея',
           'уточнение подписей, годов издания и мест съёмки у открыток, уже представленных на сайте'
         ] },
-        'Открытки, размещённые на сайте, находятся в собрании автора либо предоставлены другими филокартистами. Такие открытки отмечены символом * при просмотре.',
+        'Открытки, размещённые на сайте, находятся в собрании автора либо предоставлены другими филокартистами.',
         'Проект некоммерческий. Он рассчитан на всех, кому интересна история Минска и её отражение в открытках.',
+        { h: 'Источники' },
+        'Для дореволюционных открыток используется нумерация по книге:',
+        'Величко, А. М. История Минска в открытках до 1918 г. / А. М. Величко, Е. И. Хорошевич. — Минск : Рифтур, 2026. — ISBN 978-985-7332-29-8.',
         { h: 'Использование материалов' },
         'Материалы сайта можно просматривать и использовать в личных целях, а цитировать их со ссылкой на postcard-museum.by. Для публикаций в СМИ и любого коммерческого использования нужно письменное согласие автора: напишите ему по адресу из раздела «Связаться с автором».'
       ],
@@ -66,11 +69,12 @@
       aboutContactTitle: 'Связаться с автором',
       aboutContactBefore: 'По любым вопросам, идеям, правкам и дополнениям пишите на адрес ',
       aboutContactAfter: '.',
-      aboutStats: 'Сайт собирает обезличенную статистику посещений (Яндекс.Метрика) и использует для этого cookie. Это нужно, чтобы понимать, что в музее интересно посетителям.',
+
       seriesPageSub: 'Страница серии',
       crumbsLabel: 'Навигационная цепочка',
       backSample: 'Пример оборотной стороны',
       backZoom: 'Нажмите, чтобы увеличить', backShrink: 'Нажмите, чтобы уменьшить',
+      vShowBack: 'Оборот (пример)', vShowFront: 'Лицевая сторона',
       vLoan: '* Открытка из частной коллекции', vYear: 'Год', vCity: 'Город', vNumber: 'Номер',
       copyLink: 'Скопировать ссылку', linkCopied: 'Ссылка скопирована', shareLink: 'Поделиться',
       noBack: 'Пример оборотной стороны пока не добавлен.',
@@ -179,8 +183,11 @@
           'acquiring postcards of Minsk that are not yet in the collection: the author is ready to buy them to enrich the online museum',
           'clarifying captions, years of issue and shooting locations for postcards already shown on the site'
         ] },
-        'The postcards shown on the site belong to the author\'s collection or have been kindly provided by other postcard collectors. Postcards of the second kind are marked with the * symbol when viewed.',
+        'The postcards shown on the site belong to the author\'s collection or have been kindly provided by other postcard collectors.',
         'The project is non-commercial. It is meant for everyone who is interested in the history of Minsk and how it is reflected in postcards.',
+        { h: 'Sources' },
+        'For pre-revolutionary postcards the numbering from the following book is used:',
+        'Velichko, A. M. Istoriya Minska v otkrytkakh do 1918 g. [History of Minsk in Postcards before 1918] / A. M. Velichko, E. I. Khoroshevich. — Minsk : Riftur, 2026. — ISBN 978-985-7332-29-8.',
         { h: 'Use of materials' },
         'You may view the materials of the site and use them for personal purposes, and quote them with a link to postcard-museum.by. Publication in the media and any commercial use require the written consent of the author: write to the address in the "Contact the author" section.'
       ],
@@ -188,11 +195,12 @@
       aboutContactTitle: 'Contact the author',
       aboutContactBefore: 'For any questions, ideas, corrections and additions, write to ',
       aboutContactAfter: '.',
-      aboutStats: 'The site collects anonymous visit statistics (Yandex Metrika) and uses cookies for this. It helps to understand what visitors find interesting in the museum.',
+
       seriesPageSub: 'Series page',
       crumbsLabel: 'Breadcrumbs',
       backSample: 'Sample of the back side',
       backZoom: 'Click to enlarge', backShrink: 'Click to reduce',
+      vShowBack: 'Back side (sample)', vShowFront: 'Front side',
       vLoan: '* Postcard from a private collection', vYear: 'Year', vCity: 'City', vNumber: 'Number',
       copyLink: 'Copy link', linkCopied: 'Link copied', shareLink: 'Share',
       noBack: 'No back-side sample has been added yet.',
@@ -289,6 +297,7 @@
     opener: null,  // the element that had focus when the viewer opened: it gets the focus back on close
     list: [],
     index: 0,
+    back: false,    // true = the picture shows the back-side sample of the series instead of the card
     details: false, // narrow window: the caption below the picture is a one-line "drawer"; true = opened with "Details"
     base: '',      // hash of the page under the viewer: the address goes back to it when the viewer closes
     pushed: false  // true when opening the viewer added a history entry (closing then goes Back)
@@ -423,6 +432,18 @@
 
   function setImage(img, c, folder) {
     img.src = 'images/' + folder + '/' + c.file;
+  }
+
+  // The back-side sample of the card's series (file name in images/backs/), or ''.
+  function backOf(c) {
+    var s = sid(c);
+    return (s && series[s] && series[s].back) || '';
+  }
+
+  // What the viewer shows for a card now: the front, or the back-side sample of its series (viewer.back).
+  function viewerSrc(c) {
+    var b = viewer.back && backOf(c);
+    return b ? 'images/backs/' + b : 'images/full/' + c.file;
   }
 
   // Wrap an <img> in a box with a small spinner that disappears when the image has loaded (or failed).
@@ -654,9 +675,9 @@
     var c = viewer.list[viewer.index];
     zoom.img.alt = loc(c.title);
     zoom.s = 1; zoom.dx = 0; zoom.dy = 0;
-    if (zoom.img.getAttribute('src') !== 'images/full/' + c.file) {
+    if (zoom.img.getAttribute('src') !== viewerSrc(c)) {
       zoom.img.style.opacity = '0';
-      setImage(zoom.img, c, 'full');
+      zoom.img.src = viewerSrc(c);
     }
     if (zoom.img.complete && zoom.img.naturalWidth) zoomLayout();
   }
@@ -807,7 +828,8 @@
     viewer.status.textContent = (title ? title + ', ' : '') + yearLabel(c) + ', ' + (viewer.index + 1) + ' / ' + viewer.list.length;
     viewer.img.alt = title;
     viewer.imgbox.classList.add('loading');
-    setImage(viewer.img, c, 'full');
+    viewer.back = false;
+    viewer.img.src = viewerSrc(c);
 
     viewer.caption.replaceChildren();
     if (title) viewer.caption.appendChild(el('div', { class: 'v-title', text: title }));
@@ -878,7 +900,21 @@
       });
     });
     actions.appendChild(share);
-    actions.appendChild(favButton(c, 'v-fav', true));
+    actions.appendChild(favButton(c, 'v-share v-fav', true));
+    if (backOf(c)) {
+      var flip = el('button', { type: 'button', class: 'v-share v-flip', text: t('vShowBack') });
+      flip.addEventListener('click', function () {
+        viewer.back = !viewer.back;
+        flip.textContent = t(viewer.back ? 'vShowFront' : 'vShowBack');
+        flip.setAttribute('aria-pressed', viewer.back ? 'true' : 'false');
+        viewer.imgbox.classList.add('loading');
+        var src = viewerSrc(c);
+        if (viewer.img.getAttribute('src') !== src) viewer.img.src = src; else viewer.imgbox.classList.remove('loading');
+        viewer.img.alt = viewer.back ? t('backSample') : title;
+        if (zoom.open) zoomLoad();
+      });
+      actions.appendChild(flip);
+    }
     viewer.caption.appendChild(actions);
 
     var rels = el('div', { class: 'v-rels' });
@@ -2088,7 +2124,6 @@
     app.appendChild(el('h2', { class: 'about-h', text: t('aboutContactTitle') }));
     app.appendChild(el('p', { class: 'about' }, document.createTextNode(t('aboutContactBefore')),
       el('a', { href: 'mailto:' + CONTACT_EMAIL, text: CONTACT_EMAIL }), document.createTextNode(t('aboutContactAfter'))));
-    app.appendChild(el('p', { class: 'about about-thanks', text: t('aboutStats') }));
   }
 
   // ---- map ----------------------------------------------------------------

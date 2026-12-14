@@ -2827,5 +2827,45 @@
       "lat": 53.9378,
       "lng": 27.6015
     }
+  },
+  "memorial-chapel-to-the-sons-of-the-fatherland-who-perished-beyond-its-borders": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Часовня-памятник 'Сыновьям Отечества, погибшим за его пределами''",
+    "en": "Memorial Chapel \"To the Sons of the Fatherland Who Perished Beyond Its Borders\"",
+    "coords": {
+      "lat": 53.909863,
+      "lng": 27.554617
+    }
+  },
+  "island-of-courage-and-sorrow-memorial-complex": {
+    "city": "minsk",
+    "type": "monuments",
+    "ru": "Мемориальный комплекс 'Остров Мужества и Скорби'",
+    "en": "'Island of Courage and Sorrow' Memorial Complex",
+    "coords": {
+      "lat": 53.90974,
+      "lng": 27.55514
+    }
+  },
+  "palace-of-the-republic": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Дворец Республики",
+    "en": "Palace of the Republic",
+    "coords": {
+      "lat": 53.90302,
+      "lng": 27.56078
+    }
+  },
+  "october-square": {
+    "city": "minsk",
+    "type": "square",
+    "ru": "Октябрьская площадь",
+    "en": "October Square",
+    "coords": {
+      "lat": 53.90254,
+      "lng": 27.56142
+    }
   }
 }

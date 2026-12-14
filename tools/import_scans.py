@@ -1,6 +1,6 @@
 """Add new scans to the site data in one step.
 
-Run:      python tools/import_scans.py              (import, then rebuild images and pages and check)
+Run:      python tools/import_scans.py              (import, then rebuild images and check; add --pages to rebuild static pages too)
           python tools/import_scans.py --dry-run    (only show what would be added)
 
 What it does
@@ -62,7 +62,8 @@ def folder_text(path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--dry-run", action="store_true", help="show what would be added, write nothing")
-    ap.add_argument("--no-build", action="store_true", help="do not run make_images, make_pages, check_data")
+    ap.add_argument("--no-build", action="store_true", help="do not run make_images, check_data")
+    ap.add_argument("--pages", action="store_true", help="also run make_pages (static pages are skipped by default)")
     ap.add_argument("--city", default="minsk")
     ap.add_argument("--pub", action="append", default=[], metavar="TOKEN=ID")
     ap.add_argument("--new-pub", action="append", default=[], metavar="TOKEN=ID|RU|EN")
@@ -317,9 +318,12 @@ def main():
     for l in lines:
         if l.startswith(("skipped", "scan is not", "no scan", "back sample is not")) or "Error" in l:
             print("  ", l)
-    code, out = run("tools/make_pages.py")
-    tail = [l for l in out.splitlines() if l.strip()][-1:] or [""]
-    print("make_pages:", "ok" if code == 0 else "FAILED", "|", tail[0])
+    if args.pages:
+        code, out = run("tools/make_pages.py")
+        tail = [l for l in out.splitlines() if l.strip()][-1:] or [""]
+        print("make_pages:", "ok" if code == 0 else "FAILED", "|", tail[0])
+    else:
+        print("make_pages: skipped (pass --pages to rebuild static pages)")
     code, out = run("tools/check_data.py", "--quiet")
     head = out.split("TO FILL IN")[0].strip()
     print("check_data:", "ok" if code == 0 else "MISTAKES")
