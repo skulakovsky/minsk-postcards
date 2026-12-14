@@ -4077,7 +4077,7 @@
 
   { "id": "2-3.5", "file": "2-3.5.jpg", "catalog": "2-3.5", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 3, "seriesId": "rubinstein-3", "number": 5,
     "title": {"ru": "Улица Преображенская", "en": "Preobrazhenskaya Street"},
-    "tags": ["preobrazhenskaya", "hotel-machis"] },
+    "tags": ["preobrazhenskaya", "hotel-machis", "sutin-hotel"] },
 
   { "id": "2005-belpost-1.02", "file": "2005-belpost-1.02.jpg", "catalog": "2005-belpost-1.02", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 2,
     "title": {"ru": "Ратуша", "en": "City Hall"},
