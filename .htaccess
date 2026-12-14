@@ -1,0 +1,7 @@
+# Pages and data are always revalidated (a cheap 304 when unchanged), so a deploy shows up on the first reload.
+# CSS and JS are versioned with ?v= in index.html and may stay cached.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|json|xml)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
