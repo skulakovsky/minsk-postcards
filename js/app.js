@@ -2566,8 +2566,9 @@
 
   // ---- start -----------------------------------------------------------
 
+  // cache: 'no-cache' = always ask the server (a cheap 304 when nothing changed), so new data never hides behind the browser cache.
   function getJSON(url) {
-    return fetch(url).then(function (r) {
+    return fetch(url, { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error(url + ': ' + r.status);
       return r.json();
     });
@@ -2611,7 +2612,26 @@
     });
   }
 
+  // The page itself (index.html) may sit in the browser cache (the server sends no Cache-Control), and it holds the ?v= numbers.
+  // So after a deploy a phone can keep the old page and the old code. Compare our own ?v= with the one in the fresh index.html;
+  // if they differ, reload once (the flag stops a loop if the server still serves an old copy).
+  function checkVersion() {
+    var me = document.querySelector('script[src*="js/app.js"]');
+    var mine = me && /[?&]v=([^&]+)/.exec(me.getAttribute('src'));
+    if (!mine || !window.fetch) return;
+    fetch('index.html', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (html) {
+      var fresh = /js\/app\.js\?v=([^"'&\s]+)/.exec(html);
+      if (!fresh || fresh[1] === mine[1]) { try { sessionStorage.removeItem('reloadedFor'); } catch (e) { /* private mode */ } return; }
+      try {
+        if (sessionStorage.getItem('reloadedFor') === fresh[1]) return;
+        sessionStorage.setItem('reloadedFor', fresh[1]);
+      } catch (e) { return; }
+      location.reload();
+    }).catch(function () { /* offline: nothing to do */ });
+  }
+
   function start() {
+    checkVersion();
     initViewer();
     initScrollMemory();
     initToTop();
