@@ -856,7 +856,7 @@
     "type": "religious-object",
     "period": "pre-revolution",
     "ru": "Хоральная синагога",
-    "en": "Сhoral synagogue",
+    "en": "Choral synagogue",
     "panorama": "https://yandex.by/maps/-/CXsn66ml",
     "coords": {
       "lat": 53.898406,
@@ -1315,7 +1315,7 @@
   "neurology-hospital": {
     "city": "minsk",
     "type": "building",
-    "ru": "Клиника нервных заболеванийь",
+    "ru": "Клиника нервных заболеваний",
     "en": "Neurology Clinic"
   },
   "sisters-mercy-building": {
@@ -2164,7 +2164,7 @@
   "house-of-the-arts": {
     "city": "minsk",
     "type": "building",
-    "ru": "Дом искуств",
+    "ru": "Дом искусств",
     "en": "House of the Arts",
     "coords": {
       "lat": 53.9029,
@@ -2726,7 +2726,7 @@
   "platform-at-the-vilna-railway-station": {
     "city": "minsk",
     "type": "stations",
-    "ru": "перон Виленского вокзала",
+    "ru": "перрон Виленского вокзала",
     "en": "platform at the Vilna railway station"
   },
   "dvorzhets-printing-and-lithography-establishment": {

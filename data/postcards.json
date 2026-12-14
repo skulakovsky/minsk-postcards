@@ -44,7 +44,7 @@
     "tags": ["preobrazhenskaya", "spaso-preobrazhensky-monastery"] },
 
   { "id": "15-1.7", "file": "15-1.7.jpg", "catalog": "15-1.7", "city": "minsk", "yearFrom": 1915, "yearTo": 1918, "publisher": "tovarishchestvo-kp", "series": 1, "seriesId": "tovarishchestvo-kp-1", "number": 7,
-    "title": {"ru": "Cоборный сквер и Городская управа", "en": "Cathedral public garden and the City Administration Building"},
+    "title": {"ru": "Соборный сквер и Городская управа", "en": "Cathedral public garden and the City Administration Building"},
     "tags": ["cathedral-garden", "gorodskaya-duma"] },
 
   { "id": "15-1.8", "file": "15-1.8.jpg", "catalog": "15-1.8", "city": "minsk", "yearFrom": 1915, "yearTo": 1918, "publisher": "tovarishchestvo-kp", "series": 1, "seriesId": "tovarishchestvo-kp-1", "number": 8,
@@ -272,7 +272,7 @@
     "tags": ["gubernatorskaya", "apteka-sliozberga", "hotel-nord"] },
 
   { "id": "5-2.6", "file": "5-2.6.jpg", "catalog": "5-2.6", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 2, "seriesId": "neiman-2", "number": 6,
-    "title": {"ru": "Либаво-Ровенский вокзал", "en": "Libava-Rovno Railway Station"},
+    "title": {"ru": "Либаво-Роменский вокзал", "en": "Libava-Romny Railway Station"},
     "tags": ["vilenski-railway-station", "platform-at-the-vilna-railway-station"] },
 
   { "id": "5-2.7", "file": "5-2.7.jpg", "catalog": "5-2.7", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 2, "seriesId": "neiman-2", "number": 7,
@@ -280,7 +280,7 @@
     "tags": ["bank-severny", "sobornaya-square", "foma-akvinsky-monastery"] },
 
   { "id": "5-2.10", "file": "5-2.10.jpg", "catalog": "5-2.10", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 2, "seriesId": "neiman-2", "number": 10,
-    "title": {"ru": "Либаво-Роменский вокзал", "en": "Libava-Rovno Railway Station"},
+    "title": {"ru": "Либаво-Роменский вокзал", "en": "Libava-Romny Railway Station"},
     "tags": ["vilenski-railway-station"] },
 
   { "id": "5-2.11", "file": "5-2.11.jpg", "catalog": "5-2.11", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 2, "seriesId": "neiman-2", "number": 11,
@@ -324,7 +324,7 @@
     "tags": ["choral-synagogue"] },
 
   { "id": "19-1.84", "file": "19-1.84.jpg", "catalog": "19-1.84", "city": "minsk", "year": 1918, "publisher": "10th-army", "series": 1, "seriesId": "10th-army-1", "number": 84,
-    "title": {"ru": "Конка на Захарьеской", "en": "Horse-drawn tram on Zakharyevskaya St."},
+    "title": {"ru": "Конка на Захарьевской", "en": "Horse-drawn tram on Zakharyevskaya St."},
     "tags": ["zakharievskaya", "konka", "z-b-protas-s-music-store"] },
 
   { "id": "1953-izogiz-1.01", "file": "1953-izogiz-1.01.jpg", "catalog": "1953-izogiz-1.01", "city": "minsk", "year": 1953, "publisher": "izogiz", "series": 1, "seriesId": "izogiz-1953-1", "number": 1,
@@ -408,7 +408,7 @@
     "tags": ["policeyskaya-st"] },
 
   { "id": "7-1.42", "file": "7-1.42.jpg", "catalog": "7-1.42", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 1, "seriesId": "fialko-1", "number": 42,
-    "title": {"ru": "Хоральная синагога", "en": "Сhoral synagogue"},
+    "title": {"ru": "Хоральная синагога", "en": "Choral synagogue"},
     "tags": ["choral-synagogue"] },
 
   { "id": "7-1.43", "file": "7-1.43.jpg", "catalog": "7-1.43", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 1, "seriesId": "fialko-1", "number": 43,
@@ -776,7 +776,7 @@
     "tags": ["tatarskaya-st", "tatar-mosque"] },
 
   { "id": "20-1.11", "file": "20-1.11.jpg", "catalog": "20-1.11", "city": "minsk", "year": 1918, "publisher": "hakenkreuz-verlag", "series": 1, "seriesId": "hakenkreuz-verlag-1", "number": 11,
-    "title": {"ru": "Хоральная синагога", "en": "Сhoral synagogue"},
+    "title": {"ru": "Хоральная синагога", "en": "Choral synagogue"},
     "tags": ["choral-synagogue"] },
 
   { "id": "7-1.75", "file": "7-1.75.jpg", "catalog": "7-1.75", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 1, "seriesId": "fialko-1", "number": 75,
@@ -916,7 +916,7 @@
     "tags": ["gubernatorskaya", "sobornaya-square"] },
 
   { "id": "16-1.7", "file": "16-1.7.jpg", "catalog": "16-1.7", "city": "minsk", "year": 1914, "publisher": "suvorin", "series": 1, "seriesId": "suvorin-1", "number": 7,
-    "title": {"ru": "Cоборный сквер и Городская управа", "en": "Cathedral public garden and the City Administration Building"},
+    "title": {"ru": "Соборный сквер и Городская управа", "en": "Cathedral public garden and the City Administration Building"},
     "tags": ["cathedral-garden", "sobornaya-square"] },
 
   { "id": "16-1.13", "file": "16-1.13.jpg", "catalog": "16-1.13", "city": "minsk", "year": 1914, "publisher": "suvorin", "series": 1, "seriesId": "suvorin-1", "number": 13,
@@ -964,7 +964,7 @@
     "tags": ["river-svisloch", "general-view"] },
 
   { "id": "16-2.12", "file": "16-2.12.jpg", "catalog": "16-2.12", "city": "minsk", "year": 1915, "publisher": "suvorin", "series": 2, "seriesId": "suvorin-2", "number": 12,
-    "title": {"ru": "Хоральная синагога", "en": "Сhoral synagogue"},
+    "title": {"ru": "Хоральная синагога", "en": "Choral synagogue"},
     "tags": ["choral-synagogue"] },
 
   { "id": "16-2.14", "file": "16-2.14.jpg", "catalog": "16-2.14", "city": "minsk", "year": 1915, "publisher": "suvorin", "series": 2, "seriesId": "suvorin-2", "number": 14,
@@ -1724,7 +1724,7 @@
     "tags": ["yuryevskaya-st", "restaurant-akvarium"] },
 
   { "id": "9-2.2", "file": "9-2.2.jpg", "catalog": "9-2.2", "city": "minsk", "year": 1910, "publisher": "ruderman-ay", "series": 2, "seriesId": "ruderman-ay-2", "number": 2,
-    "title": {"ru": "Хоральная синагога", "en": "Сhoral synagogue"},
+    "title": {"ru": "Хоральная синагога", "en": "Choral synagogue"},
     "tags": ["choral-synagogue", "serpuhovskaya-st"] },
 
   { "id": "9-2.22", "file": "9-2.22.jpg", "catalog": "9-2.22", "city": "minsk", "year": 1910, "publisher": "ruderman-ay", "series": 2, "seriesId": "ruderman-ay-2", "number": 22,
@@ -1836,7 +1836,7 @@
     "tags": ["zakharievskaya"] },
 
   { "id": "2-1.5", "file": "2-1.5.jpg", "catalog": "2-1.5", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 1, "seriesId": "rubinstein-1", "number": 5, "panorama": "https://yandex.by/maps/-/CXsPZFN0",
-    "title": {"ru": "Губернатораская ул.", "en": "Gubernatorskaya St."},
+    "title": {"ru": "Губернаторская ул.", "en": "Gubernatorskaya St."},
     "tags": ["gubernatorskaya", "hotel-nord", "apteka-sliozberga"] },
 
   { "id": "2-2.1", "file": "2-2.1.jpg", "catalog": "2-2.1", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 2, "seriesId": "rubinstein-2", "number": 1,
@@ -2012,7 +2012,7 @@
     "tags": ["vokzal-square", "city-gateway"] },
 
   { "id": "1958_izogiz_02", "file": "1958_izogiz_02.jpg", "catalog": "1958_izogiz_02", "city": "minsk", "year": 1958, "publisher": "izogiz", "seriesId": "izogiz-1958",
-    "title": {"ru": "Белорусский государственный академический театр имения Я. Купалы", "en": "Yanka Kupala Belarusian State Academic Theatre"},
+    "title": {"ru": "Белорусский государственный академический театр имени Я. Купалы", "en": "Yanka Kupala Belarusian State Academic Theatre"},
     "tags": ["theater-kupaly", "engelsa"] },
 
   { "id": "1958_izogiz_03", "file": "1958_izogiz_03.jpg", "catalog": "1958_izogiz_03", "city": "minsk", "year": 1958, "publisher": "izogiz", "seriesId": "izogiz-1958",
@@ -2092,7 +2092,7 @@
     "tags": ["kirova-st"] },
 
   { "id": "1959_izogiz_02", "file": "1959_izogiz_02.jpg", "catalog": "1959_izogiz_02", "city": "minsk", "year": 1959, "publisher": "izogiz", "seriesId": "izogiz-1959",
-    "title": {"ru": "Главный корпус Белорусского политнического института имени И.В. Сталина", "en": "Polytechnic Institute"},
+    "title": {"ru": "Главный корпус Белорусского политехнического института имени И.В. Сталина", "en": "Polytechnic Institute"},
     "tags": ["politeh-institut"] },
 
   { "id": "1959_izogiz_03", "file": "1959_izogiz_03.jpg", "catalog": "1959_izogiz_03", "city": "minsk", "year": 1959, "publisher": "izogiz", "seriesId": "izogiz-1959",
@@ -2760,7 +2760,7 @@
     "tags": ["karbysheva-st"] },
 
   { "id": "1987-belarus-1.14", "file": "1987-belarus-1.14.jpg", "catalog": "1987-belarus-1.14", "city": "minsk", "year": 1987, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1987-1", "number": 14,
-    "title": {"ru": "Улица Якуба Коласа. Улица Верый Хоружей.", "en": "Yakub Kolas street. Vera Khoruzhey Street."},
+    "title": {"ru": "Улица Якуба Коласа. Улица Веры Хоружей.", "en": "Yakub Kolas street. Vera Khoruzhey Street."},
     "tags": ["yakub-kolas-st", "vera-khoruzhaya-st"] },
 
   { "id": "1987-belarus-1.15", "file": "1987-belarus-1.15.jpg", "catalog": "1987-belarus-1.15", "city": "minsk", "year": 1987, "publisher": "izdatelstvo-belarus", "series": 1, "seriesId": "izdatelstvo-belarus-1987-1", "number": 15,
@@ -3028,7 +3028,7 @@
     "tags": ["moskovsky-bus-station"] },
 
   { "id": "2008-riftur-1.01", "file": "2008-riftur-1.01.jpg", "catalog": "2008-riftur-1.01", "city": "minsk", "year": 2008, "publisher": "riftur", "series": 1, "seriesId": "riftur-2008-1", "number": 1,
-    "title": {"ru": "Площадь Незавимости", "en": "Independence Square"},
+    "title": {"ru": "Площадь Независимости", "en": "Independence Square"},
     "tags": ["nezalezhnasti-square", "krasny-kostel", "government-house", "nezalezhnasti-av"] },
 
   { "id": "2008-riftur-1.02", "file": "2008-riftur-1.02.jpg", "catalog": "2008-riftur-1.02", "city": "minsk", "year": 2008, "publisher": "riftur", "series": 1, "seriesId": "riftur-2008-1", "number": 2,
@@ -3176,7 +3176,7 @@
     "tags": ["theater-ballet"] },
 
   { "id": "2022-belpost-1.02", "file": "2022-belpost-1.02.jpg", "catalog": "2022-belpost-1.02", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 2,
-    "title": {"ru": "Костел Святых Симеона и Алены", "en": "Church of Saints Simeon and Helena"},
+    "title": {"ru": "Костел Святых Симеона и Елены", "en": "Church of Saints Simeon and Helena"},
     "tags": ["krasny-kostel"] },
 
   { "id": "2022-belpost-1.03", "file": "2022-belpost-1.03.jpg", "catalog": "2022-belpost-1.03", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 3,
@@ -3532,7 +3532,7 @@
     "tags": ["sobornaya-square", "cathedral-garden"] },
 
   { "id": "7-10.38", "file": "7-10.38.jpg", "catalog": "7-10.38", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 10, "seriesId": "fialko-10", "number": 38,
-    "title": {"ru": "Дом Ахиерея", "en": "The Bishop’s House"},
+    "title": {"ru": "Дом Архиерея", "en": "The Bishop’s House"},
     "tags": ["arhiereisky-dom", "skobelevskaya", "city-museum"] },
 
   { "id": "7-10.41", "file": "7-10.41.jpg", "catalog": "7-10.41", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 10, "seriesId": "fialko-10", "number": 41,
@@ -3644,7 +3644,7 @@
     "tags": ["gorky-park", "planetarium"] },
 
   { "id": "1981-belarus-1.02", "file": "1981-belarus-1.02.jpg", "catalog": "1981-belarus-1.02", "city": "minsk", "year": 1981, "publisher": "minsvyazi-sssr", "series": 1, "seriesId": "minsvyazi-sssr-1981-1", "number": 2,
-    "title": {"ru": "Почтампт", "en": "Post office"},
+    "title": {"ru": "Почтамт", "en": "Post office"},
     "tags": ["glav-pochtampt"] },
 
   { "id": "1981-belarus-1.07", "file": "1981-belarus-1.07.jpg", "catalog": "1981-belarus-1.07", "city": "minsk", "year": 1981, "publisher": "minsvyazi-sssr", "series": 1, "seriesId": "minsvyazi-sssr-1981-1", "number": 7,
@@ -4024,7 +4024,7 @@
     "tags": ["library-national", "vokzal-square", "city-gateway", "theater-ballet", "victory-square", "victory-monument"] },
 
   { "id": "2024-belpost-1.13", "file": "2024-belpost-1.13.jpg", "catalog": "2024-belpost-1.13", "city": "minsk", "year": 2024, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2024-1", "number": 13,
-    "title": {"ru": "Почтампт в Минске", "en": "Main Post Office in Minsk"},
+    "title": {"ru": "Почтамт в Минске", "en": "Main Post Office in Minsk"},
     "tags": ["glav-pochtampt"] },
 
   { "id": "2025-belpost-1.10", "file": "2025-belpost-1.10.jpg", "catalog": "2025-belpost-1.10", "city": "minsk", "year": 2025, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2025-1", "number": 10,
