@@ -31,10 +31,6 @@
     "title": { "ru": "Религиозные объекты", "en": "Religious sites" },
     "name": { "ru": "Религиозный объект", "en": "Religious site" }
   },
-  "building": {
-    "title": { "ru": "Здания", "en": "Buildings" },
-    "name": { "ru": "Здания", "en": "Building" }
-  },
   "banks": {
     "title": { "ru": "Банки", "en": "Banks" },
     "name": { "ru": "Банки", "en": "Banks" }
@@ -47,9 +43,17 @@
     "title": { "ru": "Музеи", "en": "Museums" },
     "name": { "ru": "Музеи", "en": "Museums" }
   },
+  "building": {
+    "title": { "ru": "Здания", "en": "Buildings" },
+    "name": { "ru": "Здания", "en": "Building" }
+  },
   "sport-object": {
     "title": { "ru": "Спортивные объекты", "en": "Sports facilities" },
     "name": { "ru": "Спортивные объекты", "en": "Sports facilities" }
+  },
+  "bridges": {
+    "title": { "ru": "Мосты", "en": "Bridges" },
+    "name": { "ru": "Мосты", "en": "Bridges" }
   },
   "monuments": {
     "title": { "ru": "Памятники и скульптуры", "en": "Monuments" },
@@ -62,10 +66,6 @@
   "stores": {
     "title": { "ru": "Магазины", "en": "Shops" },
     "name": { "ru": "Магазины", "en": "Shops" }
-  },
-  "bridges": {
-    "title": { "ru": "Мосты", "en": "Bridges" },
-    "name": { "ru": "Мосты", "en": "Bridges" }
   },
   "object": {
     "title": { "ru": "Объекты", "en": "Objects" },

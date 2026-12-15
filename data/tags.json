@@ -328,7 +328,7 @@
   },
   "restaurant-akvarium": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "building",
     "ru": "Ресторан Аквариум",
     "en": "Aquarium Restaurant",
     "coords": {
@@ -1652,7 +1652,7 @@
   },
   "konka": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "object",
     "ru": "Конка",
     "en": "horse-drawn tram"
   },
@@ -2459,8 +2459,8 @@
   "storonevich-s-pharmacy": {
     "city": "minsk",
     "type": "stores",
-    "ru": "Аптека Стороневича",
-    "en": "Storonevich’s Pharmacy"
+    "ru": "Аптека Староневича",
+    "en": "Staronevich’s Pharmacy"
   },
   "zalman-s-steam-powered-chemical-dye-works": {
     "city": "minsk",
@@ -2726,13 +2726,13 @@
   "platform-at-the-vilna-railway-station": {
     "city": "minsk",
     "type": "stations",
-    "ru": "перрон Виленского вокзала",
+    "ru": "Виленский вокзал (перрон)",
     "en": "platform at the Vilna railway station"
   },
   "dvorzhets-printing-and-lithography-establishment": {
     "city": "minsk",
     "type": "stores",
-    "ru": "типо-литография Дворжеца",
+    "ru": "Типо-литография Дворжеца",
     "en": "Dvorzhets Printing and Lithography Establishment",
     "coords": {
       "lat": 53.9019,
@@ -2742,7 +2742,7 @@
   "a-b-rudzikov-s-dental-office": {
     "city": "minsk",
     "type": "stores",
-    "ru": "зубоврачебный кабинет А. Б. Рудзицкого",
+    "ru": "Зубоврачебный кабинет А. Б. Рудзицкого",
     "en": "A. B. Rudzitsky’s dental office",
     "coords": {
       "lat": 53.9019,
@@ -2920,7 +2920,7 @@
   },
   "lower-market": {
     "city": "minsk",
-    "type": "urban-env",
+    "type": "areas",
     "ru": "Нижний Рынок",
     "en": "Lower Market",
     "coords": {
@@ -2937,7 +2937,8 @@
   "podgorny-lane": {
     "city": "minsk",
     "type": "street",
-    "ru": "Подгорный переулок",
+    "period": "pre-revolution",
+    "ru": "пер. Подгорный",
     "en": "Podgorny Lane"
   },
   "m-stornevich-s-pharmacy": {
@@ -2948,8 +2949,8 @@
   },
   "floating-bathhouse": {
     "city": "minsk",
-    "type": "object",
-    "ru": "плавучая купальня",
+    "type": "places",
+    "ru": "Плавучая купальня",
     "en": "floating bathhouse",
     "coords": {
       "lat": 53.9029,
@@ -2958,12 +2959,18 @@
   },
   "boat-landing": {
     "city": "minsk",
-    "type": "object",
-    "ru": "лодочная пристань",
-    "en": "boat landing",
+    "type": "places",
+    "ru": "Лодочная пристань",
+    "en": "Boat landing",
     "coords": {
       "lat": 53.9034,
       "lng": 27.56835
     }
+  },
+  "polish-cemetery": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "Польское кладбище",
+    "en": "Polish cemetery"
   }
 }

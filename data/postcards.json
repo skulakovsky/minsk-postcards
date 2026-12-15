@@ -437,7 +437,7 @@
 
   { "id": "7-1.54", "file": "7-1.54.jpg", "catalog": "7-1.54", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 1, "seriesId": "fialko-1", "number": 54,
     "title": {"ru": "Златогорский костел", "en": "Zlatogorsky Church"},
-    "tags": ["zlatogorsky-church", "zolotaya-gorka-st"] },
+    "tags": ["zlatogorsky-church", "zolotaya-gorka-st", "polish-cemetery"] },
 
   { "id": "7-1.55", "file": "7-1.55.jpg", "catalog": "7-1.55", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 1, "seriesId": "fialko-1", "number": 55,
     "title": {"ru": "Александровский сквер", "en": "Alexandrovsky Garden"},
@@ -1165,7 +1165,7 @@
 
   { "id": "7-4.76", "file": "7-4.76.jpg", "catalog": "7-4.76", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 76,
     "title": {"ru": "Гостиница Гарни", "en": "Garni Hotel"},
-    "tags": ["hotel-garni", "zakharievskaya", "m-stornevich-s-pharmacy"] },
+    "tags": ["hotel-garni", "zakharievskaya", "storonevich-s-pharmacy"] },
 
   { "id": "7-4.78", "file": "7-4.78.jpg", "catalog": "7-4.78", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 78,
     "title": {"ru": "Аквариум", "en": "Aquarium"},
@@ -1717,7 +1717,7 @@
 
   { "id": "9-2.16", "file": "9-2.16.jpg", "catalog": "9-2.16", "city": "minsk", "year": 1910, "publisher": "ruderman-ay", "series": 2, "seriesId": "ruderman-ay-2", "number": 16,
     "title": {"ru": "Златогорский костел", "en": "Zlatogorsky Church"},
-    "tags": ["zlatogorsky-church", "zolotaya-gorka-st"] },
+    "tags": ["zlatogorsky-church", "zolotaya-gorka-st", "polish-cemetery"] },
 
   { "id": "9-2.17", "file": "9-2.17.jpg", "catalog": "9-2.17", "city": "minsk", "year": 1910, "publisher": "ruderman-ay", "series": 2, "seriesId": "ruderman-ay-2", "number": 17,
     "title": {"ru": "Юрьевская улица", "en": "Yuryevskaya Street"},
@@ -1801,7 +1801,7 @@
 
   { "id": "4-2.46", "file": "4-2.46.jpg", "catalog": "4-2.46", "city": "minsk", "year": 1900, "publisher": "rozovsky", "series": 2, "seriesId": "rozovsky-2", "number": 46,
     "title": {"ru": "Польское кладбище", "en": "Polish Cemetery"},
-    "tags": ["zlatogorsky-church", "zolotaya-gorka-st"] },
+    "tags": ["zlatogorsky-church", "zolotaya-gorka-st", "polish-cemetery"] },
 
   { "id": "4-2.49", "file": "4-2.49.jpg", "catalog": "4-2.49", "city": "minsk", "year": 1900, "publisher": "rozovsky", "series": 2, "seriesId": "rozovsky-2", "number": 49,
     "title": {"ru": "Министерская гимназия", "en": "Ministry Gymnasium"},
@@ -1893,7 +1893,7 @@
 
   { "id": "1-16.8", "file": "1-16.8.jpg", "catalog": "1-16.8", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 16, "seriesId": "kaplan-16", "number": 8,
     "title": {"ru": "Златогорский костел", "en": "Zlatogorsky Church"},
-    "tags": ["zlatogorsky-church", "zolotaya-gorka-st"] },
+    "tags": ["zlatogorsky-church", "zolotaya-gorka-st", "polish-cemetery"] },
 
   { "id": "1-16.11", "file": "1-16.11.jpg", "catalog": "1-16.11", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 16, "seriesId": "kaplan-16", "number": 11,
     "title": {"ru": "Государственный банк", "en": "State Bank"},
@@ -1929,7 +1929,7 @@
 
   { "id": "1-15.2", "file": "1-15.2.jpg", "catalog": "1-15.2", "city": "minsk", "year": 1918, "publisher": "kaplan", "series": 15, "seriesId": "kaplan-15", "number": 2,
     "title": {"ru": "Златогорский костел", "en": "Zlatogorsky Church"},
-    "tags": ["zlatogorsky-church", "zolotaya-gorka-st"] },
+    "tags": ["zlatogorsky-church", "zolotaya-gorka-st", "polish-cemetery"] },
 
   { "id": "1-5.1", "file": "1-5.1.jpg", "catalog": "1-5.1", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 5, "seriesId": "kaplan-5", "number": 1,
     "title": {"ru": "Вид на город", "en": "View of the city"},
@@ -3437,7 +3437,7 @@
 
   { "id": "7-6.11", "file": "7-6.11.jpg", "catalog": "7-6.11", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 6, "seriesId": "fialko-6", "number": 11,
     "title": {"ru": "Златогорский костел", "en": "Zlatogorsk Church"},
-    "tags": ["zolotaya-gorka-st", "zlatogorsky-church"] },
+    "tags": ["zolotaya-gorka-st", "zlatogorsky-church", "polish-cemetery"] },
 
   { "id": "7-6.14", "file": "7-6.14.jpg", "catalog": "7-6.14", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 6, "seriesId": "fialko-6", "number": 14,
     "title": {"ru": "Общественное собрание", "en": "Public Meeting"},
@@ -3557,7 +3557,7 @@
 
   { "id": "7-10.48", "file": "7-10.48.jpg", "catalog": "7-10.48", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 10, "seriesId": "fialko-10", "number": 48,
     "title": {"ru": "Златогорский костел", "en": "Zlatogorsk Church"},
-    "tags": ["zlatogorsky-church", "zolotaya-gorka-st"] },
+    "tags": ["zlatogorsky-church", "zolotaya-gorka-st", "polish-cemetery"] },
 
   { "id": "7-10.49", "file": "7-10.49.jpg", "catalog": "7-10.49", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 10, "seriesId": "fialko-10", "number": 49,
     "title": {"ru": "Министерская женская гимназия", "en": "Ministerial Gymnasium for Girls"},
