@@ -2975,7 +2975,7 @@
   },
   "khaikin-s-jewish-school-serpukhovskaya": {
     "city": "minsk",
-    "type": "street",
+    "type": "education",
     "ru": "Еврейское училище Хайкина (Серпуховская)",
     "en": "Khaikin’s Jewish School (Serpukhovskaya)",
     "coords": {
@@ -2996,7 +2996,7 @@
   "skobelevskaya-podgornaya-intersection": {
     "city": "minsk",
     "type": "places",
-    "ru": "перекресток Скобелевская-Подгорная",
+    "ru": "угол Подгорная - Скобелевская",
     "en": "Skobelevskaya–Podgornaya intersection"
   },
   "khaikin-s-jewish-school": {
@@ -3014,13 +3014,13 @@
   "zakharyevskaya-skobelevskaya-intersection": {
     "city": "minsk",
     "type": "places",
-    "ru": "перекресток Захарьевская-Скобелевская",
+    "ru": "угол Захарьевская - Скобелевская",
     "en": "Zakharyevskaya–Skobelevskaya intersection"
   },
   "petropavlovskaya-zakharyevskaya-intersection": {
     "city": "minsk",
     "type": "places",
-    "ru": "перекресток Петропавловская-Захарьевская",
+    "ru": "угол Захарьевская - Петропвловская",
     "en": "Petropavlovskaya–Zakharyevskaya intersection"
   },
   "district-court": {
@@ -3032,7 +3032,7 @@
   "gubernatorskaya-zakharyevskaya-intersection": {
     "city": "minsk",
     "type": "places",
-    "ru": "перекресток Губернаторская-Захарьевская",
+    "ru": "угол Захарьевская - Губернаторская",
     "en": "Gubernatorskaya–Zakharyevskaya intersection"
   },
   "3rd-jewish-school-for-girls": {
