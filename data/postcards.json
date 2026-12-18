@@ -4105,5 +4105,345 @@
 
   { "id": "2005-belpost-1.08", "file": "2005-belpost-1.08.jpg", "catalog": "2005-belpost-1.08", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 8,
     "title": {"ru": "Троицкое предместье", "en": "Trinity Suburb"},
-    "tags": ["troitskoe-suburb", "river-svisloch"] }
+    "tags": ["troitskoe-suburb", "river-svisloch"] },
+
+  { "id": "2-4.1", "file": "2-4.1.jpg", "catalog": "2-4.1", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 4, "seriesId": "rubinstein-4", "number": 1,
+    "title": {"ru": "Костел на Золотой Горке", "en": "Church on Zolotaya Gorka"},
+    "tags": ["zlatogorsky-church", "zolotaya-gorka-st"] },
+
+  { "id": "1-16.7", "file": "1-16.7.jpg", "catalog": "1-16.7", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 16, "seriesId": "kaplan-16", "number": 7,
+    "title": {"ru": "Общественное собрание", "en": "Public assembly"},
+    "tags": ["public-sobranie", "skobelevskaya"] },
+
+  { "id": "1-16.13", "file": "1-16.13.jpg", "catalog": "1-16.13", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 16, "seriesId": "kaplan-16", "number": 13,
+    "title": {"ru": "Мужская гимназия", "en": "Boys' Gymnasium"},
+    "tags": ["muzhskaya-gimnasia", "gubernatorskaya"] },
+
+  { "id": "14-1.3", "file": "14-1.3.jpg", "catalog": "14-1.3", "city": "minsk", "year": 1910, "publisher": "efimov", "series": 1, "seriesId": "efimov-1", "number": 3,
+    "title": {"ru": "Подгорная улица", "en": "Podgornaya Street"},
+    "tags": ["podgornaya-st"] },
+
+  { "id": "5-2.9", "file": "5-2.9.jpg", "catalog": "5-2.9", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 2, "seriesId": "neiman-2", "number": 9,
+    "title": {"ru": "Захарьевская улица", "en": "Zakharyevskaya Street"},
+    "tags": ["zakharievskaya", "hotel-odessa"] },
+
+  { "id": "7-1.83", "file": "7-1.83.jpg", "catalog": "7-1.83", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 1, "seriesId": "fialko-1", "number": 83,
+    "title": {"ru": "Гимназия Рейман", "en": "Reiman Gymnasium"},
+    "tags": ["reiman-gimnasium", "mikhailovskaya-st"] },
+
+  { "id": "7-1.95", "file": "7-1.95.jpg", "catalog": "7-1.95", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 1, "seriesId": "fialko-1", "number": 95,
+    "title": {"ru": "Городской театр", "en": "City Theater"},
+    "tags": ["city-theater", "petropavlovskaya"] },
+
+  { "id": "7-1.88a", "file": "7-1.88a.jpg", "catalog": "7-1.88a", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 1, "seriesId": "fialko-1", "number": "88a",
+    "title": {"ru": "Преображенская улица", "en": "Preobrazhenskaya Street"},
+    "tags": ["preobrazhenskaya", "hotel-machis"] },
+
+  { "id": "7-4.63", "file": "7-4.63.jpg", "catalog": "7-4.63", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 63,
+    "title": {"ru": "Мужская гимназия", "en": "Boys' Gymnasium"},
+    "tags": ["muzhskaya-gimnasia", "gubernatorskaya"] },
+
+  { "id": "7-4.64", "file": "7-4.64.jpg", "catalog": "7-4.64", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 64,
+    "title": {"ru": "Захарьевская улица", "en": "Zakharievskaya St."},
+    "tags": ["zakharievskaya", "hotel-viktoria", "hotel-libau"] },
+
+  { "id": "7-4.80", "file": "7-4.80.jpg", "catalog": "7-4.80", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 80,
+    "title": {"ru": "Польский банк", "en": "Polish bank"},
+    "tags": ["mutual-credit-society-polish-bank", "zakharievskaya"] },
+
+  { "id": "7-4.91", "file": "7-4.91.jpg", "catalog": "7-4.91", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 91,
+    "title": {"ru": "Красный Крест и Подгорная ул.", "en": "Red Cross and Podgornaya St."},
+    "tags": ["redcross-office", "podgornaya-st"] },
+
+  { "id": "7-4.110", "file": "7-4.110.jpg", "catalog": "7-4.110", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 110,
+    "title": {"ru": "Гостиница Европа", "en": "Hotel Europa"},
+    "tags": ["hotel-europa"] },
+
+  { "id": "7-6.18", "file": "7-6.18.jpg", "catalog": "7-6.18", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 6, "seriesId": "fialko-6", "number": 18,
+    "title": {"ru": "Тюремный замок", "en": "Prison Castle"},
+    "tags": ["prison", "memorial-chapel-for-the-benefit-of-prisoners-children", "tiuremnaya-st"] },
+
+  { "id": "7-6.32", "file": "7-6.32.jpg", "catalog": "7-6.32", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 6, "seriesId": "fialko-6", "number": 32,
+    "title": {"ru": "Захарьевская улица", "en": "Zakharievskaya St."},
+    "tags": ["zakharievskaya", "descent-toward-the-realschule"] },
+
+  { "id": "7-7.9", "file": "7-7.9.jpg", "catalog": "7-7.9", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 7, "seriesId": "fialko-7", "number": 9,
+    "title": {"ru": "Государственный банк", "en": "State Bank"},
+    "tags": ["bank-gos", "podgornaya-st"] },
+
+  { "id": "7-7.17", "file": "7-7.17.jpg", "catalog": "7-7.17", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 7, "seriesId": "fialko-7", "number": 17,
+    "title": {"ru": "Главная аллея Губернаторского сада", "en": "Main Avenue of the Governor’s Garden"},
+    "tags": ["gorodskoy-sad", "city-garden-walkway"] },
+
+  { "id": "7-7.21", "file": "7-7.21.jpg", "catalog": "7-7.21", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 7, "seriesId": "fialko-7", "number": 21,
+    "title": {"ru": "Мужская гимназия", "en": "Boys' Gymnasium"},
+    "tags": ["muzhskaya-gimnasia", "gubernatorskaya"] },
+
+  { "id": "7-7.30", "file": "7-7.30.jpg", "catalog": "7-7.30", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 7, "seriesId": "fialko-7", "number": 30,
+    "title": {"ru": "Захарьевская улица", "en": "Zakharievskaya St."},
+    "tags": ["konka", "zakharievskaya", "consumers-society-for-employees-of-the-l-r-railway"] },
+
+  { "id": "7-9.206", "file": "7-9.206.jpg", "catalog": "7-9.206", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 9, "seriesId": "fialko-9", "number": 206,
+    "title": {"ru": "Мужская гимназия", "en": "Boys' Gymnasium"},
+    "tags": ["muzhskaya-gimnasia", "gubernatorskaya"] },
+
+  { "id": "7-9.209", "file": "7-9.209.jpg", "catalog": "7-9.209", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 9, "seriesId": "fialko-9", "number": 209,
+    "title": {"ru": "Преображенская улица", "en": "Preobrazhenskaya St."},
+    "tags": ["preobrazhenskaya"] },
+
+  { "id": "7-9.210", "file": "7-9.210.jpg", "catalog": "7-9.210", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 9, "seriesId": "fialko-9", "number": 210,
+    "title": {"ru": "Соборная площадь", "en": "Cathedral Square"},
+    "tags": ["sobornaya-square"] },
+
+  { "id": "7-9.214", "file": "7-9.214.jpg", "catalog": "7-9.214", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 9, "seriesId": "fialko-9", "number": 214,
+    "title": {"ru": "Соборная площадь", "en": "Cathedral Square"},
+    "tags": ["alexander-skwer", "foma-akvinsky-monastery", "preobrazhenskaya", "sobornaya-square"] },
+
+  { "id": "7-9.216", "file": "7-9.216.jpg", "catalog": "7-9.216", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 9, "seriesId": "fialko-9", "number": 216,
+    "title": {"ru": "Скобелевская улица", "en": "Skobelevskaya St."},
+    "tags": ["public-sobranie"] },
+
+  { "id": "7-9.217", "file": "7-9.217.jpg", "catalog": "7-9.217", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 9, "seriesId": "fialko-9", "number": 217,
+    "title": {"ru": "Серпуховская ул. и Реальное училище", "en": "Serpukhovskaya St. and the Realschule (Real School)"},
+    "tags": ["serpuhovskaya-st", "khaikin-s-jewish-school-serpukhovskaya"] },
+
+  { "id": "1-5.12", "file": "1-5.12.jpg", "catalog": "1-5.12", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 5, "seriesId": "kaplan-5", "number": 12, "loan": true,
+    "title": {"ru": "Каток", "en": "Skating rink"},
+    "tags": ["skating-rink", "gorodskoy-sad"] },
+
+  { "id": "1-9.1", "file": "1-9.1.jpg", "catalog": "1-9.1", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 9, "seriesId": "kaplan-9", "number": 1, "loan": true,
+    "title": {"ru": "Вид на город", "en": "View of the city of Minsk"},
+    "tags": ["general-view", "upper-town", "alexandrovsky-bridge"] },
+
+  { "id": "1-9.11", "file": "1-9.11.jpg", "catalog": "1-9.11", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 9, "seriesId": "kaplan-9", "number": 11, "loan": true,
+    "title": {"ru": "Александровский сквер", "en": "Alexandrovsky Garden"},
+    "tags": ["alexander-skwer", "alexander-fountain"] },
+
+  { "id": "1-9.12", "file": "1-9.12.jpg", "catalog": "1-9.12", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 9, "seriesId": "kaplan-9", "number": 12, "loan": true,
+    "title": {"ru": "Каток", "en": "Skating rink"},
+    "tags": ["skating-rink", "gorodskoy-sad"] },
+
+  { "id": "3-3.3", "file": "3-3.3.jpg", "catalog": "3-3.3", "city": "minsk", "year": 1900, "publisher": "epstein", "series": 3, "seriesId": "epstein-3", "number": 3,
+    "title": {"ru": "Набережная", "en": "Embankment"},
+    "tags": ["river-svisloch"] },
+
+  { "id": "6-1.3", "file": "6-1.3.jpg", "catalog": "6-1.3", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 1, "seriesId": "shapiro-1", "number": 3, "loan": true,
+    "title": {"ru": "Губернаторская улица", "en": "Gubernatorskaya Street"},
+    "tags": ["gubernatorskaya"] },
+
+  { "id": "6-2.1", "file": "6-2.1.jpg", "catalog": "6-2.1", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 2, "seriesId": "shapiro-2", "number": 1, "loan": true,
+    "title": {"ru": "Вокзал Либаво-Роменской железной дороги", "en": "Libau-Romny Railway Station"},
+    "tags": ["vilenski-railway-station", "platform-at-the-vilna-railway-station"] },
+
+  { "id": "6-2.13", "file": "6-2.13.jpg", "catalog": "6-2.13", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 2, "seriesId": "shapiro-2", "number": 13, "loan": true,
+    "title": {"ru": "Трек", "en": "Cycle track"},
+    "tags": ["bicycle-track", "gorodskoy-sad"] },
+
+  { "id": "6-3.1", "file": "6-3.1.jpg", "catalog": "6-3.1", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 3, "seriesId": "shapiro-3", "number": 1, "loan": true,
+    "title": {"ru": "Вокзал Либаво-Роменской железной дороги", "en": "Libau-Romny Railway Station"},
+    "tags": ["vilenski-railway-station", "platform-at-the-vilna-railway-station"] },
+
+  { "id": "6-3.2", "file": "6-3.2.jpg", "catalog": "6-3.2", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 3, "seriesId": "shapiro-3", "number": 2, "loan": true,
+    "title": {"ru": "Дом синдиката «Общества сельского хозяйства»", "en": "Building of the Syndicate of the \"Agricultural Society\""},
+    "tags": ["zakharievskaya", "syndicate", "agriculture-comm"] },
+
+  { "id": "6-3.5", "file": "6-3.5.jpg", "catalog": "6-3.5", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 3, "seriesId": "shapiro-3", "number": 5, "loan": true,
+    "title": {"ru": "Гостиница Париж", "en": "Hotel Paris"},
+    "tags": ["hotel-paris", "petropavlovskaya-zakharyevskaya-intersection"] },
+
+  { "id": "6-3.6", "file": "6-3.6.jpg", "catalog": "6-3.6", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 3, "seriesId": "shapiro-3", "number": 6, "loan": true,
+    "title": {"ru": "Преображенская улица", "en": "Preobrazhenskaya Street"},
+    "tags": ["preobrazhenskaya", "hotel-spb"] },
+
+  { "id": "1-11.2", "file": "1-11.2.jpg", "catalog": "1-11.2", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 11, "seriesId": "kaplan-11", "number": 2,
+    "title": {"ru": "Городской театр", "en": "City Theater"},
+    "tags": ["city-theater", "petropavlovskaya"] },
+
+  { "id": "1-16.2", "file": "1-16.2.jpg", "catalog": "1-16.2", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 16, "seriesId": "kaplan-16", "number": 2, "loan": true,
+    "title": {"ru": "Городской театр", "en": "City Theater"},
+    "tags": ["petropavlovskaya", "city-theater"] },
+
+  { "id": "10-1.40", "file": "10-1.40.jpg", "catalog": "10-1.40", "city": "minsk", "year": 1910, "publisher": "ruderman", "series": 1, "seriesId": "ruderman-1", "number": 40, "loan": true,
+    "title": {"ru": "Государственный Банк", "en": "State Bank"},
+    "tags": ["bank-gos", "podgornaya-st"] },
+
+  { "id": "10-1.41", "file": "10-1.41.jpg", "catalog": "10-1.41", "city": "minsk", "year": 1910, "publisher": "ruderman", "series": 1, "seriesId": "ruderman-1", "number": 41, "loan": true,
+    "title": {"ru": "Брестский вокзал", "en": "Brest Railway Station"},
+    "tags": ["alexander-railway-station"] },
+
+  { "id": "10-1.44", "file": "10-1.44.jpg", "catalog": "10-1.44", "city": "minsk", "year": 1910, "publisher": "ruderman", "series": 1, "seriesId": "ruderman-1", "number": 44, "loan": true,
+    "title": {"ru": "Окружной суд", "en": "District Court"},
+    "tags": ["district-court", "konka", "government-offices", "alexander-skwer"] },
+
+  { "id": "10-1.57", "file": "10-1.57.jpg", "catalog": "10-1.57", "city": "minsk", "year": 1910, "publisher": "ruderman", "series": 1, "seriesId": "ruderman-1", "number": 57, "loan": true,
+    "title": {"ru": "Костел", "en": "Cathedral"},
+    "tags": ["mariinsky-church"] },
+
+  { "id": "13-1.26-26", "file": "13-1.26-26.jpg", "catalog": "13-1.26-26", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 1, "seriesId": "st-eugenia-1", "number": "26-26", "loan": true,
+    "title": {"ru": "Угол Захарьевской и Губернаторской", "en": "The corner of Zakharyevskaya and Gubernatorskaya streets"},
+    "tags": ["zakharievskaya", "gubernatorskaya", "gubernatorskaya-zakharyevskaya-intersection"] },
+
+  { "id": "13-1.27-10", "file": "13-1.27-10.jpg", "catalog": "13-1.27-10", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 1, "seriesId": "st-eugenia-1", "number": "27-10", "loan": true,
+    "title": {"ru": "Военный госпиталь", "en": "Military Hospital"},
+    "tags": ["hospital-st", "military-hospital"] },
+
+  { "id": "13-1.41-06", "file": "13-1.41-06.jpg", "catalog": "13-1.41-06", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 1, "seriesId": "st-eugenia-1", "number": "41-06", "loan": true,
+    "title": {"ru": "3-е Женское Еврейское училище", "en": "3rd Jewish School for Girls"},
+    "tags": ["3rd-jewish-school-for-girls"] },
+
+  { "id": "13-1.51-87", "file": "13-1.51-87.jpg", "catalog": "13-1.51-87", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 1, "seriesId": "st-eugenia-1", "number": "51-87", "loan": true,
+    "title": {"ru": "Костел на Золотой Горке", "en": "Church on Zolotaya Gorka"},
+    "tags": ["zlatogorsky-church", "zolotaya-gorka-st"] },
+
+  { "id": "13-2.41-02", "file": "13-2.41-02.jpg", "catalog": "13-2.41-02", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 2, "seriesId": "st-eugenia-2", "number": "41-02", "loan": true,
+    "title": {"ru": "Захарьевская улица", "en": "Zakharyevskaya Street"},
+    "tags": ["zakharievskaya"] },
+
+  { "id": "13-2.41-03", "file": "13-2.41-03.jpg", "catalog": "13-2.41-03", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 2, "seriesId": "st-eugenia-2", "number": "41-03", "loan": true,
+    "title": {"ru": "Кафедральный Костел", "en": "Cathedral"},
+    "tags": ["mariinsky-church"] },
+
+  { "id": "14-1.2", "file": "14-1.2.jpg", "catalog": "14-1.2", "city": "minsk", "year": 1910, "publisher": "efimov", "series": 1, "seriesId": "efimov-1", "number": 2, "loan": true,
+    "title": {"ru": "Губернаторская улица", "en": "Gubernatorskaya Street"},
+    "tags": ["gubernatorskaya"] },
+
+  { "id": "14-1.11", "file": "14-1.11.jpg", "catalog": "14-1.11", "city": "minsk", "year": 1910, "publisher": "efimov", "series": 1, "seriesId": "efimov-1", "number": 11, "loan": true,
+    "title": {"ru": "Общественный клуб. Угол Скобелевской и Подгорной", "en": "Public Club. Corner of Skobelevskaya and Podgornaya streets"},
+    "tags": ["public-sobranie", "skobelevskaya", "podgornaya-st", "skobelevskaya-podgornaya-intersection"] },
+
+  { "id": "15-1.12", "file": "15-1.12.jpg", "catalog": "15-1.12", "city": "minsk", "year": 1910, "publisher": "tovarishchestvo-kp", "series": 1, "seriesId": "tovarishchestvo-kp-1", "number": 12,
+    "title": {"ru": "Хоральная еврейская синагога", "en": "Choral Synagogue"},
+    "tags": ["choral-synagogue", "serpuhovskaya-st"] },
+
+  { "id": "15-1.15", "file": "15-1.15.jpg", "catalog": "15-1.15", "city": "minsk", "year": 1910, "publisher": "tovarishchestvo-kp", "series": 1, "seriesId": "tovarishchestvo-kp-1", "number": 15,
+    "title": {"ru": "Памятник Императору Александру II", "en": "Monument to Emperor Alexander II"},
+    "tags": ["alexander-ii-monument", "cathedral-garden"] },
+
+  { "id": "5-1.2", "file": "5-1.2.jpg", "catalog": "5-1.2", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 1, "seriesId": "neiman-1", "number": 2, "loan": true,
+    "title": {"ru": "Губернаторская улица", "en": "Gubernatorskaya Street"},
+    "tags": ["gubernatorskaya", "apteka-sliozberga", "hotel-nord"] },
+
+  { "id": "5-2.1", "file": "5-2.1.jpg", "catalog": "5-2.1", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 2, "seriesId": "neiman-2", "number": 1, "loan": true,
+    "title": {"ru": "Женская гимназия", "en": "Girls' Gymnasium"},
+    "tags": ["preobrazhenskaya", "ministry-gimnasium"] },
+
+  { "id": "5-2.2", "file": "5-2.2.jpg", "catalog": "5-2.2", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 2, "seriesId": "neiman-2", "number": 2, "loan": true,
+    "title": {"ru": "Коммерческое училище", "en": "Commercial School"},
+    "tags": ["commerce-uchilische", "vasilievsky-per"] },
+
+  { "id": "7-1.101", "file": "7-1.101.jpg", "catalog": "7-1.101", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 1, "seriesId": "fialko-1", "number": 101, "loan": true,
+    "title": {"ru": "Аллея любви в Губернаторском саду", "en": "Alley of Love in the Governor’s Garden"},
+    "tags": ["city-garden-walkway", "gorodskoy-sad"] },
+
+  { "id": "7-3.108", "file": "7-3.108.jpg", "catalog": "7-3.108", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 3, "seriesId": "fialko-3", "number": 108, "loan": true,
+    "title": {"ru": "улица Ново-Московская", "en": "Novo-Moskovskaya Street"},
+    "tags": ["novomoskovskaya-st"] },
+
+  { "id": "7-4.67", "file": "7-4.67.jpg", "catalog": "7-4.67", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 67, "loan": true,
+    "title": {"ru": "Трек", "en": "Cycle track"},
+    "tags": ["bicycle-track", "gorodskoy-sad"] },
+
+  { "id": "7-4.86", "file": "7-4.86.jpg", "catalog": "7-4.86", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 86,
+    "title": {"ru": "Александровский сквер", "en": "Alexandrovsky Garden"},
+    "tags": ["alexander-skwer", "alexander-fountain"] },
+
+  { "id": "7-4.126", "file": "7-4.126.jpg", "catalog": "7-4.126", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 4, "seriesId": "fialko-4", "number": 126, "loan": true,
+    "title": {"ru": "Еврейское Реальное училище Хайкина", "en": "Khaikin’s Jewish Realschule"},
+    "tags": ["khaikin-s-jewish-school"] },
+
+  { "id": "7-5.36", "file": "7-5.36.jpg", "catalog": "7-5.36", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 5, "seriesId": "fialko-5", "number": 36, "loan": true,
+    "title": {"ru": "Общественный клуб", "en": "Public Assmembly"},
+    "tags": ["public-sobranie", "skobelevskaya", "alexander-skwer"] },
+
+  { "id": "7-5.38", "file": "7-5.38.jpg", "catalog": "7-5.38", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 5, "seriesId": "fialko-5", "number": 38, "loan": true,
+    "title": {"ru": "Дом Архиеерея", "en": "The Bishop’s House"},
+    "tags": ["arhiereisky-dom", "city-museum"] },
+
+  { "id": "7-6.13", "file": "7-6.13.jpg", "catalog": "7-6.13", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 6, "seriesId": "fialko-6", "number": 13,
+    "title": {"ru": "Александровская улица и завод Леккерта", "en": "Aleksandrovskaya Street and the Lekkert Factory"},
+    "tags": ["alexandrovskaya-st", "lekkert-plant"] },
+
+  { "id": "7-7.8", "file": "7-7.8.jpg", "catalog": "7-7.8", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 7, "seriesId": "fialko-7", "number": 8, "loan": true,
+    "title": {"ru": "Губернаторская улица", "en": "Gubernatorskaya Street"},
+    "tags": ["gubernatorskaya", "hotel-europa"] },
+
+  { "id": "7-7.27", "file": "7-7.27.jpg", "catalog": "7-7.27", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 7, "seriesId": "fialko-7", "number": 27, "loan": true,
+    "title": {"ru": "Присутственные места", "en": "Government offices"},
+    "tags": ["government-offices", "cathedral-garden"] },
+
+  { "id": "7-10.34", "file": "7-10.34.jpg", "catalog": "7-10.34", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 10, "seriesId": "fialko-10", "number": 34, "loan": true,
+    "title": {"ru": "Памятник Императору Александру II", "en": "Monument to Emperor Alexander II"},
+    "tags": ["cathedral-garden", "alexander-ii-monument"] },
+
+  { "id": "7-10.40", "file": "7-10.40.jpg", "catalog": "7-10.40", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 10, "seriesId": "fialko-10", "number": 40, "loan": true,
+    "title": {"ru": "Полицейская улица", "en": "Police Street"},
+    "tags": ["policeyskaya-st"] },
+
+  { "id": "7-11.46", "file": "7-11.46.jpg", "catalog": "7-11.46", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 11, "seriesId": "fialko-11", "number": 46, "loan": true,
+    "title": {"ru": "Река Свислочь", "en": "Svislach River"},
+    "tags": ["river-svisloch", "gorodskoy-sad", "boat-landing"] },
+
+  { "id": "8-1.2", "file": "8-1.2.jpg", "catalog": "8-1.2", "city": "minsk", "year": 1910, "publisher": "noblesse", "series": 1, "seriesId": "noblesse-1", "number": 2, "loan": true,
+    "title": {"ru": "Виленский вокзал", "en": "Vilensky Railway Station"},
+    "tags": ["vilenski-railway-station", "platform-at-the-vilna-railway-station"] },
+
+  { "id": "8-1.5", "file": "8-1.5.jpg", "catalog": "8-1.5", "city": "minsk", "year": 1910, "publisher": "noblesse", "series": 1, "seriesId": "noblesse-1", "number": 5, "loan": true,
+    "title": {"ru": "Захарьевская улица", "en": "Zakharyevskaya Street"},
+    "tags": ["zakharievskaya", "alexander-skwer", "zakharyevskaya-skobelevskaya-intersection"] },
+
+  { "id": "8-1.7", "file": "8-1.7.jpg", "catalog": "8-1.7", "city": "minsk", "year": 1910, "publisher": "noblesse", "series": 1, "seriesId": "noblesse-1", "number": 7, "loan": true,
+    "title": {"ru": "Захарьевская улица", "en": "Zakharyevskaya Street"},
+    "tags": ["zakharievskaya", "descent-toward-the-realschule", "realnoe-uchilische"] },
+
+  { "id": "8-1.8", "file": "8-1.8.jpg", "catalog": "8-1.8", "city": "minsk", "year": 1910, "publisher": "noblesse", "series": 1, "seriesId": "noblesse-1", "number": 8, "loan": true,
+    "title": {"ru": "Трек", "en": "Cycle track"},
+    "tags": ["bicycle-track", "gorodskoy-sad"] },
+
+  { "id": "9-2.25", "file": "9-2.25.jpg", "catalog": "9-2.25", "city": "minsk", "year": 1910, "publisher": "ruderman-ay", "series": 2, "seriesId": "ruderman-ay-2", "number": 25, "loan": true,
+    "title": {"ru": "Северный банк", "en": "Northern Bank"},
+    "tags": ["bank-severny", "preobrazhenskaya", "foma-akvinsky-monastery", "cathedral-garden"] },
+
+  { "id": "16-1.18", "file": "16-1.18.jpg", "catalog": "16-1.18", "city": "minsk", "year": 1914, "publisher": "suvorin", "series": 1, "seriesId": "suvorin-1", "number": 18,
+    "title": {"ru": "Серпуховская улица", "en": "Serpukhovskaya Street"},
+    "tags": ["serpuhovskaya-st"] },
+
+  { "id": "16-2.7", "file": "16-2.7.jpg", "catalog": "16-2.7", "city": "minsk", "year": 1915, "publisher": "suvorin", "series": 2, "seriesId": "suvorin-2", "number": 7, "loan": true,
+    "title": {"ru": "Школьная улица и синагога", "en": "Shkolnaya Street and the Synagogue"},
+    "tags": ["shkolnaya-st", "cold-synagogue", "a-z-tsarfin-s-cloth-and-textile-trade"] },
+
+  { "id": "16-2.13", "file": "16-2.13.jpg", "catalog": "16-2.13", "city": "minsk", "year": 1915, "publisher": "suvorin", "series": 2, "seriesId": "suvorin-2", "number": 13, "loan": true,
+    "title": {"ru": "Богадельная улица", "en": "Bogadelnya Street"},
+    "tags": ["bogadelnaya", "pro-gymnasium-on-bogadelnaya"] },
+
+  { "id": "16-3.3", "file": "16-3.3.jpg", "catalog": "16-3.3", "city": "minsk", "year": 1916, "publisher": "suvorin", "series": 3, "seriesId": "suvorin-3", "number": 3, "loan": true,
+    "title": {"ru": "Архиеерейский дом", "en": "The Bishop’s House"},
+    "tags": ["arhiereisky-dom", "skobelevskaya"] },
+
+  { "id": "11-1.3", "file": "11-1.3.jpg", "catalog": "11-1.3", "city": "minsk", "year": 1918, "publisher": "herman-poy", "series": 1, "seriesId": "herman-poy-1", "number": 3, "loan": true,
+    "title": {"ru": "Памятник Императору Александру II", "en": "Monument to Emperor Alexander II"},
+    "tags": ["alexander-ii-monument", "cathedral-garden"] },
+
+  { "id": "12-1.9", "file": "12-1.9.jpg", "catalog": "12-1.9", "city": "minsk", "year": 1918, "publisher": "makowski", "series": 1, "seriesId": "makowski-1", "number": 9, "loan": true,
+    "title": {"ru": "Дом синдиката «Общества сельского хозяйства»", "en": "Building of the Syndicate of the \"Agricultural Society\""},
+    "tags": ["syndicate", "zakharievskaya", "konka", "agriculture-comm"] },
+
+  { "id": "12-2.8", "file": "12-2.8.jpg", "catalog": "12-2.8", "city": "minsk", "year": 1918, "publisher": "makowski", "series": 2, "seriesId": "makowski-2", "number": 8, "loan": true,
+    "title": {"ru": "Здание общества взаимного кредита", "en": "Mutual Credit Society Building"},
+    "tags": ["mutual-credit-society-polish-bank", "zakharievskaya"] },
+
+  { "id": "21-2.3", "file": "21-2.3.jpg", "catalog": "21-2.3", "city": "minsk", "year": 1918, "publisher": "bodeker-berlin", "series": 2, "seriesId": "bodeker-berlin-2", "number": 3, "loan": true,
+    "title": {"ru": "Захарьевская улица", "en": "Zakharyevskaya Street"},
+    "tags": ["zakharievskaya", "konka"] },
+
+  { "id": "21-2.7", "file": "21-2.7.jpg", "catalog": "21-2.7", "city": "minsk", "year": 1918, "publisher": "bodeker-berlin", "series": 2, "seriesId": "bodeker-berlin-2", "number": 7, "loan": true,
+    "title": {"ru": "Губернаторская улица", "en": "Gubernatorskaya Street"},
+    "tags": ["gubernatorskaya", "konka", "gurvich-s-tableware-and-tobacco-trade"] },
+
+  { "id": "22-1.2", "file": "22-1.2.jpg", "catalog": "22-1.2", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 1, "seriesId": "photo-postcards-1", "number": 2, "loan": true,
+    "title": {"ru": "Театр", "en": "Theater"},
+    "tags": ["city-theater", "petropavlovskaya"] },
+
+  { "id": "21-3.8", "file": "21-3.8.jpg", "catalog": "21-3.8", "city": "minsk", "year": 1918, "publisher": "bodeker-berlin", "series": 3, "seriesId": "bodeker-berlin-3", "number": 8, "loan": true,
+    "title": {"ru": "Церковь Святого Духа", "en": "Church of the Holy Spirit"},
+    "tags": ["kozma-demyanovsky-per", "holy-spirit-church"] }
 ]

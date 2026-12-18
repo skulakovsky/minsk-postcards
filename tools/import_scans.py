@@ -40,8 +40,9 @@ DATA = ROOT / "data"
 SCANS = ROOT / "scans"
 NAME_RE = re.compile(r"^(\d{4})-([a-z0-9][a-z0-9-]*?)-(\d+)\.(\d+[a-z]?)$")
 BACK_RE = re.compile(r"^(\d{4})-([a-z0-9][a-z0-9-]*?)-(\d+)\.00-back$")
-# Russian Empire postcards use catalog names: PUBLISHER.SERIES.NUMBER as "1-14.5" (back: "1-14.00-back")
-CAT_RE = re.compile(r"^(\d+)-(\d+)\.(\d+[a-z]?)$")
+# Russian Empire postcards (before 1918) use catalog names PUBLISHER_ID-SERIES.NUMBER, e.g. "1-14.5"
+# (back: "1-14.00-back"). NUMBER is a digit string "5", a digit with a letter "73a", or a double number "26-12".
+CAT_RE = re.compile(r"^(\d+)-(\d+)\.(\d+[a-z]?|\d+-\d+)$")
 CAT_BACK_RE = re.compile(r"^(\d+)-(\d+)\.00-back$")
 
 
@@ -92,7 +93,8 @@ def main():
         m = CAT_RE.match(c.get("catalog", ""))
         if m:
             cat_pubs[m.group(1)].add(c["publisher"])
-            cat_years[(m.group(1), m.group(2))][c.get("year")] += 1
+            if c.get("year"):
+                cat_years[(m.group(1), m.group(2))][c["year"]] += 1
     for item in args.pub:
         token, _, pid = item.partition("=")
         if pid not in pubs:

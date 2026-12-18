@@ -15,6 +15,10 @@
     "title": { "ru": "Районы", "en": "Districts" },
     "name": { "ru": "Районы", "en": "Districts" }
   },
+  "places": {
+    "title": { "ru": "Места", "en": "Places" },
+    "name": { "ru": "Места", "en": "Places" }
+  },
   "stations": {
     "title": { "ru": "Вокзалы", "en": "Stations" },
     "name": { "ru": "Вокзалы", "en": "Stations" }
@@ -70,10 +74,6 @@
   "object": {
     "title": { "ru": "Объекты", "en": "Objects" },
     "name": { "ru": "Объект", "en": "Object" }
-  },
-  "places": {
-    "title": { "ru": "Места", "en": "Places" },
-    "name": { "ru": "Места", "en": "Places" }
   },
   "generic": {
     "title": { "ru": "Панорамы", "en": "General views" },
