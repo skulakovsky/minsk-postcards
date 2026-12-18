@@ -2881,8 +2881,8 @@
   "d-rubin-s-warsaw-style-jewish-sausage": {
     "city": "minsk",
     "type": "stores",
-    "ru": "Варшавская еврейская колбасная Д. Рубина",
-    "en": "D. Rubin’s Warsaw-Style Jewish Sausage"
+    "ru": "Варшавская еврейская колбасная Рубина",
+    "en": "Rubin’s Warsaw-Style Jewish Sausage"
   },
   "hotel-moskau": {
     "city": "minsk",
@@ -2899,8 +2899,8 @@
   "s-b-fridman-s-warsaw-chemical-dye-works": {
     "city": "minsk",
     "type": "stores",
-    "ru": "Варшавская химическая красильня С.Б. Фридмана",
-    "en": "S. B. Fridman’s Warsaw Chemical Dye-Works"
+    "ru": "Варшавская химическая красильня Фридмана",
+    "en": "Fridman’s Warsaw Chemical Dye-Works"
   },
   "pro-gymnasium-on-bogadelnaya": {
     "city": "minsk",
@@ -2931,8 +2931,8 @@
   "m-f-frumkin-s-fruit-trade": {
     "city": "minsk",
     "type": "stores",
-    "ru": "Фруктовая торговля М.Ф. Фрумкина",
-    "en": "M.F. Frumkin’s Fruit Trade"
+    "ru": "Фруктовая торговляФрумкина",
+    "en": "Frumkin’s Fruit Trade"
   },
   "podgorny-lane": {
     "city": "minsk",
@@ -3020,7 +3020,7 @@
   "petropavlovskaya-zakharyevskaya-intersection": {
     "city": "minsk",
     "type": "places",
-    "ru": "угол Захарьевская - Петропвловская",
+    "ru": "угол Захарьевская - Петропавловская",
     "en": "Petropavlovskaya–Zakharyevskaya intersection"
   },
   "district-court": {
@@ -3045,6 +3045,100 @@
     "city": "minsk",
     "type": "sport-object",
     "ru": "Каток",
-    "en": "Skating rink"
+    "en": "Skating rink",
+    "coords": {
+      "lat": 53.9032,
+      "lng": 27.5718
+    }
+  },
+  "podgornaya-serpukhovskaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Подгорная - Серпуховская",
+    "en": "Podgornaya – Serpukhovskaya intersection"
+  },
+  "igumenskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Игуменская",
+    "en": "Igumenskaya St."
+  },
+  "podgornaya-igumenskaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Подгорная - Игуменская",
+    "en": "Podgornaya – Igumenskaya intersection"
+  },
+  "intersection-of-gubernatorskaya-and-preobrazhenskaya-streets": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Губернаторская - Преображенская",
+    "en": "intersection of Gubernatorskaya and Preobrazhenskaya streets"
+  },
+  "petropavlovskaya-podgornaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Петропавловская - Подгорная",
+    "en": "Petropavlovskaya – Podgornaya intersection"
+  },
+  "corner-of-sobornaya-and-koydanovskaya-streets": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Соборная - Койдановская",
+    "en": "Corner of Sobornaya and Koydanovskaya streets"
+  },
+  "podgornaya-kolomenskaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Подгорная - Коломенская",
+    "en": "Podgornaya – Kolomenskaya intersection"
+  },
+  "the-intersection-of-kreshchenskaya-and-torgovaya-zybitskaya-streets": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Крещенской - Торговой",
+    "en": "the intersection of Kreshchenskaya and Torgovaya (Zybitskaya) streets"
+  },
+  "torgovaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Торговая",
+    "en": "Torgovaya St."
+  },
+  "serpukhovskaya-magazinnaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Серпуховская - Магазинная",
+    "en": "Serpukhovskaya – Magazinnaya intersection"
+  },
+  "sobornaya-malomonastyrskaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Соборная - Маломонастырская",
+    "en": "Sobornaya – Malomonastyrskaya intersection"
+  },
+  "monastyrskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Монастырская",
+    "en": "Monastyrskaya St."
+  },
+  "monastyrskaya-malo-monastyrskaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Монастырская - Мало Монастырская",
+    "en": "Monastyrskaya – Malo-Monastyrskaya intersection"
+  },
+  "petersburgsky-lane": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "пер. Петербургский",
+    "en": "Petersburgsky Lane"
+  },
+  "zakharyevskaya-sadovaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Захарьевская - Садовая",
+    "en": "Zakharyevskaya – Sadovaya intersection"
   }
 }

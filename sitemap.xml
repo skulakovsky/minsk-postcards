@@ -292,6 +292,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/corner-of-sobornaya-and-koydanovskaya-streets.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/d-rubin-s-warsaw-style-jewish-sausage.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
@@ -608,6 +613,16 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/house-of-the-arts.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/igumenskaya-st.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/intersection-of-gubernatorskaya-and-preobrazhenskaya-streets.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
   </url>
@@ -937,6 +952,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/monastyrskaya-malo-monastyrskaya-intersection.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/monastyrskaya-st.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/monument-minsk-hero.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
@@ -1152,6 +1177,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/petersburgsky-lane.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/petropavlovskaya-podgornaya-intersection.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/petropavlovskaya-zakharyevskaya-intersection.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
@@ -1198,6 +1233,21 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/podgonny-bridge.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/podgornaya-igumenskaya-intersection.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/podgornaya-kolomenskaya-intersection.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/podgornaya-serpukhovskaya-intersection.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
   </url>
@@ -1407,6 +1457,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/serpukhovskaya-magazinnaya-intersection.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/shkolnaya-st.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
@@ -1438,6 +1493,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/skoryna-av.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/sobornaya-malomonastyrskaya-intersection.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
   </url>
@@ -1547,6 +1607,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/the-intersection-of-kreshchenskaya-and-torgovaya-zybitskaya-streets.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/theater-ballet.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
@@ -1573,6 +1638,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/tolbukhina.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/torgovaya-st.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
   </url>
@@ -1728,6 +1798,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/zakharievskaya.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/zakharyevskaya-sadovaya-intersection.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.6</priority>
   </url>
@@ -3425,7 +3500,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1-5.12.jpg</image:loc>
-      <image:title>Каток, Каплан Элиас, 1900, Серия 5, #12</image:title>
+      <image:title>Каток вольно-пожарного общества, Каплан Элиас, 1900, Серия 5, #12</image:title>
     </image:image>
   </url>
   <url>
@@ -3479,7 +3554,7 @@
     <priority>0.5</priority>
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/1-9.12.jpg</image:loc>
-      <image:title>Каток, Каплан Элиас, 1900, Серия 9, #12</image:title>
+      <image:title>Каток вольно-пожарного общества, Каплан Элиас, 1900, Серия 9, #12</image:title>
     </image:image>
   </url>
   <url>
