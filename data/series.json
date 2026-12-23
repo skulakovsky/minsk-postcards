@@ -102,16 +102,32 @@
     "back": "3-3.00-back.jpg"
   },
   "rubinstein-1": {
-    "back": "2-1.00-back.jpg"
+    "back": "2-1.00-back.jpg",
+    "info": {
+      "ru": "В серию объединены открытки с фразой Salutations de Minsk, шрифт черный. На адресной: С.П.б. Фототипия А.И.Вильборг.",
+      "en": "This series consists of postcards featuring the phrase \"Salutations de Minsk\" in black lettering. On the address side, they bear the imprint: \"St. Petersburg. Phototype by A. I. Vilborg.\""
+    }
   },
   "rubinstein-2": {
-    "back": "2-2.00-back.jpg"
+    "back": "2-2.00-back.jpg",
+    "info": {
+      "ru": "В серию объединены открытки с фразой Souvenir de Minsk, шрифт черный. На адресной: С.П.б. Фототипия А.И.Вильборг.",
+      "en": "This series consists of postcards featuring the phrase \"Souvenir de Minsk\" in a black typeface. On the address side, it reads: \"St. Petersburg. Phototype by A. I. Vilborg.\""
+    }
   },
   "rubinstein-3": {
-    "back": "2-3.00-back.jpg"
+    "back": "2-3.00-back.jpg",
+    "info": {
+      "ru": "В серию объединены открытки с фразой Souvenir de Minsk, шрифт красный. Адресная - без разделительной линии.",
+      "en": "This series consists of postcards featuring the phrase \"Souvenir de Minsk\" in a red font. The address side has no dividing line."
+    }
   },
   "rubinstein-4": {
-    "back": "2-4.00-back.jpg"
+    "back": "2-4.00-back.jpg",
+    "info": {
+      "ru": "В серию объединены открытки подписанные S.Rubinstein, Minsk, Gouv Russland, отпечатанные на типографии Гранберга в Стокгольме. Все открытки с фразой Souvenir de Minsk, красный шрифт. Адресная - черная, без разделительной полосы.",
+      "en": "This series consists of postcards signed \"S. Rubinstein, Minsk, Gouv. Russland\" and printed at the Granberg printing house in Stockholm. All the postcards feature the phrase \"Souvenir de Minsk\" in red lettering. The address side is printed in black and lacks a dividing line."
+    }
   },
   "kaplan-16": {
     "back": "1-16.00-back.jpg"
@@ -478,5 +494,23 @@
   },
   "fialko-1": {
     "back": "7-1.00-back.jpg"
+  },
+  "kaplan-6": {
+    "back": "1-6.00-back.jpg"
+  },
+  "kaplan-8": {
+    "back": "1-8.00-back.jpg"
+  },
+  "herman-poy-2": {
+    "back": "11-2.00-back.jpg"
+  },
+  "epstein-1": {
+    "back": "3-1.00-back.jpg"
+  },
+  "epstein-2": {
+    "back": "3-2.00-back.jpg"
+  },
+  "rozovsky-1": {
+    "back": "4-1.00-back.jpg"
   }
 }

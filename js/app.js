@@ -316,6 +316,7 @@
     dx: 0, dy: 0,        // the picture follows the finger while it is not magnified (swipe to page or to close)
     pointers: {},        // pointerId -> {x, y}
     g: null,             // current gesture
+    pinched: false,      // two fingers were used since the first finger went down: no paging or closing swipe until all fingers are up
     lastTap: null
   };
 
@@ -707,6 +708,8 @@
   function zoomStartGesture() {
     var p = zoomPointerList();
     if (p.length >= 2) {
+      zoom.pinched = true;
+      zoom.dx = 0; zoom.dy = 0; // a drag that began before the second finger landed must not stay as an offset
       zoom.g = { kind: 'pinch', d: Math.max(1, Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y)), mx: (p[0].x + p[1].x) / 2, my: (p[0].y + p[1].y) / 2, moved: true };
     } else if (p.length === 1) {
       var prev = zoom.g;
@@ -719,6 +722,7 @@
   function zoomDown(e) {
     if (e.target.closest && e.target.closest('button')) return;
     if (e.pointerType === 'mouse' && e.button) return;
+    if (!Object.keys(zoom.pointers).length) zoom.pinched = false;
     zoom.pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
     try { zoom.root.setPointerCapture(e.pointerId); } catch (err) { /* the pointer is already gone */ }
     zoom.root.classList.remove('anim');
@@ -745,9 +749,9 @@
     if (zoom.s > 1.001) {
       zoom.tx += e.clientX - g.x; zoom.ty += e.clientY - g.y;
       zoomClamp();
-    } else if (g.moved) {
-      if (!g.axis) g.axis = Math.abs(ddx) > Math.abs(ddy) ? 'h' : 'v';
-      zoom.dx = g.axis === 'h' ? ddx : 0;
+    } else if (g.moved && !zoom.pinched) {
+      if (!g.axis) g.axis = Math.abs(ddx) > Math.abs(ddy) * 1.3 ? 'h' : 'v'; // a diagonal drag counts as "down" (closing is harmless), not as paging
+      zoom.dx = g.axis === 'h' ? ddx * 0.8 : 0; // a little resistance: the picture lags behind the finger, so paging feels deliberate
       zoom.dy = g.axis === 'v' ? Math.max(0, ddy) : 0;
     }
     g.x = e.clientX; g.y = e.clientY;
@@ -766,9 +770,18 @@
     var dx = zoom.dx, dy = zoom.dy;
     zoom.dx = 0; zoom.dy = 0;
     zoomAnimate();
+    if (zoom.pinched) { zoomPaint(); return; } // the end of a pinch is never a swipe
     if (zoom.s === 1 && g.axis === 'v' && dy > Math.min(120, zoom.H * 0.15)) { zoomPaint(); closeZoom(true); return; }
     zoomPaint();
-    if (zoom.s === 1 && g.axis === 'h' && Math.abs(dx) > Math.min(70, zoom.W * 0.18)) step(dx < 0 ? 1 : -1);
+    // paging needs a clear, long, horizontal swipe (a third of the screen) or a quick flick; a short drag only springs back
+    var flick = Date.now() - g.t0 < 220 && Math.abs(dx) > 60;
+    if (zoom.s === 1 && g.axis === 'h' && (Math.abs(dx) > Math.min(130, zoom.W * 0.33) || flick)) step(dx < 0 ? 1 : -1);
+  }
+
+  // The window size changes on phones also when the address bar slides in or out: only a real change refits (and resets the magnifying).
+  function zoomResize() {
+    if (zoom.open && zoom.root.clientWidth === zoom.W && zoom.root.clientHeight === zoom.H) return;
+    zoomLayout();
   }
 
   // Double tap: magnify around the tapped point, or back to the whole picture.
@@ -777,7 +790,7 @@
     if (last && now - last.t < 320 && Math.hypot(x - last.x, y - last.y) < 40) {
       zoom.lastTap = null;
       zoomAnimate();
-      if (zoom.s > 1.01) { zoomTo(1, x, y); } else { zoomTo(Math.min(zoom.max, 2.5), x, y); }
+      if (zoom.s > 1.01) { zoomTo(1, x, y); } else { zoomTo(Math.min(zoom.max, 2), x, y); }
       zoomPaint();
     } else {
       zoom.lastTap = { t: now, x: x, y: y };
@@ -1198,7 +1211,7 @@
     viewer.imgbox.addEventListener('click', openZoom);
     zoom.close.addEventListener('click', function () { closeZoom(true); });
     zoom.img.addEventListener('load', zoomLayout);
-    window.addEventListener('resize', zoomLayout);
+    window.addEventListener('resize', zoomResize);
     zoom.img.addEventListener('dragstart', function (e) { e.preventDefault(); });
     zoom.root.addEventListener('pointerdown', zoomDown);
     zoom.root.addEventListener('pointermove', zoomMove);
@@ -1224,12 +1237,18 @@
       else if (zoom.open && (e.key === '-' || e.key === '_')) zoomKey(-1);
     });
     var startX = null;
-    viewer.root.addEventListener('touchstart', function (e) { startX = zoom.open ? null : e.touches[0].clientX; }, { passive: true });
+    var startY = null;
+    viewer.root.addEventListener('touchstart', function (e) {
+      // two fingers are never a swipe; a swipe must also be mostly horizontal (see touchend)
+      if (zoom.open || e.touches.length > 1) { startX = null; return; }
+      startX = e.touches[0].clientX; startY = e.touches[0].clientY;
+    }, { passive: true });
+    viewer.root.addEventListener('touchcancel', function () { startX = null; }, { passive: true });
     viewer.root.addEventListener('touchend', function (e) {
       if (startX == null) return;
-      var dx = e.changedTouches[0].clientX - startX;
+      var dx = e.changedTouches[0].clientX - startX, dy = e.changedTouches[0].clientY - startY;
       startX = null;
-      if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) step(dx < 0 ? 1 : -1);
     }, { passive: true });
   }
 

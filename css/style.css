@@ -505,6 +505,8 @@ h2 .n { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; f
 /* "enlarge" button next to the cross; a tap on the picture does the same */
 .v-expand { top: 8px; right: 60px; z-index: 3; width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: rgba(20, 15, 12, .72); border: 1px solid rgba(255, 255, 255, .35); opacity: 1; }
 .v-imgbox img { cursor: zoom-in; }
+/* the browser's own pinch and double-tap magnifying of the page is off in the viewer: the picture has its own zoom screen (a tap opens it) */
+.viewer { touch-action: pan-y; overscroll-behavior: contain; }
 
 /* full-screen zoom: the picture over the whole viewer; the page's own gestures are switched off (touch-action) so that pinch and drag are ours */
 .v-zoom { position: absolute; inset: 0; z-index: 5; overflow: hidden; background: rgba(13, 10, 8, .97); touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: grab; }

@@ -5,10 +5,12 @@ postcards.json, any extension, e.g. 1-4.5.tif; Cyrillic names are transliterated
 all folders. Run:  python tools/make_images.py [--force]
 
 Creates images/full (long side 1600 px) and images/thumbs (long side 400 px),
-both as .jpg. Then lists scans missing from postcards.json and vice versa.
+both as .jpg. Ignores scans/_replaced/ and replacement scans "name_R" / "name+_R"
+(import_scans.py handles them). Then lists scans missing from postcards.json and vice versa.
 Needs Pillow:  pip install pillow
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -34,6 +36,17 @@ def is_star(stem):
     return stem.endswith(STAR)
 
 
+# A replacement scan "<name>_R.jpg" (or "<name>+_R.jpg": the new scan is from another collector) is handled by
+# import_scans.py only, make_images ignores it. Old scans are kept in scans/_replaced/, also ignored.
+REPLACE_RE = re.compile(r"^(.+?)(\+?)_r$", re.I)
+REPLACED_DIR = "_replaced"
+
+
+def in_replaced(src):
+    """True for a file inside scans/_replaced/ (scans from before a replacement)."""
+    return REPLACED_DIR in src.relative_to(SCANS).parts[:-1]
+
+
 def slug(name):
     """ASCII output name: Cyrillic is transliterated, so files survive any hosting. A trailing "+" (loan mark) is dropped."""
     if is_star(name):
@@ -56,6 +69,11 @@ def main():
     backs = set()
     for src in sorted(SCANS.rglob("*")):
         if not src.is_file() or src.suffix.lower() not in SOURCE_EXT:
+            continue
+        if in_replaced(src):
+            continue
+        if REPLACE_RE.match(src.stem):
+            print("waiting for import_scans.py (replacement scan):", src.name)
             continue
         name = slug(src.stem)
         is_back = "00-back" in name.lower()

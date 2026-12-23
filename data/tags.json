@@ -3140,5 +3140,115 @@
     "type": "places",
     "ru": "угол Захарьевская - Садовая",
     "en": "Zakharyevskaya – Sadovaya intersection"
+  },
+  "summer-theater": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "Летний Театр",
+    "en": "Summer Theater"
+  },
+  "l-r-railway-crossing": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "Переезд Л.-Р. ж.д.",
+    "en": "L.-R. Railway Crossing"
+  },
+  "poltava-hotel": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "гостиница Полтава",
+    "en": "Poltava Hotel",
+    "coords": {
+      "lat": 53.90015,
+      "lng": 27.55675
+    }
+  },
+  "mintz-s-stationery-store": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "писчебумажный магазин Минца",
+    "en": "Mintz’s stationery store",
+    "coords": {
+      "lat": 53.89998,
+      "lng": 27.55645
+    }
+  },
+  "a-gurvich-and-b-gantman-s-cloth-trade-business": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "суконная торговля А. Гурвича и Б. Гантмана",
+    "en": "A. Gurvich and B. Gantman’s cloth trade business",
+    "coords": {
+      "lat": 53.90415,
+      "lng": 27.55465
+    }
+  },
+  "a-kugel-sons-watch-warehouse": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "склад часов А. Кугель с Сыновьями",
+    "en": "A. Kugel & Sons Watch Warehouse",
+    "coords": {
+      "lat": 53.90445,
+      "lng": 27.55485
+    }
+  },
+  "i-a-vogel-s-private-clinic-for-women-s-diseases": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Частная лечебница по женским болезням И. А. Фогеля",
+    "en": "I. A. Vogel’s Private Clinic for Women’s Diseases",
+    "coords": {
+      "lat": 53.89755,
+      "lng": 27.55355
+    }
+  },
+  "mutual-agricultural-insurance-association": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Товарищество взаимного сельскохозяйственного страхования",
+    "en": "Mutual Agricultural Insurance Association",
+    "coords": {
+      "lat": 53.89835,
+      "lng": 27.55365
+    }
+  },
+  "intersection-of-zakharyevskaya-and-kolomenskaya-streets": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Захарьевская - Коломенская",
+    "en": "intersection of Zakharyevskaya and Kolomenskaya streets",
+    "coords": {
+      "lat": 53.89778,
+      "lng": 27.55352
+    }
+  },
+  "m-l-hurges-s-store": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "магазинъ М. Л. Хургеса",
+    "en": "M. L. Hurges's store"
+  },
+  "bobruyskaya-st": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "ул. Бобруйская",
+    "en": "Bobruyskaya St."
+  },
+  "zakharyevskaya-bobruyskaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Захарьевская - Бобруйская",
+    "en": "Zakharyevskaya – Bobruyskaya intersection"
+  },
+  "iosif-natus-s-perfumery-and-pharmacy-shop": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "парфюмерно-аптекарский магазин Иосифа Натуса",
+    "en": "Iosif Natus’s perfumery and pharmacy shop",
+    "coords": {
+      "lat": 53.90255,
+      "lng": 27.56105
+    }
   }
 }

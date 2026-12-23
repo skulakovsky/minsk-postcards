@@ -86,6 +86,10 @@ python tools/import_scans.py               # import, then run make_images, make_
 
 A scan with `+` at the end of the name (`2007-belpost-1.05+.jpg`) is a postcard borrowed from another collector: the `+` is dropped from the file name and `id`, and the record gets `"loan": true`. The site then shows `*` next to the year and the note "* Postcard from a private collection" in the postcard view (nowhere else, on purpose). If you add such a postcard by hand, add `"loan": true` yourself.
 
+**Photographs.** Photos that are not publisher postcards (folder `1918. Фотографии`) are named `YYYY-photo-NN.jpg` (`1918-photo-02.jpg`). They get the publisher `photographs`, the series `photographs-YYYY`, no series number and no back sample.
+
+**Replacing a scan.** Put the better scan next to the old one and add `_R` to its name: `2007-belpost-1.05_R.jpg` replaces `2007-belpost-1.05.jpg`. Use `+_R` (`1-14.1+_R.jpg`) if the new scan is from another collector. `import_scans.py` moves the old scan to `scans/_replaced/`, renames the new one (the name gets a `+` only for `+_R`), sets or removes `"loan": true` in the record accordingly, rebuilds `images/full` and `images/thumbs`, and lists the replaced ids. Titles, tags and other fields are kept. Upload the rebuilt images by hand. The postcard must already exist in `postcards.json`.
+
 The script appends records for new scans to the end of `data/postcards.json` (title "Без названия", no tags), adds new series with their back-side sample to `data/series.json`, and does not touch existing records. The publisher is taken from the scan name token (the same token as before) or from the folder name. For a publisher it does not know it prints the exact option to pass: `--pub TOKEN=existing-id` or `--new-pub "TOKEN=id|Русское название|English name"`. Backups of changed data files go to `tools/backups/`. The manual steps below describe the same process and are needed only for unusual names.
 
 ### 1. Scans
