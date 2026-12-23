@@ -32,7 +32,7 @@ DATA = ROOT / "data"
 OUT = ROOT / "pages"
 DEFAULT_BASE = "https://www.postcard-museum.by/"
 
-CSS_VERSION = 133  # keep equal to the ?v= of css/style.css in index.html
+CSS_VERSION = 134  # keep equal to the ?v= of css/style.css in index.html
 METRIKA_HEAD = "  <!-- Yandex.Metrika counter (not on localhost, so that the owner's own checks do not count) -->\n  <script>\n    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {\n      (function(m,e,t,r,i,k,a){\n        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};\n        m[i].l=1*new Date();\n        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}\n        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)\n      })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114887566', 'ym');\n      ym(114887566, 'init', {ssr: true, clickmap: true, trackLinks: true, accurateTrackBounce: true, trackHash: true, webvisor: false, referrer: document.referrer, url: location.href});\n    }\n  </script>\n"
 METRIKA_BODY = '  <noscript><div><img src="https://mc.yandex.ru/watch/114887566" style="position:absolute; left:-9999px;" alt=""></div></noscript>\n'
 SITE_TITLE = "Музей открыток Минска"
@@ -79,7 +79,21 @@ def year_end(c):
     return c["year"] if c.get("year") is not None else c.get("yearTo")
 
 
+# 1900 and 1910 are not real dates: they stand for 1900-1910 and 1910-1918 (same table as APPROX_YEARS in js/app.js)
+APPROX_YEARS = {1900: 1910, 1910: 1918}
+
+
+def is_approx(c):
+    return c.get("year") in APPROX_YEARS
+
+
+def shown_end(c):
+    return APPROX_YEARS[c["year"]] if is_approx(c) else year_end(c)
+
+
 def year_label(c):
+    if is_approx(c):
+        return f'{c["year"]}–{APPROX_YEARS[c["year"]]}'
     if c.get("year") is not None:
         return ("ок. " if c.get("circa") else "") + str(c["year"])
     return f'{c.get("yearFrom")}–{c.get("yearTo")}'
@@ -87,7 +101,7 @@ def year_label(c):
 
 def year_range(cards):
     lo = min(year_start(c) for c in cards)
-    hi = max(year_end(c) for c in cards)
+    hi = max(shown_end(c) for c in cards)
     return str(lo) if lo == hi else f"{lo}–{hi}"
 
 

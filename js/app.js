@@ -41,7 +41,7 @@
       randomAgain: 'Другая случайная',
       relSeries: 'Ещё из этой серии', relSeriesAll: 'Вся серия',
       relPlace: function (name) { return 'Ещё: ' + name; }, relPlaceAll: 'Все открытки места',
-      pubSeriesN: function (n) { return 'Серий: ' + n; }, pubCount: function (n) { return 'Издателей: ' + n; },
+      pubCount: function (n) { return 'Издателей: ' + n; },
       pubMore: function (n) { return 'ещё ' + n; }, pubLess: 'свернуть',
       sortBy: 'Сортировка', sortYear: 'По году', sortName: 'По алфавиту', sortCount: 'По числу открыток',
       aboutTitle: 'О проекте',
@@ -167,7 +167,7 @@
       randomAgain: 'Another random one',
       relSeries: 'More from this series', relSeriesAll: 'Whole series',
       relPlace: function (name) { return 'More: ' + name; }, relPlaceAll: 'All postcards of the place',
-      pubSeriesN: function (n) { return 'Series: ' + n; }, pubCount: function (n) { return 'Publishers: ' + n; },
+      pubCount: function (n) { return 'Publishers: ' + n; },
       pubMore: function (n) { return n + ' more'; }, pubLess: 'show less',
       sortBy: 'Sort', sortYear: 'By year', sortName: 'A to Z', sortCount: 'By number of postcards',
       aboutTitle: 'About the project',
@@ -350,13 +350,20 @@
   function yearStart(c) { return c.year != null ? c.year : c.yearFrom; }
   function yearEnd(c) { return c.year != null ? c.year : c.yearTo; }
 
+  // 1900 and 1910 are not real dates: they stand for "1900-1910" and "1910-1918" (see APPROX_YEARS), so they are shown as a range.
+  var APPROX_YEARS = { 1900: 1910, 1910: 1918 };
+  function isApprox(c) { return c.year != null && !!APPROX_YEARS[c.year]; }
+  function shownEnd(c) { return isApprox(c) ? APPROX_YEARS[c.year] : yearEnd(c); }
+
   function yearLabel(c) {
+    if (isApprox(c)) return c.year + '–' + APPROX_YEARS[c.year];
     if (c.year != null) return (c.circa ? t('circa') : '') + c.year;
     return c.yearFrom + '–' + c.yearTo;
   }
 
   // Year for the caption under a card: "1900 г.", "1910-1919 гг.", "ок. 1898 г." (English: no suffix).
   function yearCaption(c) {
+    if (isApprox(c)) return c.year + '–' + APPROX_YEARS[c.year] + t('yearsSuffix');
     if (c.year != null) return (c.circa ? t('circa') : '') + c.year + t('yearSuffix');
     return c.yearFrom + '\u2013' + c.yearTo + t('yearsSuffix');
   }
@@ -424,7 +431,7 @@
     var lo = Infinity, hi = -Infinity;
     list.forEach(function (c) {
       lo = Math.min(lo, yearStart(c));
-      hi = Math.max(hi, yearEnd(c));
+      hi = Math.max(hi, shownEnd(c));
     });
     return lo === hi ? String(lo) : lo + '–' + hi;
   }
@@ -1566,7 +1573,7 @@
 
     // filters: period (chips with the number of publishers) and sorting
     var perChips = el('div', { class: 'chips', role: 'group', 'aria-label': t('period') });
-    var allChip = el('a', { class: 'chip', href: pubsHash('', sort), text: t('allPeriods') },
+    var allChip = el('a', { class: 'chip', href: pubsHash('', sort), text: t('allPublishers') },
       el('span', { class: 'chip-n', text: String(Object.keys(byPub).filter(Boolean).length) }));
     if (!per) allChip.setAttribute('aria-current', 'true');
     perChips.appendChild(allChip);
@@ -1600,7 +1607,7 @@
       var fold = sids.length > PUB_CHIPS + 1;
       sids.forEach(function (k, i) {
         var chip = el('a', { class: 'chip', href: '#/series/' + encodeURIComponent(k),
-          text: seriesLabel(bySid[k]) + (bySid[k][0].series != null ? ' · ' + yearRange(bySid[k]) : '') });
+          text: seriesLabel(bySid[k]) + (bySid[k][0].series != null && !bySid[k].some(isApprox) ? ' · ' + yearRange(bySid[k]) : '') });
         if (fold && i >= PUB_CHIPS) chip.hidden = true;
         chips.appendChild(chip);
       });
@@ -1615,13 +1622,13 @@
         });
         chips.appendChild(toggle);
       }
-      var count = el('p', { class: 'count', text: yearRange(list) + ' · ' + t('pubSeriesN', sids.length) + ' · ' + t('found', list.length) });
+      var count = el('p', { class: 'count', text: yearRange(list) + ' · ' + t('found', list.length) });
       if (pubInfo(id) && sids.length) {
         count.appendChild(document.createTextNode(' · '));
         count.appendChild(el('a', { class: 'pub-more', href: pubAboutHash(sids[0]), text: t('aboutPublisher') }));
       }
       grid.appendChild(el('section', { class: 'pub' },
-        el('a', { class: 'pub-img', href: buildHash({ pub: id }) }, coverImg(randomOf(list))),
+        el('a', { class: 'pub-img', href: buildHash({ pub: id }) }, coverImg(list[0])),
         el('div', { class: 'pub-body' },
           el('h3', null, el('a', { href: buildHash({ pub: id }), text: pubName(id) })),
           count,

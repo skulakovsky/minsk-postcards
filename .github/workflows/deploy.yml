@@ -34,10 +34,11 @@ jobs:
           # Paths that never go to the hosting
           EXCLUDE='^(tools/|docs/|do-not-upload/|scans/|\.github/|\.git|CONTEXT\.md$|AGENTS\.md$|README\.md$|_t\.html$)'
 
+          # --no-renames: a renamed file must count as "new name added + old name deleted" (otherwise the new name is never uploaded)
           if [ "$EVENT" = "push" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
             echo "Mode: changes $BEFORE..$SHA"
-            git -c core.quotepath=off diff --name-only --diff-filter=AMT "$BEFORE" "$SHA" > up_all.txt
-            git -c core.quotepath=off diff --name-only --diff-filter=D   "$BEFORE" "$SHA" > del_all.txt
+            git -c core.quotepath=off diff --no-renames --name-only --diff-filter=AMT "$BEFORE" "$SHA" > up_all.txt
+            git -c core.quotepath=off diff --no-renames --name-only --diff-filter=D   "$BEFORE" "$SHA" > del_all.txt
           else
             echo "Mode: all files"
             git -c core.quotepath=off ls-files > up_all.txt
