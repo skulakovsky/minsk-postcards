@@ -51,6 +51,10 @@
     "title": { "ru": "Здания", "en": "Buildings" },
     "name": { "ru": "Здания", "en": "Building" }
   },
+  "revenue-building": {
+    "title": { "ru": "Доходные дома", "en": "Revenue-generating buildings" },
+    "name": { "ru": "Доходный дом", "en": "Revenue-generating building" }
+  },
   "sport-object": {
     "title": { "ru": "Спортивные объекты", "en": "Sports facilities" },
     "name": { "ru": "Спортивные объекты", "en": "Sports facilities" }

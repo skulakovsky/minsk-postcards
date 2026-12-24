@@ -1285,7 +1285,8 @@
       if (ctx && !ctx.byPub) {
         // Inside a block the heading already names publisher and series: the caption is one line,
         // "[year \u00b7] #N Title", where the prefix never shrinks and only the title is cut with an ellipsis.
-        var pre = [ctx.year === yearLabel(c) ? '' : yearLabel(c), c.number != null ? t('no') + c.number : ''].filter(Boolean).join(' \u00b7 ');
+        // noYear (gallery by series): the year is never shown, so the numbers stay aligned.
+        var pre = [ctx.noYear || ctx.year === yearLabel(c) ? '' : yearLabel(c), c.number != null ? t('no') + c.number : ''].filter(Boolean).join(' \u00b7 ');
         if (pre && untitled) titleBox = el('div', { class: 'cap-title' }, el('span', { class: 'cap-pre', text: pre }));
         else if (pre) titleBox = el('div', { class: 'cap-title has-pre' }, el('span', { class: 'cap-pre', text: pre }), el('span', { class: 'cap-name', text: name }));
         else titleBox = el('div', { class: 'cap-title' + (untitled ? ' untitled' : ''), text: name });
@@ -1356,7 +1357,7 @@
       title.appendChild(el('a', { class: 'gt-series', href: '#/series/' + encodeURIComponent(g.sid), text: label }));
     }
     if (showYears && g.series != null) title.appendChild(el('span', { class: 'gt-years', text: yearRange(g.cards) }));
-    return el('section', { class: 'group ' + (newPub ? 'pub-new' : 'series-next') }, title, thumbs(g.cards, ordered, offset, { year: yearKnown || ((showYears && g.series != null) || (g.sid && g.series == null) ? yearRange(g.cards) : null), series: !!g.sid }));
+    return el('section', { class: 'group ' + (newPub ? 'pub-new' : 'series-next') }, title, thumbs(g.cards, ordered, offset, { year: yearKnown || ((showYears && g.series != null) || (g.sid && g.series == null) ? yearRange(g.cards) : null), series: !!g.sid, noYear: !!showYears }));
   }
 
   // One publisher block without splitting into series: heading (name, years, count), then all its cards in year order.

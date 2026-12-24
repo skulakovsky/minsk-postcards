@@ -833,8 +833,8 @@
   "railway-church": {
     "city": "minsk",
     "type": "religious-object",
-    "ru": "Железнодорожная церковь",
-    "en": "Railway Church",
+    "ru": "Железнодорожная (Казанская) церковь",
+    "en": "Railway (Kazan) Church",
     "panorama": "https://yandex.by/maps/-/CXsrUYMV",
     "coords": {
       "lat": 53.89428,
@@ -3250,5 +3250,63 @@
       "lat": 53.90255,
       "lng": 27.56105
     }
+  },
+  "intersection-of-zakharyevskaya-and-politseyskaya-streets": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Захарьевская - Полицейская",
+    "en": "intersection of Zakharyevskaya and Politseyskaya streets"
+  },
+  "f-k-vengrzhetsky-s-revenue-house": {
+    "city": "minsk",
+    "type": "revenue-building",
+    "ru": "доходный дом Ф.К. Венгржецкого",
+    "en": "F. K. Vengrzhetsky’s revenue house"
+  },
+  "alexandrovsky-station-platform": {
+    "city": "minsk",
+    "type": "stations",
+    "ru": "Александровский вокзал (перрон)",
+    "en": "Alexandrovsky Station (platform)"
+  },
+  "upper-market": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "Верхний Рынок",
+    "en": "Upper Market"
+  },
+  "railway-church-old": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Железнодорожная церковь",
+    "en": "Railway Church"
+  },
+  "chapel-in-memory-of-the-saving-of-the-imperial-family": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "Часовня в память о спасении императорской семьи",
+    "en": "Chapel in memory of the saving of the Imperial family",
+    "coords": {
+      "lat": 53.8937,
+      "lng": 27.54166
+    }
+  },
+  "continent-hotel": {
+    "city": "minsk",
+    "type": "hotels",
+    "ru": "гостиница Континент",
+    "en": "Continent Hotel"
+  },
+  "b-ya-monoszon-s-revenue-house": {
+    "city": "minsk",
+    "type": "revenue-building",
+    "ru": "доходный дом Б.Я. Моносзона",
+    "en": "B. Ya. Monoszon’s revenue house"
+  },
+  "perevozsky-s-haberdashery-shop": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Галантерейный магазин Перевозского",
+    "en": "Perevozsky’s Haberdashery Shop"
   }
 }

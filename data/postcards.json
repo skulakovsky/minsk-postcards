@@ -13,7 +13,7 @@
 
   { "id": "1-4.9", "file": "1-4.9.jpg", "catalog": "1-4.9", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 4, "seriesId": "kaplan-4", "number": 9,
     "title": {"ru": "Маломонастырская улица", "en": "Malomonastyrskaya Street"},
-    "tags": ["malomonastyrskaya", "konka", "frumkin-s-tableware-and-lamp-factory", "sobornaya-malomonastyrskaya-intersection"] },
+    "tags": ["malomonastyrskaya", "konka", "frumkin-s-tableware-and-lamp-factory", "sobornaya-malomonastyrskaya-intersection", "upper-market"] },
 
   { "id": "1-4.13", "file": "1-4.13.jpg", "catalog": "1-4.13", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 4, "seriesId": "kaplan-4", "number": 13,
     "title": {"ru": "Городской сад", "en": "City Garden"},
@@ -109,7 +109,7 @@
 
   { "id": "21-1.5", "file": "21-1.5.jpg", "catalog": "21-1.5", "city": "minsk", "year": 1918, "publisher": "bodeker-berlin", "series": 1, "seriesId": "bodeker-berlin-1", "number": 5,
     "title": {"ru": "Верхний рынок", "en": "Upper Market"},
-    "tags": ["konka", "malomonastyrskaya", "nobel-brothers-oil-production-partnership"] },
+    "tags": ["konka", "malomonastyrskaya", "nobel-brothers-oil-production-partnership", "upper-market"] },
 
   { "id": "21-1.6", "file": "21-1.6.jpg", "catalog": "21-1.6", "city": "minsk", "year": 1918, "publisher": "bodeker-berlin", "series": 1, "seriesId": "bodeker-berlin-1", "number": 6,
     "title": {"ru": "Польская церковь", "en": "Polish Church"},
@@ -141,7 +141,7 @@
 
   { "id": "21-2.5", "file": "21-2.5.jpg", "catalog": "21-2.5", "city": "minsk", "year": 1918, "publisher": "bodeker-berlin", "series": 2, "seriesId": "bodeker-berlin-2", "number": 5,
     "title": {"ru": "Верхний рынок", "en": "Upper Market"},
-    "tags": ["market", "konka", "malomonastyrskaya", "nobel-brothers-oil-production-partnership"] },
+    "tags": ["konka", "malomonastyrskaya", "nobel-brothers-oil-production-partnership", "upper-market"] },
 
   { "id": "21-2.9", "file": "21-2.9.jpg", "catalog": "21-2.9", "city": "minsk", "year": 1918, "publisher": "bodeker-berlin", "series": 2, "seriesId": "bodeker-berlin-2", "number": 9,
     "title": {"ru": "Губернаторская ул.", "en": "Gubernatorskaya St."},
@@ -237,7 +237,7 @@
 
   { "id": "5-1.1", "file": "5-1.1.jpg", "catalog": "5-1.1", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 1, "seriesId": "neiman-1", "number": 1,
     "title": {"ru": "ул. Захарьевская", "en": "Zakharievskaya St."},
-    "tags": ["zakharievskaya", "stores-vengrzhezky", "petropavlovskaya-zakharyevskaya-intersection"] },
+    "tags": ["zakharievskaya", "stores-vengrzhezky", "petropavlovskaya-zakharyevskaya-intersection", "f-k-vengrzhetsky-s-revenue-house"] },
 
   { "id": "5-1.3", "file": "5-1.3.jpg", "catalog": "5-1.3", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 1, "seriesId": "neiman-1", "number": 3,
     "title": {"ru": "Городской сад", "en": "City Garden"},
@@ -261,7 +261,7 @@
 
   { "id": "5-1.12", "file": "5-1.12.jpg", "catalog": "5-1.12", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 1, "seriesId": "neiman-1", "number": 12,
     "title": {"ru": "Памятник Императора Александра II", "en": "Monument to Emperor Alexander II"},
-    "tags": ["alexander-ii-monument"] },
+    "tags": ["alexander-ii-monument", "cathedral-garden"] },
 
   { "id": "5-2.4", "file": "5-2.4.jpg", "catalog": "5-2.4", "city": "minsk", "year": 1910, "publisher": "neiman", "series": 2, "seriesId": "neiman-2", "number": 4,
     "title": {"ru": "Московско-Брестский вокзал", "en": "Moscow-Brest Railway Station"},
@@ -641,7 +641,7 @@
 
   { "id": "14-1.10", "file": "14-1.10.jpg", "catalog": "14-1.10", "city": "minsk", "year": 1910, "publisher": "efimov", "series": 1, "seriesId": "efimov-1", "number": 10, "loan": true,
     "title": {"ru": "Ул. Захарьевская. Железнодорожная церковь и часовня.", "en": "Zakharyevskaya Street. Railway church and chapel."},
-    "tags": ["zakharievskaya", "railway-church"] },
+    "tags": ["zakharievskaya", "railway-church-old", "chapel-in-memory-of-the-saving-of-the-imperial-family"] },
 
   { "id": "14-1.12", "file": "14-1.12.jpg", "catalog": "14-1.12", "city": "minsk", "year": 1910, "publisher": "efimov", "series": 1, "seriesId": "efimov-1", "number": 12, "loan": true,
     "title": {"ru": "Архиерейский дом", "en": "House of Prelates"},
@@ -745,7 +745,7 @@
 
   { "id": "20-1.2", "file": "20-1.2.jpg", "catalog": "20-1.2", "city": "minsk", "year": 1918, "publisher": "hakenkreuz-verlag", "series": 1, "seriesId": "hakenkreuz-verlag-1", "number": 2,
     "title": {"ru": "Железнодорожная церковь", "en": "Railway Church"},
-    "tags": ["zakharievskaya", "railway-church"] },
+    "tags": ["zakharievskaya", "railway-church", "chapel-in-memory-of-the-saving-of-the-imperial-family"] },
 
   { "id": "20-1.3", "file": "20-1.3.jpg", "catalog": "20-1.3", "city": "minsk", "year": 1918, "publisher": "hakenkreuz-verlag", "series": 1, "seriesId": "hakenkreuz-verlag-1", "number": 3,
     "title": {"ru": "Парад немецких войск на площади Свободы перед генерал-фельдмаршалом фон Фалькенхайном", "en": "Parade of German troops on Freedom Square before General Field Marshal von Falkenhayn"},
@@ -973,7 +973,7 @@
 
   { "id": "16-2.15", "file": "16-2.15.jpg", "catalog": "16-2.15", "city": "minsk", "year": 1915, "publisher": "suvorin", "series": 2, "seriesId": "suvorin-2", "number": 15,
     "title": {"ru": "Памятник Императору Александру II", "en": "Emperor Alexander II monument"},
-    "tags": ["alexander-ii-monument"] },
+    "tags": ["alexander-ii-monument", "cathedral-garden"] },
 
   { "id": "16-2.16", "file": "16-2.16.jpg", "catalog": "16-2.16", "city": "minsk", "year": 1915, "publisher": "suvorin", "series": 2, "seriesId": "suvorin-2", "number": 16,
     "title": {"ru": "Новый Католический костел", "en": "New Catholic Church"},
@@ -1041,7 +1041,7 @@
 
   { "id": "1-17.6", "file": "1-17.6.jpg", "catalog": "1-17.6", "city": "minsk", "year": 1918, "publisher": "kaplan", "series": 17, "seriesId": "kaplan-17", "number": 6, "loan": true,
     "title": {"ru": "ул. Захарьевская", "en": "Zakharievskaya St."},
-    "tags": ["zakharievskaya", "petropavlovskaya-zakharyevskaya-intersection"] },
+    "tags": ["zakharievskaya", "intersection-of-zakharyevskaya-and-politseyskaya-streets", "realnoe-uchilische"] },
 
   { "id": "1-17.7", "file": "1-17.7.jpg", "catalog": "1-17.7", "city": "minsk", "year": 1918, "publisher": "kaplan", "series": 17, "seriesId": "kaplan-17", "number": 7,
     "title": {"ru": "ул. Захарьевская", "en": "Zakharievskaya St."},
@@ -1077,7 +1077,7 @@
 
   { "id": "1-17.15", "file": "1-17.15.jpg", "catalog": "1-17.15", "city": "minsk", "year": 1918, "publisher": "kaplan", "series": 17, "seriesId": "kaplan-17", "number": 15, "loan": true,
     "title": {"ru": "Александровский вокзал", "en": "Alexandrovsky Railway Station"},
-    "tags": ["alexander-railway-station"] },
+    "tags": ["alexander-railway-station", "alexandrovsky-station-platform"] },
 
   { "id": "1-17.16", "file": "1-17.16.jpg", "catalog": "1-17.16", "city": "minsk", "year": 1918, "publisher": "kaplan", "series": 17, "seriesId": "kaplan-17", "number": 16,
     "title": {"ru": "Городской сад", "en": "City Garden"},
@@ -1089,7 +1089,7 @@
 
   { "id": "1-17.18", "file": "1-17.18.jpg", "catalog": "1-17.18", "city": "minsk", "year": 1918, "publisher": "kaplan", "series": 17, "seriesId": "kaplan-17", "number": 18,
     "title": {"ru": "Железнодорожная церковь", "en": "Railway Church"},
-    "tags": ["railway-church"] },
+    "tags": ["railway-church", "zakharievskaya"] },
 
   { "id": "1-17.19", "file": "1-17.19.jpg", "catalog": "1-17.19", "city": "minsk", "year": 1918, "publisher": "kaplan", "series": 17, "seriesId": "kaplan-17", "number": 19,
     "title": {"ru": "Новый Костел", "en": "New Catholic Church"},
@@ -1345,7 +1345,7 @@
 
   { "id": "13-1.43-06", "file": "13-1.43-06.jpg", "catalog": "13-1.43-06", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 1, "seriesId": "st-eugenia-1", "number": "43-06",
     "title": {"ru": "Захарьевская улица, гостиница Париж", "en": "Zakharyevskaya St, Hotel Paris"},
-    "tags": ["zakharievskaya", "hotel-paris", "stores-vengrzhezky", "alexander-skwer", "petropavlovskaya-zakharyevskaya-intersection"] },
+    "tags": ["zakharievskaya", "hotel-paris", "stores-vengrzhezky", "alexander-skwer", "petropavlovskaya-zakharyevskaya-intersection", "f-k-vengrzhetsky-s-revenue-house", "entrance-to-alexander-garden"] },
 
   { "id": "13-1.43-07", "file": "13-1.43-07.jpg", "catalog": "13-1.43-07", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 1, "seriesId": "st-eugenia-1", "number": "43-07",
     "title": {"ru": "Захарьевская улица", "en": "Zakharievskaya St."},
@@ -1413,7 +1413,7 @@
 
   { "id": "13-2.43-06", "file": "13-2.43-06.jpg", "catalog": "13-2.43-06", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 2, "seriesId": "st-eugenia-2", "number": "43-06",
     "title": {"ru": "Захарьевская улица, гостиница Париж", "en": "Zakharyevskaya St, Hotel Paris"},
-    "tags": ["zakharievskaya", "hotel-paris", "stores-vengrzhezky", "alexander-skwer", "petropavlovskaya-zakharyevskaya-intersection"] },
+    "tags": ["zakharievskaya", "hotel-paris", "stores-vengrzhezky", "alexander-skwer", "petropavlovskaya-zakharyevskaya-intersection", "f-k-vengrzhetsky-s-revenue-house", "entrance-to-alexander-garden"] },
 
   { "id": "13-2.43-10", "file": "13-2.43-10.jpg", "catalog": "13-2.43-10", "city": "minsk", "year": 1910, "publisher": "st-eugenia", "series": 2, "seriesId": "st-eugenia-2", "number": "43-10",
     "title": {"ru": "Коммерческое училище", "en": "Commercial School"},
@@ -1477,7 +1477,7 @@
 
   { "id": "22-1-14", "file": "22-1-14.jpg", "catalog": "22-1-14", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 1, "seriesId": "photo-postcards-1", "number": 14,
     "title": {"ru": "Железнодорожная церковь", "en": "Railway Church"},
-    "tags": ["railway-church"] },
+    "tags": ["railway-church", "zakharievskaya"] },
 
   { "id": "22-2.5", "file": "22-2.5.jpg", "catalog": "22-2.5", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 2, "seriesId": "photo-postcards-2", "number": 5,
     "title": {"ru": "Кафедральный костел", "en": "Mariinsky Church"},
@@ -1485,23 +1485,23 @@
 
   { "id": "22-2.10", "file": "22-2.10.jpg", "catalog": "22-2.10", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 2, "seriesId": "photo-postcards-2", "number": 10,
     "title": {"ru": "Захарьевская улица", "en": "Zakharievskaya St."},
-    "tags": ["zakharievskaya"] },
+    "tags": ["zakharievskaya", "b-ya-monoszon-s-revenue-house", "perevozsky-s-haberdashery-shop"] },
 
   { "id": "22-2.13", "file": "22-2.13.jpg", "catalog": "22-2.13", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 2, "seriesId": "photo-postcards-2", "number": 13,
     "title": {"ru": "Рынок", "en": "Market"},
-    "tags": ["market"] },
+    "tags": ["market", "lower-market"] },
 
   { "id": "22-2.14", "file": "22-2.14.jpg", "catalog": "22-2.14", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 2, "seriesId": "photo-postcards-2", "number": 14,
     "title": {"ru": "Соборная площадь", "en": "Sobornaya Square"},
-    "tags": ["sobornaya-square"] },
+    "tags": ["sobornaya-square", "kazennaya-palata"] },
 
   { "id": "22-2.15", "file": "22-2.15.jpg", "catalog": "22-2.15", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 2, "seriesId": "photo-postcards-2", "number": 15,
     "title": {"ru": "Соборная площадь", "en": "Sobornaya Square"},
-    "tags": ["sobornaya-square"] },
+    "tags": ["sobornaya-square", "gostiny-dvor"] },
 
   { "id": "22-3.6", "file": "22-3.6.jpg", "catalog": "22-3.6", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 3, "seriesId": "photo-postcards-3", "number": 6,
-    "title": {"ru": "Железнодорожная церковь", "en": "Railway Church"},
-    "tags": ["railway-church"] },
+    "title": {"ru": "Железнодорожная (Казанская) церковь", "en": "Railway (Kazan) Church"},
+    "tags": ["railway-church", "zakharievskaya", "chapel-in-memory-of-the-saving-of-the-imperial-family"] },
 
   { "id": "22-3.8", "file": "22-3.8.jpg", "catalog": "22-3.8", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 3, "seriesId": "photo-postcards-3", "number": 8,
     "title": {"ru": "Внутреннее убранство Мариинского Костела", "en": "Interior of the Mariinsky Church"},
@@ -1517,7 +1517,7 @@
 
   { "id": "22-5.7", "file": "22-5.7.jpg", "catalog": "22-5.7", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 5, "seriesId": "photo-postcards-5", "number": 7,
     "title": {"ru": "Рынок", "en": "Market"},
-    "tags": ["market"] },
+    "tags": ["market", "lower-market"] },
 
   { "id": "11-1.7", "file": "11-1.7.jpg", "catalog": "11-1.7", "city": "minsk", "year": 1918, "publisher": "herman-poy", "series": 1, "seriesId": "herman-poy-1", "number": 7,
     "title": {"ru": "Почта", "en": "Post office"},
@@ -1789,7 +1789,7 @@
 
   { "id": "6-3.9", "file": "6-3.9.jpg", "catalog": "6-3.9", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 3, "seriesId": "shapiro-3", "number": 9,
     "title": {"ru": "Железнодорожная церковь", "en": "Railway Church"},
-    "tags": ["railway-church", "zakharievskaya"] },
+    "tags": ["railway-church", "zakharievskaya", "railway-church-old", "chapel-in-memory-of-the-saving-of-the-imperial-family"] },
 
   { "id": "4-2.40", "file": "4-2.40.jpg", "catalog": "4-2.40", "city": "minsk", "year": 1900, "publisher": "rozovsky", "series": 2, "seriesId": "rozovsky-2", "number": 40,
     "title": {"ru": "Государственный банк", "en": "State Bank"},
@@ -1825,15 +1825,15 @@
 
   { "id": "2-1.1", "file": "2-1.1.jpg", "catalog": "2-1.1", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 1, "seriesId": "rubinstein-1", "number": 1,
     "title": {"ru": "Соборная площадь", "en": "Sobornaya Square"},
-    "tags": ["sobornaya-square"] },
+    "tags": ["sobornaya-square", "cathedral-garden", "mariinsky-church"] },
 
   { "id": "2-1.3", "file": "2-1.3.jpg", "catalog": "2-1.3", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 1, "seriesId": "rubinstein-1", "number": 3,
     "title": {"ru": "Городской сад", "en": "City Garden"},
-    "tags": ["gorodskoy-sad", "gorodskoy-sad-vhod"] },
+    "tags": ["gorodskoy-sad", "gorodskoy-sad-vhod", "podgonny-bridge"] },
 
   { "id": "2-1.4", "file": "2-1.4.jpg", "catalog": "2-1.4", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 1, "seriesId": "rubinstein-1", "number": 4,
     "title": {"ru": "Захарьевская улица", "en": "Zakharievskaya St."},
-    "tags": ["zakharievskaya"] },
+    "tags": ["zakharievskaya", "agriculture-comm", "continent-hotel"] },
 
   { "id": "2-1.5", "file": "2-1.5.jpg", "catalog": "2-1.5", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 1, "seriesId": "rubinstein-1", "number": 5, "panorama": "https://yandex.by/maps/-/CXsPZFN0",
     "title": {"ru": "Губернаторская ул.", "en": "Gubernatorskaya St."},
@@ -1841,7 +1841,7 @@
 
   { "id": "2-2.1", "file": "2-2.1.jpg", "catalog": "2-2.1", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 2, "seriesId": "rubinstein-2", "number": 1,
     "title": {"ru": "Соборная площадь", "en": "Sobornaya Square"},
-    "tags": ["sobornaya-square"] },
+    "tags": ["sobornaya-square", "mariinsky-church", "cathedral-garden"] },
 
   { "id": "2-3.1", "file": "2-3.1.jpg", "catalog": "2-3.1", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 3, "seriesId": "rubinstein-3", "number": 1,
     "title": {"ru": "Вокзал Либаво-Роменской ж.д.", "en": "Vilensky Railway Station"},
@@ -1869,7 +1869,7 @@
 
   { "id": "2-4.3", "file": "2-4.3.jpg", "catalog": "2-4.3", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 4, "seriesId": "rubinstein-4", "number": 3,
     "title": {"ru": "Памятник Императору Александру II", "en": "Emperor Alexander II monument"},
-    "tags": ["alexander-ii-monument"] },
+    "tags": ["alexander-ii-monument", "cathedral-garden"] },
 
   { "id": "1-16.1", "file": "1-16.1.jpg", "catalog": "1-16.1", "city": "minsk", "year": 1910, "publisher": "kaplan", "series": 16, "seriesId": "kaplan-16", "number": 1,
     "title": {"ru": "Архиерейский дом", "en": "Bishop’s Residence"},
@@ -1973,7 +1973,7 @@
 
   { "id": "1-9.8", "file": "1-9.8.jpg", "catalog": "1-9.8", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 9, "seriesId": "kaplan-9", "number": 8,
     "title": {"ru": "Памятник Императору Александру II", "en": "Emperor Alexander II monument"},
-    "tags": ["alexander-ii-monument"] },
+    "tags": ["alexander-ii-monument", "cathedral-garden"] },
 
   { "id": "1939_belar_01", "file": "1939_belar_01.jpg", "catalog": "1939_belar_01", "city": "minsk", "year": 1938, "publisher": "belar", "seriesId": "belar-1938",
     "title": {"ru": "Парк имени М.Горького", "en": "M. Gorky Park"},
@@ -4037,7 +4037,7 @@
 
   { "id": "1-4.8", "file": "1-4.8.jpg", "catalog": "1-4.8", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 4, "seriesId": "kaplan-4", "number": 8,
     "title": {"ru": "Памятник Императору Александру II", "en": "Monument to Emperor Alexander II"},
-    "tags": ["alexander-ii-monument"] },
+    "tags": ["alexander-ii-monument", "cathedral-garden"] },
 
   { "id": "1-4.19", "file": "1-4.19.jpg", "catalog": "1-4.19", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 4, "seriesId": "kaplan-4", "number": 19,
     "title": {"ru": "Улица Захарьевская", "en": "Zakharyevskaya Street"},
@@ -4072,7 +4072,7 @@
     "tags": ["mariinsky-church"] },
 
   { "id": "22-5.8", "file": "22-5.8.jpg", "catalog": "22-5.8", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 5, "seriesId": "photo-postcards-5", "number": 8,
-    "title": {"ru": "Козьмо-Демьяновский переулок", "en": "Kozmo-Demyanovsky Lane"},
+    "title": {"ru": "Козьмодемьяновский переулок", "en": "Kozmodemyanovsky Lane"},
     "tags": ["kozma-demyanovsky-per", "m-n-klots-s-dry-goods-business", "a-yelkin-s-footwear-business"] },
 
   { "id": "2-3.5", "file": "2-3.5.jpg", "catalog": "2-3.5", "city": "minsk", "year": 1900, "publisher": "rubinstein", "series": 3, "seriesId": "rubinstein-3", "number": 5,
@@ -4356,8 +4356,8 @@
     "tags": ["public-sobranie", "skobelevskaya", "alexander-skwer"] },
 
   { "id": "7-5.38", "file": "7-5.38.jpg", "catalog": "7-5.38", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 5, "seriesId": "fialko-5", "number": 38, "loan": true,
-    "title": {"ru": "Дом Архиеерея", "en": "The Bishop’s House"},
-    "tags": ["arhiereisky-dom", "city-museum"] },
+    "title": {"ru": "Дом Архиерея", "en": "The Bishop’s House"},
+    "tags": ["arhiereisky-dom", "city-museum", "skobelevskaya-podgornaya-intersection", "alexander-skwer"] },
 
   { "id": "7-6.13", "file": "7-6.13.jpg", "catalog": "7-6.13", "city": "minsk", "year": 1910, "publisher": "fialko", "series": 6, "seriesId": "fialko-6", "number": 13,
     "title": {"ru": "Александровская улица и завод Леккерта", "en": "Aleksandrovskaya Street and the Lekkert Factory"},
@@ -4447,9 +4447,9 @@
     "title": {"ru": "Церковь Святого Духа", "en": "Church of the Holy Spirit"},
     "tags": ["kozma-demyanovsky-per", "holy-spirit-church"] },
 
-  { "id": "1-6.14", "file": "1-6.14.jpg", "catalog": "1-6.14", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 6, "seriesId": "kaplan-6", "number": 14, "loan": true,
+  { "id": "1-6.9", "file": "1-6.9.jpg", "catalog": "1-6.9", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 6, "seriesId": "kaplan-6", "number": 9, "loan": true,
     "title": {"ru": "Улица Маломонастырская", "en": "Malomonastyrskaya Street"},
-    "tags": ["malomonastyrskaya", "konka", "sobornaya-malomonastyrskaya-intersection", "frumkin-s-tableware-and-lamp-factory"] },
+    "tags": ["malomonastyrskaya", "konka", "sobornaya-malomonastyrskaya-intersection", "frumkin-s-tableware-and-lamp-factory", "upper-market"] },
 
   { "id": "1-8.17", "file": "1-8.17.jpg", "catalog": "1-8.17", "city": "minsk", "year": 1900, "publisher": "kaplan", "series": 8, "seriesId": "kaplan-8", "number": 17, "loan": true,
     "title": {"ru": "Вокзал", "en": "Railway Station"},
@@ -4493,7 +4493,7 @@
 
   { "id": "6-2.7", "file": "6-2.7.jpg", "catalog": "6-2.7", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 2, "seriesId": "shapiro-2", "number": 7, "loan": true,
     "title": {"ru": "Переезд Либаво-Роменской железной дороги", "en": "Libau-Romny Railway level crossing"},
-    "tags": ["l-r-railway-crossing"] },
+    "tags": ["l-r-railway-crossing", "novomoskovskaya-st"] },
 
   { "id": "6-2.14", "file": "6-2.14.jpg", "catalog": "6-2.14", "city": "minsk", "year": 1900, "publisher": "shapiro", "series": 2, "seriesId": "shapiro-2", "number": 14, "loan": true,
     "title": {"ru": "Вход в Губернаторский сад", "en": "Entrance to the Governor’s Garden"},
@@ -4549,10 +4549,10 @@
 
   { "id": "22-2.13a", "file": "22-2.13a.jpg", "catalog": "22-2.13a", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 2, "seriesId": "photo-postcards-2", "number": "13a", "loan": true,
     "title": {"ru": "Еврейский рынок", "en": "Jewish Market"},
-    "tags": ["lower-market"] },
+    "tags": ["lower-market", "market"] },
 
   { "id": "22-4.5", "file": "22-4.5.jpg", "catalog": "22-4.5", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 4, "seriesId": "photo-postcards-4", "number": 5, "loan": true,
-    "title": {"ru": "Железнодорожная церковь", "en": "Railway Church"},
+    "title": {"ru": "Железнодорожная (Казанская) церковь", "en": "Railway (Kazan) Church"},
     "tags": ["railway-church", "zakharievskaya"] },
 
   { "id": "22-4.8", "file": "22-4.8.jpg", "catalog": "22-4.8", "city": "minsk", "year": 1918, "publisher": "photo-postcards", "series": 4, "seriesId": "photo-postcards-4", "number": 8, "loan": true,
@@ -4589,5 +4589,13 @@
 
   { "id": "1918-photo-02", "file": "1918-photo-02.jpg", "catalog": "1918-photo-02", "city": "minsk", "year": 1918, "publisher": "photographs", "seriesId": "photographs-1918", "loan": true,
     "title": {"ru": "Улица Захарьевская", "en": "Zakharyevskaya Street"},
-    "tags": ["zakharievskaya", "konka", "poltava-hotel", "mintz-s-stationery-store"] }
+    "tags": ["zakharievskaya", "konka", "poltava-hotel", "mintz-s-stationery-store"] },
+
+  { "id": "7-11.38", "file": "7-11.38.jpg", "catalog": "7-11.38", "city": "minsk", "year": 1910, "publisher": "fialko", "seriesId": "fialko-11", "series": 11, "number": 38, "loan": true,
+    "title": {"ru": "Дом Архиерея", "en": "The Bishop’s House"},
+    "tags": ["arhiereisky-dom", "city-museum", "skobelevskaya-podgornaya-intersection", "alexander-skwer"] },
+
+  { "id": "8-2.1", "file": "8-2.1.jpg", "catalog": "8-2.1", "city": "minsk", "year": 1910, "publisher": "noblesse", "seriesId": "noblesse-2", "series": 2, "number": 1, "loan": true,
+    "title": {"ru": "Северный банк", "en": "Northern Bank"},
+    "tags": ["foma-akvinsky-monastery", "cathedral-garden", "petropavlovskaya", "bank-severny"] }
 ]
