@@ -4535,7 +4535,7 @@
     "title": {"ru": "Железнодорожная (Казанская) церковь", "en": "Railway (Kazan) Church"},
     "tags": ["railway-church", "zakharievskaya", "bobruyskaya-st", "zakharyevskaya-bobruyskaya-intersection"] },
 
-  { "id": "11-2.10", "file": "11-2.10.jpg", "catalog": "11-2.10", "city": "minsk", "year": 1918, "publisher": "herman-poy", "series": 2, "seriesId": "herman-poy-2", "number": 10, "loan": true,
+  { "id": "11-1.10", "file": "11-1.10.jpg", "catalog": "11-1.10", "city": "minsk", "year": 1918, "publisher": "herman-poy", "series": 1, "seriesId": "herman-poy-1", "number": 10, "loan": true,
     "title": {"ru": "Трек Минского Общества Велосипедистов Любителей", "en": "Track of the Minsk Society of Amateur Cyclists"},
     "tags": ["gorodskoy-sad", "bicycle-track"] },
 
