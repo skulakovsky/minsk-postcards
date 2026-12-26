@@ -4597,5 +4597,81 @@
 
   { "id": "8-2.1", "file": "8-2.1.jpg", "catalog": "8-2.1", "city": "minsk", "year": 1910, "publisher": "noblesse", "seriesId": "noblesse-2", "series": 2, "number": 1, "loan": true,
     "title": {"ru": "Северный банк", "en": "Northern Bank"},
-    "tags": ["foma-akvinsky-monastery", "cathedral-garden", "petropavlovskaya", "bank-severny"] }
+    "tags": ["foma-akvinsky-monastery", "cathedral-garden", "petropavlovskaya", "bank-severny"] },
+
+  { "id": "7-8.211", "file": "7-8.211.jpg", "catalog": "7-8.211", "city": "minsk", "year": 1910, "publisher": "fialko", "seriesId": "fialko-8", "series": 8, "number": 211,
+    "title": {"ru": "Дом Архиерея", "en": "The Bishop’s House"},
+    "tags": ["arhiereisky-dom", "skobelevskaya"] },
+
+  { "id": "7-9.213", "file": "7-9.213.jpg", "catalog": "7-9.213", "city": "minsk", "year": 1910, "publisher": "fialko", "seriesId": "fialko-9", "series": 9, "number": 213,
+    "title": {"ru": "Присутственные места", "en": "Government offices"},
+    "tags": ["government-offices", "cathedral-garden"] },
+
+  { "id": "2013-belcoll-1.01", "file": "2013-belcoll-1.01.jpg", "catalog": "2013-belcoll-1.01", "city": "minsk", "year": 2013, "publisher": "belcoll", "seriesId": "belcoll-2013-1", "series": 1, "number": 1,
+    "title": {"ru": "Белорусский государственный театр кукол", "en": "Belarusian State Puppet Theatre"},
+    "tags": ["puppet-theatre", "engelsa"] },
+
+  { "id": "2023-belpost-1.33-23", "file": "2023-belpost-1.33-23.jpg", "catalog": "2023-belpost-1.33-23", "city": "minsk", "year": 2023, "publisher": "belpochta", "seriesId": "belpochta-2023-1", "series": 1, "number": "33-23",
+    "title": {"ru": "Универсам Центральный", "en": "Central Supermarket"},
+    "tags": ["central-supermarket"] },
+
+  { "id": "2023-belpost-1.357-23", "file": "2023-belpost-1.357-23.jpg", "catalog": "2023-belpost-1.357-23", "city": "minsk", "year": 2023, "publisher": "belpochta", "seriesId": "belpochta-2023-1", "series": 1, "number": "357-23",
+    "title": {"ru": "Железнодорожный вокзал Минск пассажирский", "en": "Minsk Passenger Railway Station"},
+    "tags": ["zh-d-station"] },
+
+  { "id": "2023-belpost-1.358-23", "file": "2023-belpost-1.358-23.jpg", "catalog": "2023-belpost-1.358-23", "city": "minsk", "year": 2023, "publisher": "belpochta", "seriesId": "belpochta-2023-1", "series": 1, "number": "358-23",
+    "title": {"ru": "Гостиница Европа. Улица Ленина.", "en": "Hotel Europa. Lenin Street."},
+    "tags": ["hotel-europa", "lenin-st"] },
+
+  { "id": "2023-belpost-1.359-23", "file": "2023-belpost-1.359-23.jpg", "catalog": "2023-belpost-1.359-23", "city": "minsk", "year": 2023, "publisher": "belpochta", "seriesId": "belpochta-2023-1", "series": 1, "number": "359-23",
+    "title": {"ru": "Перекресток проспекта Независимости и ул. Энгельса", "en": "The intersection of Independence Avenue and Engels Street"},
+    "tags": ["nezalezhnasti-av", "the-intersection-of-independence-avenue-and-engels-street"] },
+
+  { "id": "2023-belpost-1.360-23", "file": "2023-belpost-1.360-23.jpg", "catalog": "2023-belpost-1.360-23", "city": "minsk", "year": 2023, "publisher": "belpochta", "seriesId": "belpochta-2023-1", "series": 1, "number": "360-23",
+    "title": {"ru": "ГУМ в Минске", "en": "GUM in Minsk"},
+    "tags": ["gum", "nezalezhnasti-av"] },
+
+  { "id": "2023-belpost-1.361-23", "file": "2023-belpost-1.361-23.jpg", "catalog": "2023-belpost-1.361-23", "city": "minsk", "year": 2023, "publisher": "belpochta", "seriesId": "belpochta-2023-1", "series": 1, "number": "361-23",
+    "title": {"ru": "Улица Ленина", "en": "Lenin Street"},
+    "tags": ["lenin-st"] },
+
+  { "id": "2023-belpost-1.362-23", "file": "2023-belpost-1.362-23.jpg", "catalog": "2023-belpost-1.362-23", "city": "minsk", "year": 2023, "publisher": "belpochta", "seriesId": "belpochta-2023-1", "series": 1, "number": "362-23",
+    "title": {"ru": "Гостиница Минск", "en": "Hotel Minsk"},
+    "tags": ["hotel-minsk", "nezalezhnasti-square"] },
+
+  { "id": "2023-belpost-1.364-23", "file": "2023-belpost-1.364-23.jpg", "catalog": "2023-belpost-1.364-23", "city": "minsk", "year": 2023, "publisher": "belpochta", "seriesId": "belpochta-2023-1", "series": 1, "number": "364-23",
+    "title": {"ru": "Дом правительства", "en": "Government House"},
+    "tags": ["government-house", "nezalezhnasti-square"] },
+
+  { "id": "2023-belpost-1.365-23", "file": "2023-belpost-1.365-23.jpg", "catalog": "2023-belpost-1.365-23", "city": "minsk", "year": 2023, "publisher": "belpochta", "seriesId": "belpochta-2023-1", "series": 1, "number": "365-23",
+    "title": {"ru": "Свято-Духов Кафедральный Собор", "en": "Holy Spirit Cathedral"},
+    "tags": ["holy-spirit-church", "sobornaya-square"] },
+
+  { "id": "2026-belpost-1.01", "file": "2026-belpost-1.01.jpg", "catalog": "2026-belpost-1.01", "city": "minsk", "year": 2026, "publisher": "belpochta", "seriesId": "belpochta-2026-1", "series": 1, "number": 1,
+    "title": {"ru": "Трамвай на Привокзальной площади", "en": "Tram at the Station Square"},
+    "tags": ["vokzal-square", "city-gateway"] },
+
+  { "id": "2026-belpost-2.191-26", "file": "2026-belpost-2.191-26.jpg", "catalog": "2026-belpost-2.191-26", "city": "minsk", "year": 2026, "publisher": "belpochta", "seriesId": "belpochta-2026-2", "series": 2, "number": "191-26",
+    "title": {"ru": "Привокзальная площадь. Ворота города.", "en": "Station Square. The City Gates."},
+    "tags": ["vokzal-square", "city-gateway"] },
+
+  { "id": "2026-belpost-2.192-26", "file": "2026-belpost-2.192-26.jpg", "catalog": "2026-belpost-2.192-26", "city": "minsk", "year": 2026, "publisher": "belpochta", "seriesId": "belpochta-2026-2", "series": 2, "number": "192-26",
+    "title": {"ru": "Почтамт", "en": "Post office"},
+    "tags": ["glav-pochtampt", "nezalezhnasti-av"] },
+
+  { "id": "2026-belpost-2.193-26", "file": "2026-belpost-2.193-26.jpg", "catalog": "2026-belpost-2.193-26", "city": "minsk", "year": 2026, "publisher": "belpochta", "seriesId": "belpochta-2026-2", "series": 2, "number": "193-26",
+    "title": {"ru": "Национальная библиотека", "en": "National library"},
+    "tags": ["library-national", "nezalezhnasti-av"] },
+
+  { "id": "2026-belpost-2.235-26", "file": "2026-belpost-2.235-26.jpg", "catalog": "2026-belpost-2.235-26", "city": "minsk", "year": 2026, "publisher": "belpochta", "seriesId": "belpochta-2026-2", "series": 2, "number": "235-26",
+    "title": {"ru": "Стела Минск - город-Герой. Национальный музей истории ВОВ.", "en": "\"Minsk – Hero City\" stele. National Museum of the History of the Great Patriotic War."},
+    "tags": ["monument-minsk-hero", "museum-vov", "pobediteley-av"] },
+
+  { "id": "2026-belpost-2.236-26", "file": "2026-belpost-2.236-26.jpg", "catalog": "2026-belpost-2.236-26", "city": "minsk", "year": 2026, "publisher": "belpochta", "seriesId": "belpochta-2026-2", "series": 2, "number": "236-26",
+    "title": {"ru": "Монумент Победы", "en": "Victory Monument"},
+    "tags": ["victory-square", "victory-monument"] },
+
+  { "id": "2026-belpost-2.237-26", "file": "2026-belpost-2.237-26.jpg", "catalog": "2026-belpost-2.237-26", "city": "minsk", "year": 2026, "publisher": "belpochta", "seriesId": "belpochta-2026-2", "series": 2, "number": "237-26",
+    "title": {"ru": "Историко-культурный комплекс Лошицкий", "en": "Loshitsky Historical and Cultural Complex"},
+    "tags": ["loshitsky-complex", "loshitsa-microdistrict"] }
 ]

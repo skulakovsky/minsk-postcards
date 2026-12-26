@@ -512,5 +512,17 @@
   },
   "rozovsky-1": {
     "back": "4-1.00-back.jpg"
+  },
+  "belcoll-2013-1": {
+    "back": "2013-belcoll-1.00-back.jpg"
+  },
+  "belpochta-2023-1": {
+    "back": "2023-belpost-1.00-back.jpg"
+  },
+  "belpochta-2026-1": {
+    "back": "2026-belpost-1.00-back.jpg"
+  },
+  "belpochta-2026-2": {
+    "back": "2026-belpost-2.00-back.jpg"
   }
 }

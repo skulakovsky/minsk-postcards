@@ -254,7 +254,8 @@
     "city": "minsk",
     "type": "street",
     "ru": "ул. Ленина",
-    "en": "Lenina St."
+    "en": "Lenina St.",
+    "same": "gubernatorskaya"
   },
   "kirova-st": {
     "city": "minsk",
@@ -314,7 +315,8 @@
     "coords": {
       "lat": 53.891407,
       "lng": 27.551123
-    }
+    },
+    "same": "vilenski-railway-station"
   },
   "alexander-railway-station": {
     "city": "minsk",
@@ -2439,7 +2441,7 @@
   "vostochny-bus-station": {
     "city": "minsk",
     "type": "stations",
-    "ru": "автовокзал Восточный",
+    "ru": "Автовокзал Восточный",
     "en": "Vostochny bus station",
     "coords": {
       "lat": 53.87738,
@@ -3014,14 +3016,17 @@
   "zakharyevskaya-skobelevskaya-intersection": {
     "city": "minsk",
     "type": "places",
+    "period": "pre-revolution",
     "ru": "угол Захарьевская - Скобелевская",
     "en": "Zakharyevskaya–Skobelevskaya intersection"
   },
   "petropavlovskaya-zakharyevskaya-intersection": {
     "city": "minsk",
     "type": "places",
+    "period": "pre-revolution",
     "ru": "угол Захарьевская - Петропавловская",
-    "en": "Petropavlovskaya–Zakharyevskaya intersection"
+    "en": "Petropavlovskaya–Zakharyevskaya intersection",
+    "same": "the-intersection-of-independence-avenue-and-engels-street"
   },
   "district-court": {
     "city": "minsk",
@@ -3032,6 +3037,7 @@
   "gubernatorskaya-zakharyevskaya-intersection": {
     "city": "minsk",
     "type": "places",
+    "period": "pre-revolution",
     "ru": "угол Захарьевская - Губернаторская",
     "en": "Gubernatorskaya–Zakharyevskaya intersection"
   },
@@ -3138,6 +3144,7 @@
   "zakharyevskaya-sadovaya-intersection": {
     "city": "minsk",
     "type": "places",
+    "period": "pre-revolution",
     "ru": "угол Захарьевская - Садовая",
     "en": "Zakharyevskaya – Sadovaya intersection"
   },
@@ -3216,6 +3223,7 @@
   "intersection-of-zakharyevskaya-and-kolomenskaya-streets": {
     "city": "minsk",
     "type": "places",
+    "period": "pre-revolution",
     "ru": "угол Захарьевская - Коломенская",
     "en": "intersection of Zakharyevskaya and Kolomenskaya streets",
     "coords": {
@@ -3238,6 +3246,7 @@
   "zakharyevskaya-bobruyskaya-intersection": {
     "city": "minsk",
     "type": "places",
+    "period": "pre-revolution",
     "ru": "угол Захарьевская - Бобруйская",
     "en": "Zakharyevskaya – Bobruyskaya intersection"
   },
@@ -3254,6 +3263,7 @@
   "intersection-of-zakharyevskaya-and-politseyskaya-streets": {
     "city": "minsk",
     "type": "places",
+    "period": "pre-revolution",
     "ru": "угол Захарьевская - Полицейская",
     "en": "intersection of Zakharyevskaya and Politseyskaya streets"
   },
@@ -3308,5 +3318,48 @@
     "type": "stores",
     "ru": "Галантерейный магазин Перевозского",
     "en": "Perevozsky’s Haberdashery Shop"
+  },
+  "loshitsky-complex": {
+    "city": "minsk",
+    "type": "urban-env",
+    "ru": "Комплекс Лошицкий",
+    "en": "Loshitsky Complex"
+  },
+  "puppet-theatre": {
+    "city": "minsk",
+    "type": "theaters",
+    "ru": "Театр кукол",
+    "en": "Puppet Theatre",
+    "panorama": "https://yandex.by/maps/-/CXt9MXkK",
+    "coords": {
+      "lat": 53.899408,
+      "lng": 27.562918
+    }
+  },
+  "central-supermarket": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "универсам Центральный",
+    "en": "Central Supermarket",
+    "coords": {
+      "lat": 53.901329,
+      "lng": 27.559783
+    }
+  },
+  "the-intersection-of-independence-avenue-and-engels-street": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Независимости - Энгельса",
+    "en": "The intersection of Independence Avenue and Engels Street"
+  },
+  "gum": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "ГУМ",
+    "en": "GUM",
+    "coords": {
+      "lat": 53.899838,
+      "lng": 27.558638
+    }
   }
 }

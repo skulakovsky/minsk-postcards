@@ -152,7 +152,7 @@ Rules:
 - A tag belongs to one city, and a postcard's tags must come from its city (otherwise the console shows a warning).
 - Titles are stored in two languages. If the needed language is missing, the site falls back to Russian, then English.
 - A year range falls into every decade it touches, and the decade filter will find it.
-- `number` may be a string: `73a`, `25-77-2`. Sorting compares the leading number first, then the rest.
+- `number` may be a string: `73a`, `25-77-2`, or a publisher code of two numbers joined by a hyphen (Belpost: `357-23`, taken from the imprint on the back; scan `2023-belpost-1.357-23.jpg`). Sorting compares the leading number first, then the rest.
 - **Append new postcards to the end of `postcards.json`** as plain text. The file order drives "Recently added". New postcards get the title "Untitled" ("Без названия") and empty tags until they are filled in. Do not rewrite the whole file with a script: the editor reformats old lines.
 
 ### 2a. Series: back-side sample and description

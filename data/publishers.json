@@ -291,5 +291,9 @@
   "communa": {
     "ru": "Белорусское управление связи",
     "en": "Belarusian Communications Administration"
+  },
+  "belcoll": {
+    "ru": "Белорусская коллекция",
+    "en": "Belarusian Collection"
   }
 }

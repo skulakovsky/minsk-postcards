@@ -43,7 +43,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SCANS = ROOT / "scans"
-NAME_RE = re.compile(r"^(\d{4})-([a-z0-9][a-z0-9-]*?)-(\d+)\.(\d+[a-z]?)$")
+NAME_RE = re.compile(r"^(\d{4})-([a-z0-9][a-z0-9-]*?)-(\d+)\.(\d+[a-z]?(?:-\d+)?)$")
 BACK_RE = re.compile(r"^(\d{4})-([a-z0-9][a-z0-9-]*?)-(\d+)\.00-back$")
 # Russian Empire postcards (before 1918) use catalog names PUBLISHER_ID-SERIES.NUMBER, e.g. "1-14.5"
 # (back: "1-14.00-back"). NUMBER is a digit string "5", a digit with a letter "73a", or a double number "26-12".

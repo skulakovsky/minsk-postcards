@@ -217,6 +217,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/central-supermarket.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/chapel-in-memory-of-the-saving-of-the-imperial-family.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.6</priority>
@@ -533,6 +538,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/gubernatorskaya.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/gum.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.6</priority>
   </url>
@@ -878,6 +888,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/place/loshitsa-microdistrict.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/place/loshitsky-complex.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.6</priority>
   </url>
@@ -1402,6 +1417,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/puppet-theatre.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/pushkin-avenue.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.6</priority>
@@ -1702,6 +1722,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/place/the-intersection-of-independence-avenue-and-engels-street.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/place/theater-ballet.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.6</priority>
@@ -1973,6 +1998,11 @@
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/publisher/belarusian-red-cross.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/publisher/belcoll.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
@@ -2252,6 +2282,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/series/belcoll-2013-1.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/series/belpochta-2002-1.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
@@ -2307,12 +2342,27 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/series/belpochta-2023-1.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/series/belpochta-2024-1.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.postcard-museum.by/pages/series/belpochta-2025-1.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/series/belpochta-2026-1.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/series/belpochta-2026-2.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
@@ -9839,6 +9889,15 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/card/2013-belcoll-1.01.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2013-belcoll-1.01.jpg</image:loc>
+      <image:title>Белорусский государственный театр кукол, Белорусская коллекция, 2013</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/card/2013-belpost-1.01.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
@@ -10046,6 +10105,87 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/card/2023-belpost-1.33-23.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2023-belpost-1.33-23.jpg</image:loc>
+      <image:title>Универсам Центральный, Белпочта, 2023</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2023-belpost-1.357-23.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2023-belpost-1.357-23.jpg</image:loc>
+      <image:title>Железнодорожный вокзал Минск пассажирский, Белпочта, 2023</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2023-belpost-1.358-23.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2023-belpost-1.358-23.jpg</image:loc>
+      <image:title>Гостиница Европа. Улица Ленина., Белпочта, 2023</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2023-belpost-1.359-23.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2023-belpost-1.359-23.jpg</image:loc>
+      <image:title>Перекресток проспекта Независимости и ул. Энгельса, Белпочта, 2023</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2023-belpost-1.360-23.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2023-belpost-1.360-23.jpg</image:loc>
+      <image:title>ГУМ в Минске, Белпочта, 2023</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2023-belpost-1.361-23.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2023-belpost-1.361-23.jpg</image:loc>
+      <image:title>Улица Ленина, Белпочта, 2023</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2023-belpost-1.362-23.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2023-belpost-1.362-23.jpg</image:loc>
+      <image:title>Гостиница Минск, Белпочта, 2023</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2023-belpost-1.364-23.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2023-belpost-1.364-23.jpg</image:loc>
+      <image:title>Дом правительства, Белпочта, 2023</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2023-belpost-1.365-23.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2023-belpost-1.365-23.jpg</image:loc>
+      <image:title>Свято-Духов Кафедральный Собор, Белпочта, 2023</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/card/2024-belpost-1.01.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
@@ -10250,6 +10390,69 @@
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/2025-belpost-1.10.jpg</image:loc>
       <image:title>Стела Минск - город-Герой. Национальный музей истории ВОВ., Белпочта, 2025</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2026-belpost-1.01.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2026-belpost-1.01.jpg</image:loc>
+      <image:title>Трамвай на Привокзальной площади, Белпочта, 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2026-belpost-2.191-26.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2026-belpost-2.191-26.jpg</image:loc>
+      <image:title>Привокзальная площадь. Ворота города., Белпочта, 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2026-belpost-2.192-26.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2026-belpost-2.192-26.jpg</image:loc>
+      <image:title>Почтамт, Белпочта, 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2026-belpost-2.193-26.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2026-belpost-2.193-26.jpg</image:loc>
+      <image:title>Национальная библиотека, Белпочта, 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2026-belpost-2.235-26.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2026-belpost-2.235-26.jpg</image:loc>
+      <image:title>Стела Минск - город-Герой. Национальный музей истории ВОВ., Белпочта, 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2026-belpost-2.236-26.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2026-belpost-2.236-26.jpg</image:loc>
+      <image:title>Монумент Победы, Белпочта, 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/2026-belpost-2.237-26.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/2026-belpost-2.237-26.jpg</image:loc>
+      <image:title>Историко-культурный комплекс Лошицкий, Белпочта, 2026</image:title>
     </image:image>
   </url>
   <url>
@@ -13043,6 +13246,15 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.postcard-museum.by/pages/card/7-8.211.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/7-8.211.jpg</image:loc>
+      <image:title>Дом Архиерея, Фиалко А., 1910–1918, Серия 8, #211</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.postcard-museum.by/pages/card/7-8.213.html</loc>
     <lastmod>2026-12-26</lastmod>
     <priority>0.5</priority>
@@ -13166,6 +13378,15 @@
     <image:image>
       <image:loc>https://www.postcard-museum.by/images/full/7-9.212.jpg</image:loc>
       <image:title>Почта, Фиалко А., 1910–1918, Серия 9, #212</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.postcard-museum.by/pages/card/7-9.213.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://www.postcard-museum.by/images/full/7-9.213.jpg</image:loc>
+      <image:title>Присутственные места, Фиалко А., 1910–1918, Серия 9, #213</image:title>
     </image:image>
   </url>
   <url>
