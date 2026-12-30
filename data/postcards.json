@@ -227,11 +227,11 @@
     "title": {"ru": "ул. Петропавловская", "en": "Petropavlovskaya St."},
     "tags": ["petropavlovskaya", "city-theater"] },
 
-  { "id": "1938_soyuz_kozlovsky_1", "file": "1938_soyuz_kozlovsky_1.jpg", "catalog": "1938_soyuz_kozlovsky_1", "city": "minsk", "year": 1938, "publisher": "soyuzfoto-kozlovsky", "seriesId": "soyuzfoto-kozlovsky-1938", "panorama": "https://yandex.by/maps/-/CXsDQ80C",
+  { "id": "1938-soyuz-1.3433", "file": "1938-soyuz-1.3433.jpg", "catalog": "1938-soyuz-1.3433", "city": "minsk", "year": 1938, "publisher": "soyuzfoto", "seriesId": "soyuzfoto-1938-1", "series": 1, "number": 3433, "panorama": "https://yandex.by/maps/-/CXsDQ80C",
     "title": {"ru": "угол Советской и Энгельса", "en": "the corner of Sovetskaya and Engels streets"},
     "tags": ["engelsa", "sovetskaya-st"] },
 
-  { "id": "1938_soyuz_kozlovsky_2", "file": "1938_soyuz_kozlovsky_2.jpg", "catalog": "1938_soyuz_kozlovsky_2", "city": "minsk", "year": 1938, "publisher": "soyuzfoto-kozlovsky", "seriesId": "soyuzfoto-kozlovsky-1938",
+  { "id": "1938-soyuz-1.3435", "file": "1938-soyuz-1.3435.jpg", "catalog": "1938-soyuz-1.3435", "city": "minsk", "year": 1938, "publisher": "soyuzfoto", "seriesId": "soyuzfoto-1938-1", "series": 1, "number": 3435,
     "title": {"ru": "ул. Карла Маркса", "en": "Karl Marx St."},
     "tags": ["karla-marksa-st"] },
 
@@ -1995,11 +1995,11 @@
     "title": {"ru": "Советская улица", "en": "Sovetskaya St."},
     "tags": ["sovetskaya-st"] },
 
-  { "id": "1956_stalin_01", "file": "1956_stalin_01.jpg", "catalog": "1956_stalin_01", "city": "minsk", "year": 1956, "publisher": "stalin-printing-house", "seriesId": "stalin-printing-house-1956",
+  { "id": "1956-stalin-1.55996", "file": "1956-stalin-1.55996.jpg", "catalog": "1956-stalin-1.55996", "city": "minsk", "year": 1956, "publisher": "stalin-printing-house", "seriesId": "stalin-printing-house-1956-1", "series": 1, "number": 55996,
     "title": {"ru": "Гостиница Белорусь", "en": "Hotel Belorus"},
     "tags": ["hotel_belarus-nemiga"] },
 
-  { "id": "1956_stalin_02", "file": "1956_stalin_02.jpg", "catalog": "1956_stalin_02", "city": "minsk", "year": 1956, "publisher": "stalin-printing-house", "seriesId": "stalin-printing-house-1956",
+  { "id": "1956-stalin-1.56002", "file": "1956-stalin-1.56002.jpg", "catalog": "1956-stalin-1.56002", "city": "minsk", "year": 1956, "publisher": "stalin-printing-house", "seriesId": "stalin-printing-house-1956-1", "series": 1, "number": 56002,
     "title": {"ru": "Парк культуры и отдыха им. М. Горького", "en": "M. Gorky Park"},
     "tags": ["gorky-park"] },
 
@@ -4673,5 +4673,9 @@
 
   { "id": "2026-belpost-2.237-26", "file": "2026-belpost-2.237-26.jpg", "catalog": "2026-belpost-2.237-26", "city": "minsk", "year": 2026, "publisher": "belpochta", "seriesId": "belpochta-2026-2", "series": 2, "number": "237-26",
     "title": {"ru": "Историко-культурный комплекс Лошицкий", "en": "Loshitsky Historical and Cultural Complex"},
-    "tags": ["loshitsky-complex", "loshitsa-microdistrict"] }
+    "tags": ["loshitsky-complex", "loshitsa-microdistrict"] },
+
+  { "id": "1956-stalin-1.55998", "file": "1956-stalin-1.55998.jpg", "catalog": "1956-stalin-1.55998", "city": "minsk", "year": 1956, "publisher": "stalin-printing-house", "seriesId": "stalin-printing-house-1956-1", "series": 1, "number": 55998,
+    "title": {"ru": "Сквер по улице Карла Маркса", "en": "Public garden on Karl Marx Street"},
+    "tags": ["dom-ck", "karla-marksa-st"] }
 ]

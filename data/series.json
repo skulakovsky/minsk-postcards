@@ -162,8 +162,12 @@
   "voenizdat-1947": {
     "back": "1947_voenizdat_00-back.jpg"
   },
-  "stalin-printing-house-1956": {
-    "back": "1956_stalin_00-back.jpg"
+  "stalin-printing-house-1956-1": {
+    "back": "1956-stalin-1.00-back.jpg",
+    "info": {
+      "ru": "Типография им. Сталина, Минск. Зак. № 1884.",
+      "en": "Stalin Printing House, Minsk. Order No. 1884."
+    }
   },
   "izogiz-1958": {
     "back": "1958_izogiz_00-back.jpg"
@@ -524,5 +528,8 @@
   },
   "belpochta-2026-2": {
     "back": "2026-belpost-2.00-back.jpg"
+  },
+  "soyuzfoto-1938-1": {
+    "back": "1938-soyuz-1.00-back.jpg"
   }
 }
