@@ -261,19 +261,39 @@
     "back": "2014-belpost-1.00-back.jpg"
   },
   "belpochta-2019-1": {
-    "back": "2019-belpost-1.00-back.jpg"
+    "back": "2019-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2019 belpost.by\nТАА \"РЫФТУР ПРЫНТ\", 2019\nУП \"Джы энд Дзi\"\nТыр. 1000",
+      "en": "RUE \"Belposhta\", 2019 belpost.by\nLLC \"RIFTUR PRINT\", 2019\nUE \"G & D\"\nPrint run: 1000"
+    }
   },
   "belpochta-2021-1": {
-    "back": "2021-belpost-1.00-back.jpg"
+    "back": "2021-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2021 belpost.by\nУП Рыфтур, 2021. ТДА \"Дзiвамакс\"\nТыр. 2000",
+      "en": "RUE \"Belposhta\", 2021 belpost.by\nUE \"Riftur\", 2021. ALC \"Dzivamaks\"\nPrint run: 2,000"
+    }
   },
   "belpochta-2022-1": {
-    "back": "2022-belpost-1.00-back.jpg"
+    "back": "2022-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2022 belpost.by\nФота Л. Новак. Дызайн С. Цырулiк\nВыраблена УП \"Iнтэгралпалiграф\".\nТыр. 3000",
+      "en": "RUE \"Belposhta\", 2022 belpost.by\nPhoto by L. Novak. Design by S. Tsyrulik\nProduced by UE \"Integralpoligraf\".\nPrint run: 3,000"
+    }
   },
   "belpochta-2024-1": {
-    "back": "2024-belpost-1.00-back.jpg"
+    "back": "2024-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2024 belpost.by\nФота П. Македонскага, дызайн В. Когут / Фота Л. Новак, дызайн С. Цырулiк\nВыраблена ААТ \"Друкарня Iнтэгралпалiграф\".\nТыр. 3000",
+      "en": "RUE \"Belposhta\", 2024 belpost.by\nPhoto by P. Makedonsky, design by V. Kohut / Photo by L. Novak, design by S. Tsyrulik\nProduced by OJSC \"Printing House Integralpoligraf\".\nPrint run: 3,000"
+    }
   },
   "belpochta-2025-1": {
-    "back": "2025-belpost-1.00-back.jpg"
+    "back": "2025-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2025 belpost.by\nФота i дызйан А. Мядзведзь. / Фота П. Македонскага, дызайн А. Мядзведзь\nВыраблена ААТ \"Друкарня Iнтэгралпалiграф\".\nТыр. 2000",
+      "en": "RUE \"Belposhta\", 2025 belpost.by\nPhoto and design by A. Myadzvedz. / Photo by P. Makedonski, design by A. Myadzvedz\nProduced by OJSC \"Printing House Integralpoligraf\".\nPrint run: 2,000"
+    }
   },
   "getman-1996-1": {
     "back": "1996-getman-1.00-back.jpg",
@@ -597,13 +617,25 @@
     }
   },
   "belpochta-2023-1": {
-    "back": "2023-belpost-1.00-back.jpg"
+    "back": "2023-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2023 belpost.by\nДызайн У. Лiхадзедава, С. Цырулiк\nВыраблена УП \"Iнтэгралпалiграф\".\nТыр. 3000",
+      "en": "RUE \"Belposhta\", 2023 belpost.by\nDesign by U. Likhadziedau, S. Tsyrulik\nProduced by UE \"Integralpoligraf\".\nPrint run: 3,000"
+    }
   },
   "belpochta-2026-1": {
-    "back": "2026-belpost-1.00-back.jpg"
+    "back": "2026-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2026 belpost.by\nФота А. Шышко. Дызайн Я. Бядонiк.\nВыраблена ААТ \"Друкарня Iнтэгралпалiграф\".\nТыр. 1000",
+      "en": "RUE \"Belposhta\", 2026 belpost.by\nPhoto by A. Shyshko. Design by Ya. Byadonik.\nProduced by OJSC \"Printing House Integralpaligraf\".\nPrint run 1,000."
+    }
   },
   "belpochta-2026-2": {
-    "back": "2026-belpost-2.00-back.jpg"
+    "back": "2026-belpost-2.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2026 belpost.by\nФота i дызайн А. Мядзведзь\nВыраблена ААТ \"Друкарня Iнтэгралпалiграф\".\nТыр. 1000",
+      "en": "RUE \"Belposhta\", 2026 belpost.by\nPhoto and design by A. Miadzvedz\nProduced by OJSC \"Printing House Integralpoligraf\".\nPrint run 1,000."
+    }
   },
   "soyuzfoto-1938-1": {
     "back": "1938-soyuz-1.00-back.jpg"
