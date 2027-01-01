@@ -52,7 +52,7 @@ js/app.js              all site logic (one IIFE)
 js/vendor/leaflet/     map library (local copy)
 data/postcards.json    postcard list
 data/cities.json       cities
-data/series.json       series data: back-side sample and description
+data/series.json       series data: back-side sample, description, optional own name
 data/thanks.json       acknowledgements and links for the About page
 data/tags.json         tags (streets, buildings, objects); each has a city
 data/tag-types.json    tag types: group titles on the Places page
@@ -166,7 +166,7 @@ In `data/series.json` the key is the `seriesId`:
 }
 ```
 
-`back` is the picture name in `images/backs/`, `info` is optional text. Without `info` the description column shows "More information about the series will appear later". Paragraphs in `info` are separated by an empty line (`\n\n`). `make_images.py` reminds you of back-side samples that are missing from `series.json`. Both fields can be edited on the "Series" tab of `tools/texts.py` (it also lists series without a description).
+`back` is the picture name in `images/backs/`, `info` is optional text. The optional `name` (`{ru, en}`) is the own name of a series: where it is set, it replaces "Series N" in headings, captions, search and static pages. It is used by the publisher "Other publishers" (`misc`), which groups one-off small publishers (Zmena, Kavaler, Getman, ICC Rai, Monolog, Belarusian Collection): the real publisher is the series name, for example `"getman-1996-1": { "back": "...", "name": {"ru": "Getman", "en": "Getman"} }`. `name` is edited by hand (not in `tools/texts.py`). Without `info` the description column shows "More information about the series will appear later". Paragraphs in `info` are separated by an empty line (`\n\n`). `make_images.py` reminds you of back-side samples that are missing from `series.json`. Both fields can be edited on the "Series" tab of `tools/texts.py` (it also lists series without a description).
 
 ### 3. New tag
 

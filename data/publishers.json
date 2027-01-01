@@ -240,26 +240,6 @@
     "ru": "Планета – Союзпечать",
     "en": "Planeta – Soyuzpechat"
   },
-  "zmena": {
-    "ru": "Змена",
-    "en": "Zmena"
-  },
-  "kavaler": {
-    "ru": "Kavaler",
-    "en": "Kavaler"
-  },
-  "getman": {
-    "ru": "Getman",
-    "en": "Getman"
-  },
-  "ikc-rai": {
-    "ru": "ИКЦ Рай",
-    "en": "ICC Rai"
-  },
-  "monolog": {
-    "ru": "Монолог",
-    "en": "Monolog"
-  },
   "belpochta": {
     "ru": "Белпочта",
     "en": "Belpochta"
@@ -292,8 +272,8 @@
     "ru": "Белорусское управление связи",
     "en": "Belarusian Communications Administration"
   },
-  "belcoll": {
-    "ru": "Белорусская коллекция",
-    "en": "Belarusian Collection"
+  "misc": {
+    "ru": "Прочие издатели",
+    "en": "Other publishers"
   }
 }

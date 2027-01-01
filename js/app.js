@@ -376,7 +376,9 @@
 
   function catalogLabel(c) {
     var parts = [];
-    if (c.series != null) parts.push(t('series') + ' ' + c.series);
+    var nm = seriesName(sid(c));
+    if (nm) parts.push(nm);
+    else if (c.series != null) parts.push(t('series') + ' ' + c.series);
     if (c.number != null) parts.push(t('no') + c.number);
     return parts.join(', ');
   }
@@ -397,6 +399,10 @@
 
   // A series is one publisher's set of cards; seriesId in the data names it (old data falls back to publisher-series).
   function sid(c) { return c.seriesId || (c.series != null ? (c.publisher || '') + '-' + c.series : ''); }
+
+  // Some series carry their own name (data/series.json "name"): the minor publishers are grouped under "Other publishers"
+  // and the real publisher is the name of the series. Such a name replaces "Series N" everywhere.
+  function seriesName(id) { var e = id && series[id]; return e && e.name ? loc(e.name) : ''; }
 
   function cityLabel(id) { return loc(cities[id]) || id; }
   function pubName(id) { return id ? (loc(publishers[id]) || id) : t('noPublisher'); }
@@ -883,7 +889,8 @@
       }
       fact(t('publisher'), pubLinks);
     }
-    if (c.series != null) fact(t('series'), String(c.series) + (c.number != null ? ', ' + t('no') + c.number : ''));
+    if (seriesName(sid(c))) fact(t('series'), seriesName(sid(c)) + (c.number != null ? ', ' + t('no') + c.number : ''));
+    else if (c.series != null) fact(t('series'), String(c.series) + (c.number != null ? ', ' + t('no') + c.number : ''));
     else if (c.number != null) fact(t('vNumber'), String(c.number));
     viewer.caption.appendChild(facts);
     if (c.loan) viewer.caption.appendChild(el('p', { class: 'v-loan', text: t('vLoan') })); // quiet mark, only here: no filter, no owner name
@@ -1353,7 +1360,7 @@
   function drawGroup(g, ordered, offset, showYears, newPub, yearKnown) {
     var title = el('h3', { class: 'group-title' }, el('span', { class: 'gt-pub', text: pubName(g.publisher) }));
     if (g.sid) {
-      var label = t('series') + ' ' + (g.series != null ? g.series : yearRange(g.cards));
+      var label = seriesName(g.sid) || t('series') + ' ' + (g.series != null ? g.series : yearRange(g.cards));
       title.appendChild(el('a', { class: 'gt-series', href: '#/series/' + encodeURIComponent(g.sid), text: label }));
     }
     if (showYears && g.series != null) title.appendChild(el('span', { class: 'gt-years', text: yearRange(g.cards) }));
@@ -1425,7 +1432,7 @@
 
   function seriesLabel(list) {
     var f = list[0];
-    return f.series != null ? t('series') + ' ' + f.series : yearRange(list);
+    return seriesName(sid(f)) || (f.series != null ? t('series') + ' ' + f.series : yearRange(list));
   }
 
   function randomOf(list) { return list[Math.floor(Math.random() * list.length)]; }
@@ -1656,11 +1663,12 @@
     Object.keys(bySid).forEach(function (k) {
       var list = bySid[k], f = list[0];
       var num = f.series != null ? ' серия series ' + f.series : '';
-      idx.series.push({ text: bothLangs(publishers[f.publisher]) + num + ' ' + yearRange(list), label: pubName(f.publisher) + ' · ' + seriesLabel(list), n: list.length, href: '#/series/' + encodeURIComponent(k) });
+      idx.series.push({ text: bothLangs(publishers[f.publisher]) + ' ' + bothLangs((series[k] || {}).name) + num + ' ' + yearRange(list), label: pubName(f.publisher) + ' · ' + seriesLabel(list), n: list.length, href: '#/series/' + encodeURIComponent(k) });
     });
     cards.forEach(function (c) {
       var parts = [bothLangs(c.title), String(c.catalog || ''), yearLabel(c), String(yearStart(c)), String(yearEnd(c)), bothLangs(publishers[c.publisher]), bothLangs(cities[c.city])];
       if (c.series != null) parts.push('серия series ' + c.series);
+      parts.push(bothLangs((series[sid(c)] || {}).name));
       (c.tags || []).forEach(function (id) { if (tags[id]) parts.push(bothLangs(tags[id])); });
       idx.cards.push({ c: c, text: normText(parts.join(' ')) });
     });
@@ -2053,15 +2061,17 @@
     }
     var first = list[0];
     var numbered = first.series != null;
-    setPageMeta(pubName(first.publisher) + (numbered ? ', ' + t('series') + ' ' + first.series : ''),
-      t('metaSeries', pubName(first.publisher), numbered ? t('series') + ' ' + first.series : yearRange(list)));
+    var named = seriesName(id); // own name of the series, else "Series N" (numbered), else nothing
+    var sLabel = named || (numbered ? t('series') + ' ' + first.series : '');
+    setPageMeta(pubName(first.publisher) + (sLabel ? ', ' + sLabel : ''),
+      t('metaSeries', pubName(first.publisher), sLabel || yearRange(list)));
     var info = series[id] || {};
 
     app.appendChild(crumbs([[t('navPublishers'), '#/publishers'],
       first.publisher ? [pubName(first.publisher), buildHash({ pub: first.publisher })] : [t('noPublisher'), null],
-      [numbered ? t('series') + ' ' + first.series : t('seriesPageSub'), null]]));
+      [sLabel || t('seriesPageSub'), null]]));
     app.appendChild(el('h1', { text: pubName(first.publisher) }));
-    var countP = el('p', { class: 'count', text: (numbered ? t('series') + ' ' + first.series + ' · ' : '') + yearRange(list) + ' · ' + t('found', list.length) });
+    var countP = el('p', { class: 'count', text: (sLabel ? sLabel + ' · ' : '') + yearRange(list) + ' · ' + t('found', list.length) });
     var pubBox = first.publisher ? pubSection(first.publisher) : null;
     if (pubBox) { // a quiet link to the block below: the page is long and the text about the publisher is easy to miss
       countP.appendChild(document.createTextNode(' · '));

@@ -185,6 +185,8 @@ def main():
     for s, v in series.items():
         if v.get("back") and not (ROOT / "images" / "backs" / v["back"]).exists():
             err(f"series.json: '{s}': no picture images/backs/{v['back']}")
+        if "name" in v and not loc_ok(v["name"]):
+            err(f"series.json: '{s}': name must be {{\"ru\": ..., \"en\": ...}}")
 
     for pid, p in periods.items():
         if not loc_ok(p.get("title")):

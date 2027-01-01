@@ -39,7 +39,11 @@
     "back": "16-4.00-back.jpg"
   },
   "kaplan-17": {
-    "back": "1-17.00-back.jpg"
+    "back": "1-17.00-back.jpg",
+    "info": {
+      "ru": "Название сюжета на русском (вверху) и немецком (снизу) языках.",
+      "en": "The title of the subject matter in Russian (at the top) and German (at the bottom)."
+    }
   },
   "fialko-4": {
     "back": "7-4.00-back.jpg"
@@ -75,7 +79,11 @@
     "back": "12-2.00-back.jpg"
   },
   "kaplan-4": {
-    "back": "1-4.00-back.jpg"
+    "back": "1-4.00-back.jpg",
+    "info": {
+      "ru": "Souvenir de Minsk. Красный шрифт с порядковым номером. Адресная не разделенная, стандарт до 1904г.",
+      "en": "Souvenir de Minsk. Red lettering with a serial number. Undivided address side; standard in use prior to 1904."
+    }
   },
   "ruderman-1": {
     "back": "10-1.00-back.jpg"
@@ -130,28 +138,60 @@
     }
   },
   "kaplan-16": {
-    "back": "1-16.00-back.jpg"
+    "back": "1-16.00-back.jpg",
+    "info": {
+      "ru": "Красный шрифт, надписи на французском языке, Minsk - стилизованное написание рукописным шрифтом. Адресная - разделенная.",
+      "en": "Red lettering, inscriptions in French, \"Minsk\" written in a stylized, handwritten-style font. Divided address side."
+    }
   },
   "kaplan-5": {
-    "back": "1-5.00-back.jpg"
+    "back": "1-5.00-back.jpg",
+    "info": {
+      "ru": "Souvenir de Minsk. Красный шрифт без порядкового номера. Издатель указан вертикально слева. Адресная не разделенная, стандарт до 1904г.",
+      "en": "Souvenir de Minsk. Red lettering, no serial number. Publisher’s name appears vertically on the left. Undivided address side—the standard format used prior to 1904."
+    }
   },
   "kaplan-7": {
-    "back": "1-7.00-back.jpg"
+    "back": "1-7.00-back.jpg",
+    "info": {
+      "ru": "Souvenir de Minsk. Цветная ретушь, красный шрифт, без номера.",
+      "en": "Souvenir de Minsk. Color retouching, red lettering, unnumbered."
+    }
   },
   "kaplan-9": {
-    "back": "1-9.00-back.jpg"
+    "back": "1-9.00-back.jpg",
+    "info": {
+      "ru": "Souvenir de Minsk. Черный шрифт, без порядкового номера. Издатель - вертикально слева. Адресная не разделенная, стандарт до 1904 г.",
+      "en": "Souvenir de Minsk. Black lettering, no serial number. Publisher’s name printed vertically on the left. Undivided address side; standard format used prior to 1904."
+    }
   },
   "kaplan-10": {
-    "back": "1-10.00-back.jpg"
+    "back": "1-10.00-back.jpg",
+    "info": {
+      "ru": "Синий вираж, без номера, черный шрифт.",
+      "en": "Blue curve, no number, black lettering."
+    }
   },
   "kaplan-12": {
-    "back": "1-12.00-back.jpg"
+    "back": "1-12.00-back.jpg",
+    "info": {
+      "ru": "Souvenir de Minsk, цветная ретушь, с порядковым номером. Адресная разделенная (зеленым цветом) - после 1904г.",
+      "en": "Souvenir de Minsk, color-retouched, with a serial number. Divided address side (in green) — dating from after 1904."
+    }
   },
   "kaplan-13": {
-    "back": "1-13.00-back.jpg"
+    "back": "1-13.00-back.jpg",
+    "info": {
+      "ru": "Souvenir de Minsk, черный шрифт с издателем. Виды города в виньетках с цветочным орнаментом, названия на французском. Адресная разделенная, после 1904г.",
+      "en": "\"Souvenir de Minsk,\" with black lettering and the publisher’s name. City views are presented within vignettes featuring floral ornamentation; captions are in French. The address side is divided; dates from after 1904."
+    }
   },
   "kaplan-15": {
-    "back": "1-15.00-back.jpg"
+    "back": "1-15.00-back.jpg",
+    "info": {
+      "ru": "Анонимный выпуск, условно отнесенный к выпускам Каплана. Обратная сторона \"ОТКРЫТОЕ ПИСЬМО - POCZTÓWKA\"",
+      "en": "An anonymous issue, provisionally attributed to the Kaplan series. The reverse side reads \"ОТКРЫТОЕ ПИСЬМО - POCZTÓWKA\""
+    }
   },
   "belar-1938": {
     "back": "1939_belar_00-back.jpg"
@@ -236,10 +276,18 @@
     "back": "2025-belpost-1.00-back.jpg"
   },
   "getman-1996-1": {
-    "back": "1996-getman-1.00-back.jpg"
+    "back": "1996-getman-1.00-back.jpg",
+    "name": {
+      "ru": "Getman",
+      "en": "Getman"
+    }
   },
   "ikc-rai-1997-1": {
-    "back": "1997-rai-1.00-back.jpg"
+    "back": "1997-rai-1.00-back.jpg",
+    "name": {
+      "ru": "ИКЦ Рай",
+      "en": "ICC Rai"
+    }
   },
   "izdatelstvo-belarus-1974-1": {
     "back": "1974-belarus-1.00-back.jpg"
@@ -275,7 +323,11 @@
     "back": "2004-belarus-1.00-back.jpg"
   },
   "kavaler-1993-1": {
-    "back": "1993-kavaler-1.00-back.jpg"
+    "back": "1993-kavaler-1.00-back.jpg",
+    "name": {
+      "ru": "Kavaler",
+      "en": "Kavaler"
+    }
   },
   "minsvyazi-sssr-1974-1": {
     "back": "1974-minsv-sssr-1.00-back.jpg"
@@ -308,7 +360,11 @@
     "back": "1991-minsv-sssr-1.00-back.jpg"
   },
   "monolog-1998-1": {
-    "back": "1998-monolog-1.00-back.jpg"
+    "back": "1998-monolog-1.00-back.jpg",
+    "name": {
+      "ru": "Монолог",
+      "en": "Monolog"
+    }
   },
   "plakat-moscow-1978-1": {
     "back": "1978-plakat-1.00-back.jpg"
@@ -356,7 +412,11 @@
     "back": "2002-unipack-1.00-back.jpg"
   },
   "zmena-1991-1": {
-    "back": "1991-zmena-1.00-back.jpg"
+    "back": "1991-zmena-1.00-back.jpg",
+    "name": {
+      "ru": "Змена",
+      "en": "Zmena"
+    }
   },
   "fialko-10": {
     "back": "7-10.00-back.jpg"
@@ -473,10 +533,18 @@
     "back": "1933-communa-1.00-back.jpg"
   },
   "kaplan-14": {
-    "back": "1-14.00-back.jpg"
+    "back": "1-14.00-back.jpg",
+    "info": {
+      "ru": "Красный шрифт с издателем. Виды города в виньетках с цветочным орнаментом, названия на французском. Адресная разделенная.",
+      "en": "Red lettering, including the publisher’s name. City views set within vignettes featuring floral ornamentation; captions in French. Divided address side."
+    }
   },
   "kaplan-11": {
-    "back": "1-11.00-back.jpg"
+    "back": "1-11.00-back.jpg",
+    "info": {
+      "ru": "Souvenir de Minsk, черный шрифт с порядковым номером. Адресная разделенная - после 1904г.",
+      "en": "Souvenir de Minsk, черный шрифт с порядковым номером. Адресная разделенная - после 1904г."
+    }
   },
   "efimov-1": {
     "back": "14-1.00-back.jpg"
@@ -503,7 +571,11 @@
     "back": "1-6.00-back.jpg"
   },
   "kaplan-8": {
-    "back": "1-8.00-back.jpg"
+    "back": "1-8.00-back.jpg",
+    "info": {
+      "ru": "Souvenir de Minsk. Черный шрифт, с порядковым номером. Издатель - вертикально слева. Адресная не разделенная, стандарт до 1904 г.",
+      "en": "Souvenir de Minsk. Black lettering, with a serial number. Publisher’s name printed vertically on the left. Undivided address side—the standard format used prior to 1904."
+    }
   },
   "herman-poy-2": {
     "back": "11-2.00-back.jpg"
@@ -518,7 +590,11 @@
     "back": "4-1.00-back.jpg"
   },
   "belcoll-2013-1": {
-    "back": "2013-belcoll-1.00-back.jpg"
+    "back": "2013-belcoll-1.00-back.jpg",
+    "name": {
+      "ru": "Белорусская коллекция",
+      "en": "Belarusian Collection"
+    }
   },
   "belpochta-2023-1": {
     "back": "2023-belpost-1.00-back.jpg"

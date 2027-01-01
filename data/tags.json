@@ -3361,5 +3361,11 @@
       "lat": 53.899838,
       "lng": 27.558638
     }
+  },
+  "zumergrad-dental-office": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "стоматологический кабинет Зумерграда",
+    "en": "Zumergrad Dental Office"
   }
 }
