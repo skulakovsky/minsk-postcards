@@ -2951,7 +2951,7 @@
     "title": {"ru": "Собор Святых Петра и Павла", "en": "Cathedral of Saints Peter and Paul"},
     "tags": ["cathedral-of-saints-peter-and-paul"] },
 
-  { "id": "2002-belpost-1.01", "file": "2002-belpost-1.01.jpg", "catalog": "2002-belpost-1.01", "city": "minsk", "year": 2002, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2002-1", "number": 1,
+  { "id": "2002-belpost-1.57-02", "file": "2002-belpost-1.57-02.jpg", "catalog": "2002-belpost-1.57-02", "city": "minsk", "year": 2002, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2002-1", "number": "57-02",
     "title": {"ru": "Александровский сквер", "en": "Alexandrovsky Garden"},
     "tags": ["alexander-skwer", "alexander-fountain"] },
 
@@ -2959,15 +2959,15 @@
     "title": {"ru": "Храм иконы Божьей Матери", "en": "Church of the Icon of the Mother of God"},
     "tags": ["church-of-the-icon-of-the-mother-of-god"] },
 
-  { "id": "2004-belpost-1.01", "file": "2004-belpost-1.01.jpg", "catalog": "2004-belpost-1.01", "city": "minsk", "year": 2004, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2004-1", "number": 1,
+  { "id": "2004-belpost-1.197-04", "file": "2004-belpost-1.197-04.jpg", "catalog": "2004-belpost-1.197-04", "city": "minsk", "year": 2004, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2004-1", "number": "197-04",
     "title": {"ru": "Вид на улицу Кирова. Управление Бел ЖД", "en": "View of Kirov Street. Belarusian Railway Administration"},
     "tags": ["kirova-st", "bel-railway-adm"] },
 
-  { "id": "2004-belpost-1.02", "file": "2004-belpost-1.02.jpg", "catalog": "2004-belpost-1.02", "city": "minsk", "year": 2004, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2004-1", "number": 2,
+  { "id": "2004-belpost-1.202-04", "file": "2004-belpost-1.202-04.jpg", "catalog": "2004-belpost-1.202-04", "city": "minsk", "year": 2004, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2004-1", "number": "202-04",
     "title": {"ru": "Панорама Минска. Верхний Город.", "en": "Panorama of Minsk. Upper Town."},
     "tags": ["upper-town"] },
 
-  { "id": "2004-belpost-1.03", "file": "2004-belpost-1.03.jpg", "catalog": "2004-belpost-1.03", "city": "minsk", "year": 2004, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2004-1", "number": 3,
+  { "id": "2004-belpost-1.200-04", "file": "2004-belpost-1.200-04.jpg", "catalog": "2004-belpost-1.200-04", "city": "minsk", "year": 2004, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2004-1", "number": "200-04",
     "title": {"ru": "Верхний Город. Переулок Музыкальный", "en": "Upper Town. Muzykalny Lane"},
     "tags": ["upper-town", "muzykalny-lane"] },
 
@@ -2975,7 +2975,7 @@
     "title": {"ru": "Площадь Победы", "en": "Viktory Square"},
     "tags": ["victory-square", "victory-monument"] },
 
-  { "id": "2005-belpost-1.01", "file": "2005-belpost-1.01.jpg", "catalog": "2005-belpost-1.01", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 1,
+  { "id": "2005-belpost-1.238-05", "file": "2005-belpost-1.238-05.jpg", "catalog": "2005-belpost-1.238-05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": "238-05",
     "title": {"ru": "Улица Ленина. Памятник С.И. Грицевцу", "en": "Lenin Street. Monument to S.I. Gritsevets"},
     "tags": ["lenin-st", "monument-to-gritsevets"] },
 
@@ -3079,35 +3079,35 @@
     "title": {"ru": "Большой театр оперы и балета", "en": "Grand Theatre of Opera and Ballet"},
     "tags": ["theater-ballet"] },
 
-  { "id": "2011-belpost-1.01", "file": "2011-belpost-1.01.jpg", "catalog": "2011-belpost-1.01", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": 1,
+  { "id": "2011-belpost-1.333-11", "file": "2011-belpost-1.333-11.jpg", "catalog": "2011-belpost-1.333-11", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": "333-11",
     "title": {"ru": "Собор Пресвятого Имени Пресвятой Девы Марии", "en": "Cathedral of the Most Holy Name of the Blessed Virgin Mary"},
     "tags": ["mariinsky-church"] },
 
-  { "id": "2011-belpost-1.02", "file": "2011-belpost-1.02.jpg", "catalog": "2011-belpost-1.02", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": 2,
+  { "id": "2011-belpost-1.329-11", "file": "2011-belpost-1.329-11.jpg", "catalog": "2011-belpost-1.329-11", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": "329-11",
     "title": {"ru": "Государственный Цирк", "en": "State Circus"},
     "tags": ["state-circus"] },
 
-  { "id": "2011-belpost-1.03", "file": "2011-belpost-1.03.jpg", "catalog": "2011-belpost-1.03", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": 3,
+  { "id": "2011-belpost-1.331-11", "file": "2011-belpost-1.331-11.jpg", "catalog": "2011-belpost-1.331-11", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": "331-11",
     "title": {"ru": "Национальная библиотека", "en": "National library"},
     "tags": ["library-national"] },
 
-  { "id": "2011-belpost-1.04", "file": "2011-belpost-1.04.jpg", "catalog": "2011-belpost-1.04", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": 4,
+  { "id": "2011-belpost-1.332-11", "file": "2011-belpost-1.332-11.jpg", "catalog": "2011-belpost-1.332-11", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": "332-11",
     "title": {"ru": "Улица Немига", "en": "Nemiga Street"},
     "tags": ["nemiga-st"] },
 
-  { "id": "2011-belpost-1.05", "file": "2011-belpost-1.05.jpg", "catalog": "2011-belpost-1.05", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": 5,
+  { "id": "2011-belpost-1.330-11", "file": "2011-belpost-1.330-11.jpg", "catalog": "2011-belpost-1.330-11", "city": "minsk", "year": 2011, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2011-1", "number": "330-11",
     "title": {"ru": "Река Свислочь. Застройка микрорайона Восток", "en": "The Svislach River. Development of the Vostok microdistrict"},
     "tags": ["river-svisloch", "microdistrict-vostok"] },
 
-  { "id": "2012-belpost-1.01", "file": "2012-belpost-1.01.jpg", "catalog": "2012-belpost-1.01", "city": "minsk", "year": 2012, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2012-1", "number": 1,
+  { "id": "2012-belpost-1.555-12", "file": "2012-belpost-1.555-12.jpg", "catalog": "2012-belpost-1.555-12", "city": "minsk", "year": 2012, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2012-1", "number": "555-12",
     "title": {"ru": "Бульвар по улице Ленина", "en": "Boulevard along Lenin Street"},
     "tags": ["lenin-st"] },
 
-  { "id": "2012-belpost-1.02", "file": "2012-belpost-1.02.jpg", "catalog": "2012-belpost-1.02", "city": "minsk", "year": 2012, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2012-1", "number": 2,
+  { "id": "2012-belpost-1.558-12", "file": "2012-belpost-1.558-12.jpg", "catalog": "2012-belpost-1.558-12", "city": "minsk", "year": 2012, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2012-1", "number": "558-12",
     "title": {"ru": "Троицкое предместье", "en": "Trinity Suburb"},
     "tags": ["troitskoe-suburb"] },
 
-  { "id": "2012-belpost-1.03", "file": "2012-belpost-1.03.jpg", "catalog": "2012-belpost-1.03", "city": "minsk", "year": 2012, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2012-1", "number": 3,
+  { "id": "2012-belpost-1.568-12", "file": "2012-belpost-1.568-12.jpg", "catalog": "2012-belpost-1.568-12", "city": "minsk", "year": 2012, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2012-1", "number": "568-12",
     "title": {"ru": "Панорама города", "en": "City panorama"},
     "tags": ["general-view"] },
 
@@ -3131,75 +3131,75 @@
     "title": {"ru": "Панорама Троицкого предместья и реки Свислочь", "en": "A panoramic view of the Trinity Suburb and the Svislach River"},
     "tags": ["troitskoe-suburb", "river-svisloch"] },
 
-  { "id": "2014-belpost-1.01", "file": "2014-belpost-1.01.jpg", "catalog": "2014-belpost-1.01", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": 1,
+  { "id": "2014-belpost-1.040-14", "file": "2014-belpost-1.040-14.jpg", "catalog": "2014-belpost-1.040-14", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": "040-14",
     "title": {"ru": "Площадь Независимости", "en": "Independence Square"},
     "tags": ["nezalezhnasti-square"] },
 
-  { "id": "2019-belpost-1.01", "file": "2019-belpost-1.01.jpg", "catalog": "2019-belpost-1.01", "city": "minsk", "year": 2019, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2019-1", "number": 1,
+  { "id": "2019-belpost-1.644-19", "file": "2019-belpost-1.644-19.jpg", "catalog": "2019-belpost-1.644-19", "city": "minsk", "year": 2019, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2019-1", "number": "644-19",
     "title": {"ru": "Национальная академия наук", "en": "National Academy of Sciences"},
     "tags": ["science-academy", "nezalezhnasti-av"] },
 
-  { "id": "2021-belpost-1.01", "file": "2021-belpost-1.01.jpg", "catalog": "2021-belpost-1.01", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": 1,
+  { "id": "2021-belpost-1.299-21", "file": "2021-belpost-1.299-21.jpg", "catalog": "2021-belpost-1.299-21", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": "299-21",
     "title": {"ru": "Проспект Победителей. Панорама.", "en": "Pobediteley Avenue. Panorama."},
     "tags": ["pobediteley-av"] },
 
-  { "id": "2021-belpost-1.02", "file": "2021-belpost-1.02.jpg", "catalog": "2021-belpost-1.02", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": 2,
+  { "id": "2021-belpost-1.290-21", "file": "2021-belpost-1.290-21.jpg", "catalog": "2021-belpost-1.290-21", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": "290-21",
     "title": {"ru": "Центр олимпийской подготовки по фристайлу", "en": "Olympic Training Center for Freestyle Skiing"},
     "tags": ["sport-cente-freestyle"] },
 
-  { "id": "2021-belpost-1.03", "file": "2021-belpost-1.03.jpg", "catalog": "2021-belpost-1.03", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": 3,
+  { "id": "2021-belpost-1.295-21", "file": "2021-belpost-1.295-21.jpg", "catalog": "2021-belpost-1.295-21", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": "295-21",
     "title": {"ru": "Государственный педагогический университет им. М. Танка", "en": "State Pedagogical University named after. M. Tanka"},
     "tags": ["ped-univercity"] },
 
-  { "id": "2021-belpost-1.04", "file": "2021-belpost-1.04.jpg", "catalog": "2021-belpost-1.04", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": 4,
+  { "id": "2021-belpost-1.297-21", "file": "2021-belpost-1.297-21.jpg", "catalog": "2021-belpost-1.297-21", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": "297-21",
     "title": {"ru": "Национальная академия наук", "en": "National Academy of Sciences"},
     "tags": ["science-academy"] },
 
-  { "id": "2021-belpost-1.05", "file": "2021-belpost-1.05.jpg", "catalog": "2021-belpost-1.05", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": 5,
+  { "id": "2021-belpost-1.305-21", "file": "2021-belpost-1.305-21.jpg", "catalog": "2021-belpost-1.305-21", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": "305-21",
     "title": {"ru": "Главпочтамт", "en": "Main post office"},
     "tags": ["glav-pochtampt"] },
 
-  { "id": "2021-belpost-1.06", "file": "2021-belpost-1.06.jpg", "catalog": "2021-belpost-1.06", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": 6,
+  { "id": "2021-belpost-1.304-21", "file": "2021-belpost-1.304-21.jpg", "catalog": "2021-belpost-1.304-21", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": "304-21",
     "title": {"ru": "Главпочтамт", "en": "Main post office"},
     "tags": ["glav-pochtampt"] },
 
-  { "id": "2021-belpost-1.07", "file": "2021-belpost-1.07.jpg", "catalog": "2021-belpost-1.07", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": 7,
+  { "id": "2021-belpost-1.303-21", "file": "2021-belpost-1.303-21.jpg", "catalog": "2021-belpost-1.303-21", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": "303-21",
     "title": {"ru": "Церковь имени Святого Александра Невского", "en": "Church of Saint Alexander Nevsky"},
     "tags": ["church-nevsky"] },
 
-  { "id": "2021-belpost-1.08", "file": "2021-belpost-1.08.jpg", "catalog": "2021-belpost-1.08", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": 8,
+  { "id": "2021-belpost-1.298-21", "file": "2021-belpost-1.298-21.jpg", "catalog": "2021-belpost-1.298-21", "city": "minsk", "year": 2021, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2021-1", "number": "298-21",
     "title": {"ru": "Стела 'Минск — город-герой'. Музей истории ВОВ.", "en": "Stele 'Minsk - hero city'. Museum of the History of the Great Patriotic War."},
     "tags": ["monument-minsk-hero", "museum-vov"] },
 
-  { "id": "2022-belpost-1.01", "file": "2022-belpost-1.01.jpg", "catalog": "2022-belpost-1.01", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 1,
+  { "id": "2022-belpost-1.301-22", "file": "2022-belpost-1.301-22.jpg", "catalog": "2022-belpost-1.301-22", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": "301-22",
     "title": {"ru": "Большой театр оперы и балета", "en": "Grand Theatre of Opera and Ballet"},
     "tags": ["theater-ballet"] },
 
-  { "id": "2022-belpost-1.02", "file": "2022-belpost-1.02.jpg", "catalog": "2022-belpost-1.02", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 2,
+  { "id": "2022-belpost-1.308-22", "file": "2022-belpost-1.308-22.jpg", "catalog": "2022-belpost-1.308-22", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": "308-22",
     "title": {"ru": "Костел Святых Симеона и Елены", "en": "Church of Saints Simeon and Helena"},
     "tags": ["krasny-kostel"] },
 
-  { "id": "2022-belpost-1.03", "file": "2022-belpost-1.03.jpg", "catalog": "2022-belpost-1.03", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 3,
+  { "id": "2022-belpost-1.307-22", "file": "2022-belpost-1.307-22.jpg", "catalog": "2022-belpost-1.307-22", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": "307-22",
     "title": {"ru": "Костел Святой Девы Марии", "en": "Church of the Blessed Virgin Mary"},
     "tags": ["mariinsky-church"] },
 
-  { "id": "2022-belpost-1.04", "file": "2022-belpost-1.04.jpg", "catalog": "2022-belpost-1.04", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 4,
+  { "id": "2022-belpost-1.303-22", "file": "2022-belpost-1.303-22.jpg", "catalog": "2022-belpost-1.303-22", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": "303-22",
     "title": {"ru": "Национальная библиотека", "en": "National Library"},
     "tags": ["library-national"] },
 
-  { "id": "2022-belpost-1.05", "file": "2022-belpost-1.05.jpg", "catalog": "2022-belpost-1.05", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 5,
+  { "id": "2022-belpost-1.304-22", "file": "2022-belpost-1.304-22.jpg", "catalog": "2022-belpost-1.304-22", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": "304-22",
     "title": {"ru": "Свято-Духов кафедральный собор", "en": "Holy Spirit Cathedral"},
     "tags": ["holy-spirit-church"] },
 
-  { "id": "2022-belpost-1.06", "file": "2022-belpost-1.06.jpg", "catalog": "2022-belpost-1.06", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 6,
+  { "id": "2022-belpost-1.306-22", "file": "2022-belpost-1.306-22.jpg", "catalog": "2022-belpost-1.306-22", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": "306-22",
     "title": {"ru": "Главпочтамт", "en": "Main post office"},
     "tags": ["glav-pochtampt"] },
 
-  { "id": "2022-belpost-1.07", "file": "2022-belpost-1.07.jpg", "catalog": "2022-belpost-1.07", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 7,
+  { "id": "2022-belpost-1.305-22", "file": "2022-belpost-1.305-22.jpg", "catalog": "2022-belpost-1.305-22", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": "305-22",
     "title": {"ru": "Вид на Троицкое предместье", "en": "View of the Trinity Suburb"},
     "tags": ["troitskoe-suburb", "river-svisloch"] },
 
-  { "id": "2022-belpost-1.08", "file": "2022-belpost-1.08.jpg", "catalog": "2022-belpost-1.08", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": 8,
+  { "id": "2022-belpost-1.302-22", "file": "2022-belpost-1.302-22.jpg", "catalog": "2022-belpost-1.302-22", "city": "minsk", "year": 2022, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2022-1", "number": "302-22",
     "title": {"ru": "Храм в честь всех Святых", "en": "Church in Honor of All Saints"},
     "tags": ["church-all-saints"] },
 
@@ -3959,67 +3959,67 @@
     "title": {"ru": "Ленинский проспект", "en": "Lenin Avenue"},
     "tags": ["lenin-av", "central-square"] },
 
-  { "id": "2007-belpost-1.01", "file": "2007-belpost-1.01.jpg", "catalog": "2007-belpost-1.01", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 1,
+  { "id": "2007-belpost-1.272-07", "file": "2007-belpost-1.272-07.jpg", "catalog": "2007-belpost-1.272-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "272-07",
     "title": {"ru": "Гостиница Европа", "en": "Hotel Europe"},
     "tags": ["hotel-europa"] },
 
-  { "id": "2007-belpost-1.02", "file": "2007-belpost-1.02.jpg", "catalog": "2007-belpost-1.02", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 2,
+  { "id": "2007-belpost-1.275-07", "file": "2007-belpost-1.275-07.jpg", "catalog": "2007-belpost-1.275-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "275-07",
     "title": {"ru": "Улица Ленина", "en": "Lenin Street"},
     "tags": ["lenin-st"] },
 
-  { "id": "2007-belpost-1.03", "file": "2007-belpost-1.03.jpg", "catalog": "2007-belpost-1.03", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 3,
+  { "id": "2007-belpost-1.276-07", "file": "2007-belpost-1.276-07.jpg", "catalog": "2007-belpost-1.276-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "276-07",
     "title": {"ru": "Памятник зодчим всех поколений. Гостиница Минск.", "en": "Monument to architects of all generations. Hotel Minsk."},
     "tags": ["hotel-minsk", "monument-to-architects"] },
 
-  { "id": "2007-belpost-1.04", "file": "2007-belpost-1.04.jpg", "catalog": "2007-belpost-1.04", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 4,
+  { "id": "2007-belpost-1.278-07", "file": "2007-belpost-1.278-07.jpg", "catalog": "2007-belpost-1.278-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "278-07",
     "title": {"ru": "Вид на гостиницу Минск. Площадь Независимости", "en": "View of the Minsk Hotel. Independence Square"},
     "tags": ["hotel-minsk", "nezalezhnasti-square"] },
 
-  { "id": "2007-belpost-1.05", "file": "2007-belpost-1.05.jpg", "catalog": "2007-belpost-1.05", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 5,
+  { "id": "2007-belpost-1.277-07", "file": "2007-belpost-1.277-07.jpg", "catalog": "2007-belpost-1.277-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "277-07",
     "title": {"ru": "Привокзальная площадь", "en": "Privokzalnaya Square"},
     "tags": ["vokzal-square", "city-gateway"] },
 
-  { "id": "2007-belpost-1.06", "file": "2007-belpost-1.06.jpg", "catalog": "2007-belpost-1.06", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 6,
+  { "id": "2007-belpost-1.280-07", "file": "2007-belpost-1.280-07.jpg", "catalog": "2007-belpost-1.280-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "280-07",
     "title": {"ru": "Дом Кино", "en": "House of Cinema"},
     "tags": ["house-of-cinema", "tolbukhina"] },
 
-  { "id": "2007-belpost-1.07", "file": "2007-belpost-1.07.jpg", "catalog": "2007-belpost-1.07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 7,
+  { "id": "2007-belpost-1.283-07", "file": "2007-belpost-1.283-07.jpg", "catalog": "2007-belpost-1.283-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "283-07",
     "title": {"ru": "Скульптура \"Повозка Губернатора\". Площадь Свободы.", "en": "\"The Governor’s Carriage\" sculpture. Freedom Square."},
     "tags": ["freedom-square", "the-governor-s-carriage-sculpture"] },
 
-  { "id": "2007-belpost-1.08", "file": "2007-belpost-1.08.jpg", "catalog": "2007-belpost-1.08", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 8,
+  { "id": "2007-belpost-1.282-07", "file": "2007-belpost-1.282-07.jpg", "catalog": "2007-belpost-1.282-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "282-07",
     "title": {"ru": "Троицкое предместье", "en": "Trinity Suburb"},
     "tags": ["troitskoe-suburb"] },
 
-  { "id": "2007-belpost-1.09", "file": "2007-belpost-1.09.jpg", "catalog": "2007-belpost-1.09", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 9,
+  { "id": "2007-belpost-1.247-07", "file": "2007-belpost-1.247-07.jpg", "catalog": "2007-belpost-1.247-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "247-07",
     "title": {"ru": "Ратуша. Площадь Свободы", "en": "Town Hall. Freedom Square"},
     "tags": ["city-hall", "freedom-square"] },
 
-  { "id": "2007-belpost-1.10", "file": "2007-belpost-1.10.jpg", "catalog": "2007-belpost-1.10", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 10,
+  { "id": "2007-belpost-1.279-07", "file": "2007-belpost-1.279-07.jpg", "catalog": "2007-belpost-1.279-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "279-07",
     "title": {"ru": "Церковь Святой Марии Магдалины", "en": "Church of Saint Mary Magdalene"},
     "tags": ["church-of-saint-mary-magdalene", "kiseleva-st"] },
 
-  { "id": "2007-belpost-1.11", "file": "2007-belpost-1.11.jpg", "catalog": "2007-belpost-1.11", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 11,
+  { "id": "2007-belpost-1.273-07", "file": "2007-belpost-1.273-07.jpg", "catalog": "2007-belpost-1.273-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "273-07",
     "title": {"ru": "Памятник Адаму Мицкевичу. Улица Городской Вал.", "en": "Monument to Adam Mickiewicz. Gorodskoy Val Street."},
     "tags": ["pamyatnik-adamu-mitskevichu", "gorodskoy-val-st"] },
 
-  { "id": "2007-belpost-1.12", "file": "2007-belpost-1.12.jpg", "catalog": "2007-belpost-1.12", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": 12,
+  { "id": "2007-belpost-1.281-07", "file": "2007-belpost-1.281-07.jpg", "catalog": "2007-belpost-1.281-07", "city": "minsk", "year": 2007, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2007-1", "number": "281-07",
     "title": {"ru": "Костел Симеона и Елены", "en": "Church of Saints Simeon and Helena"},
     "tags": ["krasny-kostel"] },
 
-  { "id": "2013-belpost-1.01", "file": "2013-belpost-1.01.jpg", "catalog": "2013-belpost-1.01", "city": "minsk", "year": 2013, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2013-1", "number": 1,
+  { "id": "2013-belpost-1.209-13", "file": "2013-belpost-1.209-13.jpg", "catalog": "2013-belpost-1.209-13", "city": "minsk", "year": 2013, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2013-1", "number": "209-13",
     "title": {"ru": "Панорама города", "en": "City panorama"},
     "tags": ["aleksandrov-passage-business-center", "filimonova-st", "nezalezhnasti-av"] },
 
-  { "id": "2014-belpost-1.02", "file": "2014-belpost-1.02.jpg", "catalog": "2014-belpost-1.02", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": 2,
+  { "id": "2014-belpost-1.050-14", "file": "2014-belpost-1.050-14.jpg", "catalog": "2014-belpost-1.050-14", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": "050-14",
     "title": {"ru": "Национальная библиотека", "en": "National library"},
     "tags": ["library-national"] },
 
-  { "id": "2014-belpost-1.03", "file": "2014-belpost-1.03.jpg", "catalog": "2014-belpost-1.03", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": 3,
+  { "id": "2014-belpost-1.045-14", "file": "2014-belpost-1.045-14.jpg", "catalog": "2014-belpost-1.045-14", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": "045-14",
     "title": {"ru": "Минск-Арена", "en": "Minsk-Arena"},
     "tags": ["minsk-arena"] },
 
-  { "id": "2014-belpost-1.04", "file": "2014-belpost-1.04.jpg", "catalog": "2014-belpost-1.04", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": 4,
+  { "id": "2014-belpost-1.056-14", "file": "2014-belpost-1.056-14.jpg", "catalog": "2014-belpost-1.056-14", "city": "minsk", "year": 2014, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2014-1", "number": "056-14",
     "title": {"ru": "Панорама города", "en": "City panorama"},
     "tags": ["library-national", "vokzal-square", "city-gateway", "theater-ballet", "victory-square", "victory-monument"] },
 
@@ -4079,31 +4079,31 @@
     "title": {"ru": "Улица Преображенская", "en": "Preobrazhenskaya Street"},
     "tags": ["preobrazhenskaya", "hotel-machis", "sutin-hotel"] },
 
-  { "id": "2005-belpost-1.02", "file": "2005-belpost-1.02.jpg", "catalog": "2005-belpost-1.02", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 2,
+  { "id": "2005-belpost-1.232-05", "file": "2005-belpost-1.232-05.jpg", "catalog": "2005-belpost-1.232-05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": "232-05",
     "title": {"ru": "Ратуша", "en": "City Hall"},
     "tags": ["city-hall", "mariinsky-church"] },
 
-  { "id": "2005-belpost-1.03", "file": "2005-belpost-1.03.jpg", "catalog": "2005-belpost-1.03", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 3,
+  { "id": "2005-belpost-1.239-05", "file": "2005-belpost-1.239-05.jpg", "catalog": "2005-belpost-1.239-05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": "239-05",
     "title": {"ru": "Свято-Петро-Павловская Церковь", "en": "Saints Peter and Paul Church"},
     "tags": ["saints-peter-and-paul-church", "nemiga-st"] },
 
-  { "id": "2005-belpost-1.04", "file": "2005-belpost-1.04.jpg", "catalog": "2005-belpost-1.04", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 4,
+  { "id": "2005-belpost-1.237-05", "file": "2005-belpost-1.237-05.jpg", "catalog": "2005-belpost-1.237-05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": "237-05",
     "title": {"ru": "Фонтаны. Октябрьская площадь. Дворец Республики.", "en": "Fountains. Oktyabrskaya Square. Palace of the Republic."},
     "tags": ["palace-of-the-republic", "october-square"] },
 
-  { "id": "2005-belpost-1.05", "file": "2005-belpost-1.05.jpg", "catalog": "2005-belpost-1.05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 5,
+  { "id": "2005-belpost-1.236-05", "file": "2005-belpost-1.236-05.jpg", "catalog": "2005-belpost-1.236-05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": "236-05",
     "title": {"ru": "Набережная реки Свислочь", "en": "Svislach River Embankment"},
     "tags": ["river-svisloch"] },
 
-  { "id": "2005-belpost-1.06", "file": "2005-belpost-1.06.jpg", "catalog": "2005-belpost-1.06", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 6,
+  { "id": "2005-belpost-1.231-05", "file": "2005-belpost-1.231-05.jpg", "catalog": "2005-belpost-1.231-05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": "231-05",
     "title": {"ru": "Свято-Духов Кафедральный Собор", "en": "Holy Spirit Cathedral"},
     "tags": ["holy-spirit-church"] },
 
-  { "id": "2005-belpost-1.07", "file": "2005-belpost-1.07.jpg", "catalog": "2005-belpost-1.07", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 7,
+  { "id": "2005-belpost-1.229-05", "file": "2005-belpost-1.229-05.jpg", "catalog": "2005-belpost-1.229-05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": "229-05",
     "title": {"ru": "Троицкое предместье. Мемориальный комплекс «Остров Мужества и Скорби»", "en": "Trinity Suburb. \"Island of Courage and Sorrow\" Memorial Complex"},
     "tags": ["troitskoe-suburb", "memorial-chapel-to-the-sons-of-the-fatherland-who-perished-beyond-its-borders", "river-svisloch", "island-of-courage-and-sorrow-memorial-complex"] },
 
-  { "id": "2005-belpost-1.08", "file": "2005-belpost-1.08.jpg", "catalog": "2005-belpost-1.08", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": 8,
+  { "id": "2005-belpost-1.228-05", "file": "2005-belpost-1.228-05.jpg", "catalog": "2005-belpost-1.228-05", "city": "minsk", "year": 2005, "publisher": "belpochta", "series": 1, "seriesId": "belpochta-2005-1", "number": "228-05",
     "title": {"ru": "Троицкое предместье", "en": "Trinity Suburb"},
     "tags": ["troitskoe-suburb", "river-svisloch"] },
 

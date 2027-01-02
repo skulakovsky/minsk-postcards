@@ -243,22 +243,46 @@
     "back": "2008-artia-2.00-back.jpg"
   },
   "belpochta-2002-1": {
-    "back": "2002-belpost-1.00-back.jpg"
+    "back": "2002-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РА \"Белпошта\", 2002 г.\nДрукарня ЗП \"Интэрнэшнл Транс-Капiтэл\"\nТыраж 4000 экз.",
+      "en": "RUE \"Belposhta\", 2002\nPrinting House of the Joint Enterprise \"International Trans-Capital\"\nPrint run: 4,000 copies"
+    }
   },
   "belpochta-2004-1": {
-    "back": "2004-belpost-1.00-back.jpg"
+    "back": "2004-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РА \"Белпошта\", 2004 г.\nДрукарня ЗП \"Интэрнэшнл Транс-Капiтэл\"\nТыраж 4000 экз.",
+      "en": "RUE \"Belposhta\", 2004\nPrinting house of the JV \"International Trans-Capital\"\nPrint run: 4,000 copies"
+    }
   },
   "belpochta-2005-1": {
-    "back": "2005-belpost-1.00-back.jpg"
+    "back": "2005-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2005 г.",
+      "en": "RUE \"Belposhta\", 2005"
+    }
   },
   "belpochta-2011-1": {
-    "back": "2011-belpost-1.00-back.jpg"
+    "back": "2011-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2011 г. www.belpost.by\nТАА \"Мой лёс\", 2011 г. РУП \"Бабруйская ўзбуйненая друкарня iмя А.Ц. Непагодзiна\"\nТыр. 4980",
+      "en": "RUE \"Belposhta\", 2011. www.belpost.by\nLLC \"Moy Lyos\", 2011. RUE \"A. Ts. Nepagodzin Bobruisk Consolidated Printing House\"\nPrint run: 4,980"
+    }
   },
   "belpochta-2012-1": {
-    "back": "2012-belpost-1.00-back.jpg"
+    "back": "2012-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2012 www.belpost.by\nТАА \"Мой лёс\", 2012 РУП \"Бабруйская ўзбуйненая друкарня iмя А.Ц. Непагодзiна\"",
+      "en": "RUE \"Belposhta\", 2012 www.belpost.by\nLLC \"Moy Lyos\", 2012 RUE \"A. Ts. Nepagodzin Bobruysk Enlarged Printing House\""
+    }
   },
   "belpochta-2014-1": {
-    "back": "2014-belpost-1.00-back.jpg"
+    "back": "2014-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"БЕЛПОШТА\", 2014 www.belpost.by\nТАА \"Мой лёс\", 2014 ОО \"МР\"",
+      "en": "RUE \"Belposhta\", 2014 www.belpost.by\nLLC \"Moy Lyos\", 2014 OO \"MR\""
+    }
   },
   "belpochta-2019-1": {
     "back": "2019-belpost-1.00-back.jpg",
@@ -544,10 +568,18 @@
     "back": "1969-zviazda-1.00-back.jpg"
   },
   "belpochta-2007-1": {
-    "back": "2007-belpost-1.00-back.jpg"
+    "back": "2007-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2007 г. www.belpost.by\nТДА \"Сувiг\" 2007 г. Зак. 187.\nТыр. 5000",
+      "en": "RUE \"Belposhta\", 2007. www.belpost.by\nALC \"Suvig\", 2007. Order 187.\nPrint run: 5,000"
+    }
   },
   "belpochta-2013-1": {
-    "back": "2013-belpost-1.00-back.jpg"
+    "back": "2013-belpost-1.00-back.jpg",
+    "info": {
+      "ru": "РУП \"Белпошта\", 2013 www.belpost.by\nТАА \"Мой лёс\", 2013 РУП \"Бабруйская ўзбуйненая друкарня iмя А.Ц. Непагодзiна\"",
+      "en": "RUE \"Belposhta\", 2013 www.belpost.by\nLLC \"Moy Lyos\", 2013 RUE \"A. Ts. Nepagodzin Bobruisk Consolidated Printing House\""
+    }
   },
   "communa-1933-1": {
     "back": "1933-communa-1.00-back.jpg"
