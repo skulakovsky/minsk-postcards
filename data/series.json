@@ -58,7 +58,11 @@
     "back": "13-2.00-back.jpg"
   },
   "herman-poy-1": {
-    "back": "11-1.00-back.jpg"
+    "back": "11-1.00-back.jpg",
+    "info": {
+      "ru": "Красный шрифт, надписи на русском и немецких языках, с порядковым номером на лицевой.\nИздатель - вертикально слева на лицевой - Herman Poly, Dresden.\nАдресная - стандарт до 1904.",
+      "en": "Red font, inscriptions in Russian and German, with a serial number on the front.\nPublisher - vertical left on front - Herman Poly, Dresden.\nAddress book - standard until 1904."
+    }
   },
   "franz-karpovich-4": {
     "back": "17-4.00-back.jpg"
@@ -216,7 +220,11 @@
     "back": "1959_izogiz_00-back.jpg"
   },
   "izogiz-1953-1": {
-    "back": "1953-izogiz-1.00-back.jpg"
+    "back": "1953-izogiz-1.00-back.jpg",
+    "info": {
+      "ru": "Ред. В. Колчин. 27/XI - 53 г. Изд. №15541. Т. 100000\nц. 10 коп.\nПервая Образцовая тип. им. А. А. Жданова.",
+      "en": "Ed. V. Kolchin. Nov. 27, 1953. Pub. No. 15541. Print run: 100,000\nPrice: 10 kopecks\nA. A. Zhdanov First Model Printing House."
+    }
   },
   "izdatelstvo-belarus-1965-1": {
     "back": "1965-belarus-1.00-back.jpg"
@@ -630,7 +638,11 @@
     }
   },
   "herman-poy-2": {
-    "back": "11-2.00-back.jpg"
+    "back": "11-2.00-back.jpg",
+    "info": {
+      "ru": "Названия сюжетов на лицевой - на немецком языке красным шрифтом (стилизация под рукописный шрифт).\nАдресная сторона - красный шрифт, издатель - Herman Poy, Dresden.",
+      "en": "Titles of the plots on the front page are in German in red font (handwritten style).\nAddress side - red font, publisher - Herman Poy, Dresden."
+    }
   },
   "epstein-1": {
     "back": "3-1.00-back.jpg"
