@@ -33,7 +33,16 @@
   },
   "neiman": {
     "ru": "Нейман",
-    "en": "Neiman"
+    "en": "Neiman",
+    "info": {
+      "ru": "А. И. Нейман (в краеведческих публикациях упоминается как Абрам Нейман) — минский предприниматель начала XX века, владелец писчебумажного магазина, вошедший в историю города как заказчик и распространитель серии почтовых карточек с видами губернского Минска.\n\nКак и многие минские торговцы канцелярскими товарами того времени, А. И. Нейман не оставил подробной биографии в официальных хрониках — в дореволюционных документах он фигурирует исключительно в контексте своей коммерческой деятельности, а на открытках подписывался по инициалам и фамилии: «Писчебумажный магазинъ А. И. Неймана, Минскъ».\n\nВ начале XX века писчебумажные магазины Минска представляли собой универсальные торговые точки: здесь продавали бумагу, конторские книги, чернила, перья, конверты и школьные принадлежности. С ростом популярности иллюстрированных почтовых карточек (так называемого «открыточного бума» 1900-х годов) владельцы таких заведений стали главными двигателями местного открыточного рынка. Не имея собственных крупных типографий, они заказывали тиражи фотооткрыток в сторонних полиграфических мастерских (часто в Москве, Санкт-Петербурге или за границей) и распространяли их через собственный прилавок в качестве сувенирной и почтовой продукции.",
+      "en": "A. I. Neiman (referred to as Abram Neiman in local history publications) was a Minsk entrepreneur active in the early 20th century. As the owner of a stationery store, he earned a place in the city’s history by commissioning and distributing a series of postcards featuring views of Minsk—the administrative center of the province at the time.\n\nLike many other Minsk stationers of that era, A. I. Neiman left no detailed biography in official records; in pre-revolutionary documents, he appears solely in the context of his commercial activities. On his postcards, he identified himself simply by his initials and surname: \"A. I. Neiman’s Stationery Store, Minsk.\"\n\nIn the early 20th century, stationery stores in Minsk functioned as general retail outlets, offering paper, account books, ink, pens, envelopes, and school supplies. With the rising popularity of illustrated postcards—a phenomenon often described as the \"postcard boom\" of the 1900s—the owners of such shops became the primary drivers of the local postcard market. Lacking their own large-scale printing facilities, they commissioned batches of photo-postcards from external printing houses—often located in Moscow, St. Petersburg, or abroad—and sold them at their own counters as souvenirs and postal stationery."
+    },
+    "sources": [
+      "Яхимович С. М. Весь Минск, или Спутник по г. Минску. — Минск: Типография Фельдмана и Перского, 1911. (Справочник торговых заведений и писчебумажных магазинов города)",
+      "Памятные книжки Минской губернии на 1904–1915 гг. — Минск: Издание Минского губернского статистического комитета",
+      "Фонды Национального исторического музея Республики Беларусь (НИМ РБ) и Национальной библиотеки Беларуси (НББ) — музейные собрания оригинальных почтовых карточек Минска начала XX века."
+    ]
   },
   "10th-army": {
     "ru": "Германия. 10-я армия",

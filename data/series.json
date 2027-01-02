@@ -60,8 +60,8 @@
   "herman-poy-1": {
     "back": "11-1.00-back.jpg",
     "info": {
-      "ru": "Красный шрифт, надписи на русском и немецких языках, с порядковым номером на лицевой.\nИздатель - вертикально слева на лицевой - Herman Poly, Dresden.\nАдресная - стандарт до 1904.",
-      "en": "Red font, inscriptions in Russian and German, with a serial number on the front.\nPublisher - vertical left on front - Herman Poly, Dresden.\nAddress book - standard until 1904."
+      "ru": "Красный шрифт, надписи на русском и немецких языках, с порядковым номером на лицевой.\nИздатель - вертикально слева на лицевой - Herman Poy, Dresden.\nАдресная - стандарт до 1904.",
+      "en": "Red font, inscriptions in Russian and German, with a serial number on the front.\nPublisher - vertical left on front - Herman Poy, Dresden.\nAddress book - standard until 1904."
     }
   },
   "franz-karpovich-4": {
@@ -77,10 +77,18 @@
     "back": "1992-minsv-rb.00-back.jpg"
   },
   "makowski-1": {
-    "back": "12-1.00-back.jpg"
+    "back": "12-1.00-back.jpg",
+    "info": {
+      "ru": "Красный шрифт, надписи на французском языке.\nИздатель - V. Makowski, типография - Grangbergs K. A., Stockholm.\nАдресная - без разделения, стандарт до 1904 г.",
+      "en": "Red lettering, inscriptions in French.\nPublisher: V. Makowski; printing house: Grangbergs K. A., Stockholm.\nAddress side: undivided (standard in use prior to 1904)."
+    }
   },
   "makowski-2": {
-    "back": "12-2.00-back.jpg"
+    "back": "12-2.00-back.jpg",
+    "info": {
+      "ru": "Черный шрифт, надписи на русском и польском языках.\nАдресная - разделенная, Wydawnictwo Księgarni W. Makowskiego, с издательским порядковым номером.\nCARTE POSTALE. ОТКРЫТОЕ ПИСЬМО. POCZTÓWKA.",
+      "en": "Black lettering; inscriptions in Russian and Polish.\nAddress side is divided; published by Wydawnictwo Księgarni W. Makowskiego, with a publisher’s serial number.\nCARTE POSTALE. OPEN LETTER. POCZTÓWKA."
+    }
   },
   "kaplan-4": {
     "back": "1-4.00-back.jpg",
@@ -108,7 +116,11 @@
     "back": "6-3.00-back.jpg"
   },
   "rozovsky-2": {
-    "back": "4-2.00-back.jpg"
+    "back": "4-2.00-back.jpg",
+    "info": {
+      "ru": "Красный шрифт на русском языке.\nАдресная - издатель вертикально слева (Л. Розовский), шапка - в три строки, в правом нижнем углу типографская нумерация.",
+      "en": "Red lettering in Russian.\nPublisher information appears vertically on the left (L. Rozovsky); the heading is in three lines; there is a printer’s serial number in the bottom right corner."
+    }
   },
   "epstein-3": {
     "back": "3-3.00-back.jpg"
@@ -607,7 +619,11 @@
     }
   },
   "efimov-1": {
-    "back": "14-1.00-back.jpg"
+    "back": "14-1.00-back.jpg",
+    "info": {
+      "ru": "Коричневый шрифт, названия сюжета на 4-х языках: русском, немецком, французском и английском.\nИздатель - вертикально слева на адресной. Адресная - стандарт до 1904 г.",
+      "en": "Brown lettering; the title of the scene is given in four languages: Russian, German, French, and English.\nThe publisher’s name appears vertically on the left side of the address side. The address side follows the standard format used prior to 1904."
+    }
   },
   "tovarishchestvo-kp-1": {
     "back": "15-1.00-back.jpg"
@@ -619,16 +635,28 @@
     "back": "21-3.00-back.jpg"
   },
   "neiman-1": {
-    "back": "5-1.00-back.jpg"
+    "back": "5-1.00-back.jpg",
+    "info": {
+      "ru": "Все надписи на русском языке красным шрифтом, с полем для письма справа.\nПодписаны: писчебумажный магазин А. И. Неймана, Минск.\nАдресная - неразделенная, стандарт до 1904 г. Часть адресных - коричневым цветом.",
+      "en": "All inscriptions are in Russian, printed in red, with a space for writing on the right-hand side.\nImprint: A. I. Neiman’s Stationery Store, Minsk.\nThe address side is undivided—the standard format used prior to 1904. Some of the address-side text appears in brown."
+    }
   },
   "neiman-2": {
-    "back": "5-2.00-back.jpg"
+    "back": "5-2.00-back.jpg",
+    "info": {
+      "ru": "Красный шрифт, название сюжета на русском и французских языках.\nАдресная - красный шрифт, издатель - снизу горизонтально \"Издание А. И. Неймана\". Типография - слева вертикально \"Акц. О:во Гранберг в Стокгольме\".",
+      "en": "Red lettering; the title of the subject matter is in both Russian and French.\nPublication details: in red lettering; the publisher is indicated at the bottom, horizontally: \"Published by A. I. Neiman.\" The printing house is indicated on the left, vertically: \"Granberg Joint-Stock Company, Stockholm.\""
+    }
   },
   "fialko-1": {
     "back": "7-1.00-back.jpg"
   },
   "kaplan-6": {
-    "back": "1-6.00-back.jpg"
+    "back": "1-6.00-back.jpg",
+    "info": {
+      "ru": "Souvenir de Minsk. Цветная ретушь, красный шрифт, с порядковым номером.\nАдресная без разделения, стандарт до 1904 г.",
+      "en": "Souvenir de Minsk. Color-retouched, red lettering, with a serial number.\nAddress side undivided; standard format used prior to 1904."
+    }
   },
   "kaplan-8": {
     "back": "1-8.00-back.jpg",
@@ -651,7 +679,11 @@
     "back": "3-2.00-back.jpg"
   },
   "rozovsky-1": {
-    "back": "4-1.00-back.jpg"
+    "back": "4-1.00-back.jpg",
+    "info": {
+      "ru": "Salutations de Minsk, черный шрифт.\nИздатель - слева вертикально - L. Rozowski, Minsk. С полем для письма.\nАдресная - неразделенная, стандарт до 1904 г. Печать: фототипия А. И. Вильборг С.П.Б.",
+      "en": "\"Salutations de Minsk\" in black lettering.\nPublisher — vertically on the left — L. Rozowski, Minsk. Includes space for a message.\nAddress side — undivided (standard used prior to 1904). Printing: phototype by A. I. Vilborg, S.P.B."
+    }
   },
   "belcoll-2013-1": {
     "back": "2013-belcoll-1.00-back.jpg",
