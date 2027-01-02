@@ -321,8 +321,8 @@
   "alexander-railway-station": {
     "city": "minsk",
     "type": "stations",
-    "ru": "Александровский вокзал",
-    "en": "Alexandrovsky Railway Station",
+    "ru": "Брестский (Александровский) вокзал",
+    "en": "Brest (Alexandrovsky) Railway Station",
     "coords": {
       "lat": 53.884444,
       "lng": 27.537778
@@ -3367,5 +3367,107 @@
     "type": "stores",
     "ru": "стоматологический кабинет Зумерграда",
     "en": "Zumergrad Dental Office"
+  },
+  "first-house-of-soviets": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "Первый Дом Советов",
+    "en": "First House of Soviets"
+  },
+  "the-intersection-of-moskovskaya-and-novo-moskovskaya": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Московской и Ново-Московской",
+    "en": "the intersection of Moskovskaya and Novo-Moskovskaya"
+  },
+  "corner-of-sobornaya-and-shkolnaya-streets": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Соборная - Школьная",
+    "en": "corner of Sobornaya and Shkolnaya streets"
+  },
+  "khaim-beylin-s-revenue-house": {
+    "city": "minsk",
+    "type": "revenue-building",
+    "ru": "доходный дом Хаима Бейлина",
+    "en": "Khaim Beylin’s revenue house",
+    "coords": {
+      "lat": 53.90418,
+      "lng": 27.55405
+    }
+  },
+  "m-p-budnikova-s-house": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "дом М. П. Будниковой",
+    "en": "M. P. Budnikova’s house",
+    "coords": {
+      "lat": 53.90408,
+      "lng": 27.55385
+    }
+  },
+  "goldberg-shapiro-store": {
+    "city": "minsk",
+    "type": "stores",
+    "ru": "Магазин Гольдберг и Шапиро",
+    "en": "Goldberg & Shapiro Store"
+  },
+  "shlyoma-lifshits-s-house": {
+    "city": "minsk",
+    "type": "building",
+    "ru": "дом Шлёмы Лифшица",
+    "en": "Shlyoma Lifshits’s house"
+  },
+  "cabstand": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "Извозчичья биржа",
+    "en": "Cabstand",
+    "coords": {
+      "lat": 53.90305,
+      "lng": 27.55675
+    }
+  },
+  "intersection-of-preobrazhenskaya-and-kreshchenskaya": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Преображенская - Крещенская",
+    "en": "intersection of Preobrazhenskaya and Kreshchenskaya"
+  },
+  "church-of-the-intercession-of-the-theotokos": {
+    "city": "minsk",
+    "type": "religious-object",
+    "ru": "церковь Покрова Пресвятой Богородицы",
+    "en": "Church of the Intercession of the Theotokos"
+  },
+  "intersection-of-zakharyevskaya-and-serpukhovskaya-streets": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Захарьевская - Серпуховская",
+    "en": "intersection of Zakharyevskaya and Serpukhovskaya streets"
+  },
+  "peasant-bank": {
+    "city": "minsk",
+    "type": "banks",
+    "ru": "Крестьянский Банк",
+    "en": "Peasant Bank"
+  },
+  "zakharyevskaya-bogadelnaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Захарьевская - Богадельная",
+    "en": "Zakharyevskaya – Bogadelnaya intersection"
+  },
+  "zakharyevsky-lane": {
+    "city": "minsk",
+    "type": "street",
+    "ru": "пер. Захарьевский",
+    "en": "Zakharyevsky Lane"
+  },
+  "skobelevskaya-magazinnaya-intersection": {
+    "city": "minsk",
+    "type": "places",
+    "ru": "угол Скобелевская - Магазинная",
+    "en": "Skobelevskaya – Magazinnaya intersection"
   }
 }
